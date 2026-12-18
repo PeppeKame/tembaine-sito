@@ -2,10 +2,10 @@
 # GitHub Pages compila questo sito con Jekyll ad ogni push sul branch main.
 title: Tembaine Desert Rally
 description: Rally a tappe in e-bike nel Sahara tunisino. Sei tappe, due categorie, 150 posti a numero chiuso.
-# Sito di prova su GitHub Pages: https://advlabbik.github.io/tembaine-sito/
-# Al passaggio del dominio: url "https://tembainedesertrally.com", baseurl "", sito_di_prova: false e file CNAME
-url: "https://advlabbik.github.io"
-baseurl: "/tembaine-sito"
+# Sito ufficiale su GitHub Pages (repo advlabbik/tembaine-sito, branch main, dominio nel file CNAME)
+# Indirizzo di prova, se serve: url "https://advlabbik.github.io", baseurl "/tembaine-sito", togliere il file CNAME
+url: "https://tembainedesertrally.com"
+baseurl: ""
 lang: it
 
 # Indirizzo del portale iscrizioni (WordPress + WooCommerce)
@@ -22,7 +22,7 @@ portale_account: "/guida/#scarica"
 # Pagine legali in bozza (regolamento, rimborsi, condizioni, privacy): false = mostra l'avviso "in pubblicazione".
 mostra_bozze: false
 # Sito di prova (indirizzo github.io): true = i motori di ricerca non lo indicizzano. Mettere false al passaggio del dominio.
-sito_di_prova: true
+sito_di_prova: false
 
 # Ponte dei moduli verso Brevo (Google Apps Script, account Tembaine). Vedi "Moduli del sito → Brevo".
 form_endpoint: "https://script.google.com/macros/s/AKfycbzZFq-MKA2tIAtCOj2kyq4-kczkTbs18GaQRJmsIuXxseI2ahTezyi5ZM32x0EYMjyx3g/exec"
