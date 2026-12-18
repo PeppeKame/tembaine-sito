@@ -43,7 +43,7 @@
   window.tdrTrack = function(evento, dati){
     dati = dati || {};
     if (window.fbq) fbq('track', evento, dati);
-    gtag('event', evento === 'Lead' ? 'generate_lead' : evento, dati);
+    gtag('event', ({Lead:'generate_lead', InitiateCheckout:'begin_checkout'})[evento] || evento, dati);
   };
 })();
 </script>
