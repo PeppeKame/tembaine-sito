@@ -1,0 +1,48 @@
+# Menú en español. Las páginas aún sin traducir enlazan a la página italiana (marcadas "en italiano").
+gruppi:
+  - titolo: El rally
+    voci:
+      - titolo: Cómo funciona
+        url: /il-rally/
+        testo: Etapas, roadbook y un día tipo (por ahora en italiano)
+      - titolo: Seguridad
+        url: /sicurezza/
+        testo: Médico, tracking, rescate y taller (por ahora en italiano)
+      - titolo: Road to Tembaine
+        url: /es/road-to-tembaine/
+        testo: Jornadas de preparación en Italia
+      - titolo: Ediciones y medios
+        url: /edizioni-e-media/
+        testo: 2024, 2025, 2026 y la prensa (por ahora en italiano)
+  - titolo: Participa
+    voci:
+      - titolo: Categorías y cuotas
+        url: /es/categorias/
+        testo: Race o Experience, precios y pagos
+      - titolo: Qué incluye
+        url: /cosa-e-incluso/
+        testo: Vuelos, hoteles, comidas, asistencia y bicis (por ahora en italiano)
+      - titolo: Alquiler y acompañantes
+        url: /noleggio-e-accompagnatori/
+        testo: E-bike de alquiler y quien viene sin pedalear (por ahora en italiano)
+      - titolo: Reglamento
+        url: /regolamento/
+        testo: De las e-bikes a las penalizaciones (por ahora en italiano)
+      - titolo: Preguntas frecuentes
+        url: /faq/
+        testo: Nivel, batería, navegación, viaje (por ahora en italiano)
+  - titolo: Quiénes somos
+    url: /chi-siamo/
+org:
+  - titolo: Quiénes somos
+    url: /chi-siamo/
+  - titolo: Contacto
+    url: /contatti/
+  - titolo: Área de prensa
+    url: /es/prensa/
+  - titolo: Condiciones de venta
+    url: /condizioni-di-vendita/
+  - titolo: Reembolsos y cancelaciones
+    url: /rimborsi/
+  - titolo: Privacidad y cookies
+    url: /privacy/

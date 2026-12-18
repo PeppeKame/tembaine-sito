@@ -1,0 +1,82 @@
+{% comment %}
+  Pagina dell'area stampa, uguale nelle tre lingue. Testi in _data/stampa.yml, file in assets/press/.
+  PDF del comunicato e ZIP del press kit si rigenerano con tools/press_kit.py.
+{% endcomment %}
+{% assign L = page.lang | default: 'it' %}{% assign s = site.data.stampa[L] %}
+<section class="section pk-top">
+  <div class="wrap pk-top-grid">
+    <div class="pk-dl">
+      <p class="kicker">{{ s.zip_meta }}</p>
+      <h2>{{ s.scarica_h }}</h2>
+      <p>{{ s.scarica_p }}</p>
+      <div class="pk-dl-btns">
+        <a class="btn btn-sun" href="{{ '/assets/press/tembaine-2027-press-kit.zip' | relative_url }}" download><span class="ic ic-download" aria-hidden="true"></span>{{ s.scarica_btn }}</a>
+        <a class="btn btn-ghost-dark" href="{{ '/assets/press/tembaine-2027-comunicato-' | append: L | append: '.pdf' | relative_url }}" download><span class="ic ic-file-check" aria-hidden="true"></span>{{ s.comunicato_btn }}</a>
+      </div>
+    </div>
+    <ul class="pk-nums" aria-label="{{ s.numeri_h }}">
+      {% for x in s.numeri %}<li><b>{{ x.n }}</b><span>{{ x.t }}</span></li>{% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section-alt pk-release">
+  <div class="wrap narrow">
+    <p class="kicker">{{ s.com_kicker }}</p>
+    <h2>{{ s.com_title }}</h2>
+    <p class="lead">{{ s.com_sub }}</p>
+    {% for par in s.com_body %}<p>{{ par }}</p>{% endfor %}
+    <blockquote class="pk-quote"><p>{{ s.com_quote }}</p><cite>{{ s.com_quote_by }}</cite></blockquote>
+  </div>
+</section>
+
+<section class="section pk-photos" id="foto">
+  <div class="wrap">
+    <div class="press-head"><h2>{{ s.foto_h }}</h2><p>{{ s.foto_p }}</p></div>
+    <ul class="pk-grid">
+      {% for f in site.data.stampa.foto %}
+      <li>
+        <a href="{{ '/assets/press/foto/tembaine-' | append: f.file | append: '.jpg' | relative_url }}" download>
+          <img src="{{ '/assets/press/foto/thumb-' | append: f.file | append: '.jpg' | relative_url }}" alt="{{ f[L] }}" loading="lazy">
+          <span class="pk-cap">{{ f[L] }}</span>
+          <span class="pk-get"><span class="ic ic-download" aria-hidden="true"></span>{{ s.foto_dl }}</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+<section class="section section-alt pk-logos">
+  <div class="wrap">
+    <div class="press-head"><h2>{{ s.loghi_h }}</h2><p>{{ s.loghi_p }}</p></div>
+    <ul class="pk-logo-row">
+      {% for lg in s.loghi %}
+      <li class="pk-logo pk-logo-{{ lg.bg }}">
+        <img src="{{ '/assets/press/loghi/tembaine-logo-' | append: lg.file | append: '.svg' | relative_url }}" alt="Tembaine Desert Rally">
+        <span>{{ lg.t }}</span>
+        <span class="pk-logo-dl"><a href="{{ '/assets/press/loghi/tembaine-logo-' | append: lg.file | append: '.svg' | relative_url }}" download>SVG</a><a href="{{ '/assets/press/loghi/tembaine-logo-' | append: lg.file | append: '.png' | relative_url }}" download>PNG</a></span>
+      </li>
+      {% endfor %}
+    </ul>
+    <a class="link-arrow pk-logo-all" href="{{ '/assets/press/loghi/tembaine-logo-vettoriale-tutte-le-versioni.pdf' | relative_url }}" download>{{ s.loghi_pdf }} <span class="ic ic-download" aria-hidden="true"></span></a>
+  </div>
+</section>
+
+<section class="section pk-media">
+  <div class="wrap">
+    <div class="press-head"><h2>{{ s.media_h }}</h2></div>
+    {% include press-grid.html %}
+  </div>
+</section>
+
+<section class="section section-dark pk-contact">
+  <div class="wrap pk-contact-row">
+    <div>
+      <h2>{{ s.contatto_h }}</h2>
+      <p class="pk-contact-name">{{ s.contatto_nome }}</p>
+      <p>{{ s.contatto_p }}</p>
+    </div>
+    <a class="btn btn-sun" href="mailto:{{ site.email }}?subject=Stampa%20Tembaine%202027"><span class="ic ic-mail" aria-hidden="true"></span>{{ site.email }}</a>
+  </div>
+</section>

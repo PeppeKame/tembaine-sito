@@ -1,0 +1,55 @@
+# Testi delle due schede Race / Experience (include categorie-cards.html) nelle tre lingue.
+it:
+  da: da
+  race_alt: Rider Race in curva sulla sabbia, con una nuvola di sabbia alzata dalla ruota
+  race_sub: La gara cronometrata
+  race:
+    - Classifica generale a tempo e maglia del leader
+    - Navigazione solo con il roadbook
+    - Waypoint da toccare in ordine nelle prove speciali
+    - Motore limitato a 25 km/h, come da omologazione
+    - Assistenza meccanica a fine tappa
+  exp_alt: Un gruppo di rider pedala insieme davanti alle dune
+  exp_sub: Il rally senza cronometro
+  exp:
+    - Circa il 35% di chilometri in meno
+    - Roadbook più traccia GPX
+    - Basta un buon allenamento di base
+    - Se una tappa ti ispira, la corri in modalità Race
+    - Assistenza meccanica a fine tappa
+en:
+  da: from
+  race_alt: A Race rider cornering on sand, the wheel throwing up a cloud of sand
+  race_sub: The timed race
+  race:
+    - Overall classification on time and a leader's jersey
+    - Navigation by roadbook only
+    - Waypoints to hit in order on the special stages
+    - Motor limited to 25 km/h, as type-approved
+    - Mechanical support at the end of each stage
+  exp_alt: A group of riders pedalling together in front of the dunes
+  exp_sub: The rally without the clock
+  exp:
+    - About 35% fewer kilometres
+    - Roadbook plus GPX track
+    - Good base fitness is enough
+    - If a stage inspires you, ride it in Race mode
+    - Mechanical support at the end of each stage
+es:
+  da: desde
+  race_alt: Un rider de Race traza una curva en la arena, levantando una nube con la rueda
+  race_sub: La carrera cronometrada
+  race:
+    - Clasificación general por tiempos y maillot de líder
+    - Navegación solo con roadbook
+    - Waypoints que tocar en orden en las especiales
+    - Motor limitado a 25 km/h, según homologación
+    - Asistencia mecánica al final de cada etapa
+  exp_alt: Un grupo de riders pedalea junto frente a las dunas
+  exp_sub: El rally sin cronómetro
+  exp:
+    - Alrededor de un 35% menos de kilómetros
+    - Roadbook más track GPX
+    - Basta con una buena preparación de base
+    - Si una etapa te inspira, la corres en modo Race
+    - Asistencia mecánica al final de cada etapa

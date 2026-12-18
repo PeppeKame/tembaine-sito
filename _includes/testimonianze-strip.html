@@ -1,0 +1,39 @@
+{% assign L = page.lang | default: 'it' %}{% assign t = site.data.t[L] %}
+{% comment %}
+  Tutte le frasi dei partecipanti (_data/testimonianze.yml) su una striscia da scorrere, con due foto in mezzo.
+  Usata in Cosa è incluso. La home usa testimonianze.html (le prime 4).
+{% endcomment %}
+<section class="section section-alt voci" aria-labelledby="voci-h">
+  <div class="wrap">
+    <div class="voci-head">
+      <div>
+        <p class="kicker">{{ t.voci_kicker }}</p>
+        <h2 id="voci-h">{{ t.voci_h }}</h2>
+      </div>
+      <div class="voci-stat">
+        <b>56%</b>
+        <p>{{ t.voci_stat }}</p>
+      </div>
+      <div class="day-nav" aria-hidden="true"><button type="button" class="day-prev" tabindex="-1"><span class="ic ic-arrow-left"></span></button><button type="button" class="day-next" tabindex="-1"><span class="ic ic-arrow-right"></span></button></div>
+    </div>
+  </div>
+  <ul class="voci-strip" tabindex="0" aria-label="{{ t.voci_aria }}">
+    <li class="voce-foto"><figure><img src="{{ '/assets/img/voce-carovana.jpg' | relative_url }}" alt="{{ t.voci_f1_alt }}" loading="lazy"><figcaption>{{ t.voci_f1 }}</figcaption></figure></li>
+    {% if L == 'it' %}{% assign tlist = site.data.testimonianze %}{% else %}{% assign tkey = 'testimonianze_' | append: L %}{% assign tlist = site.data[tkey] %}{% endif %}
+    {% for tm in tlist %}
+    <li class="voce{% cycle '', '', ' voce-dark' %}">
+      <figure>
+        <span class="voce-mark" aria-hidden="true">“</span>
+        <blockquote>{{ tm.testo }}</blockquote>
+        <figcaption>{{ tm.firma }}</figcaption>
+      </figure>
+    </li>
+    {% if forloop.index == 8 %}
+    <li class="voce-foto"><figure><img src="{{ '/assets/img/voce-arrivo.jpg' | relative_url }}" alt="{{ t.voci_f2_alt }}" loading="lazy"><figcaption>{{ t.voci_f2 }}</figcaption></figure></li>
+    {% endif %}
+    {% if forloop.index == 17 %}
+    <li class="voce-foto"><figure><img src="{{ '/assets/img/voce-sera.jpg' | relative_url }}" alt="{{ t.voci_f3_alt }}" loading="lazy"><figcaption>{{ t.voci_f3 }}</figcaption></figure></li>
+    {% endif %}
+    {% endfor %}
+  </ul>
+</section>

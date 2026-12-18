@@ -1,0 +1,14 @@
+{% comment %}
+  Variabili di lingua per testata e piè di pagina: L (it/en/es), t (testi fissi), nav (menu),
+  alt_it / alt_en / alt_es (stessa pagina nelle altre lingue, collegata dalla chiave "ref").
+{% endcomment %}
+{% assign L = page.lang | default: 'it' %}
+{% assign t = site.data.t[L] %}
+{% if L == 'it' %}{% assign nav = site.data.nav %}{% else %}{% assign navkey = 'nav_' | append: L %}{% assign nav = site.data[navkey] %}{% endif %}
+{% assign alt_it = '/' %}{% assign alt_en = '/en/' %}{% assign alt_es = '/es/' %}
+{% if page.ref %}
+  {% assign alts = site.pages | where: 'ref', page.ref %}
+  {% for p in alts %}{% assign pl = p.lang | default: 'it' %}
+    {% if pl == 'it' %}{% assign alt_it = p.url %}{% elsif pl == 'en' %}{% assign alt_en = p.url %}{% elsif pl == 'es' %}{% assign alt_es = p.url %}{% endif %}
+  {% endfor %}
+{% endif %}

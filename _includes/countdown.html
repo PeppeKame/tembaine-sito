@@ -1,0 +1,25 @@
+{% comment %}
+  Countdown all'apertura delle iscrizioni e posti a numero chiuso.
+  Parametro "stile": hero (dentro l'apertura della home), band (fascia scura), mini (riga corta).
+  Prima dell'apertura mostra il conto alla rovescia; dopo, i posti rimasti letti dal portale.
+  Se il portale non risponde resta il testo "150 posti, numero chiuso": niente numeri inventati.
+{% endcomment %}
+{% assign ev = site.data.evento %}
+{% assign L = page.lang | default: 'it' %}{% assign t = site.data.t[L] %}{% assign apertura_key = 'apertura_' | append: L %}
+{% assign st = include.stile | default: "band" %}
+<div class="cd cd--{{ st }}" data-countdown="{{ ev.apertura_iso }}" data-posti="{{ ev.posti }}" data-api="{{ ev.posti_api }}">
+  <div class="cd-before">
+    <p class="cd-label">{{ t.aprono_il }} {{ ev[apertura_key] | default: ev.apertura_iscrizioni }}</p>
+    <div class="cd-clock" aria-live="off">
+      <span><b class="cd-d">--</b>{{ t.giorni }}</span><span><b class="cd-h">--</b>{{ t.ore }}</span><span><b class="cd-m">--</b>{{ t.min }}</span>{% unless st == "mini" %}<span><b class="cd-s">--</b>{{ t.sec }}</span>{% endunless %}
+    </div>
+    <p class="cd-note"><strong>{{ ev.posti }} {{ t.posti_numero_chiuso }}</strong> {{ t.lista_attesa }}</p>
+  </div>
+  <div class="cd-after" hidden>
+    <p class="cd-label">{{ t.iscrizioni_aperte | remove: "." }}</p>
+    <p class="cd-seats cd-live" hidden><b class="cd-rimasti"></b> {{ t.posti_rimasti_su }} {{ ev.posti }}</p>
+    <div class="cd-bar cd-live" role="presentation" hidden><i style="width:0%"></i></div>
+    <p class="cd-seats cd-fallback"><b>{{ ev.posti }}</b> {{ t.posti_in_tutto }}</p>
+    <p class="cd-note">{{ t.lista_attesa2 }}</p>
+  </div>
+</div>

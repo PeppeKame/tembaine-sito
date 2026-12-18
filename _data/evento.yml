@@ -1,0 +1,89 @@
+# Dati dell'edizione 2027 in un solo posto. Cambiali qui e si aggiornano su tutto il sito.
+# [DATE] e [PERCORSO]: da aggiornare quando si decide con Alessandro.
+edizione: 2027
+date: "[DATE 2027]"
+apertura_iscrizioni: "22 febbraio 2027"
+# La stessa data nelle tre lingue (testi del countdown)
+apertura_it: "22 febbraio 2027"
+apertura_en: "22 February 2027"
+apertura_es: "22 de febrero de 2027"
+# Data e ora esatte per il countdown (ora italiana). Decisa da Peppe il 17/12/2026
+apertura_iso: "2027-02-22T12:00:00+01:00"
+# Chiusura delle iscrizioni pubbliche (decisa il 18/12/2026). Dopo, solo su richiesta privata se ci sono posti, a quota standard.
+chiusura_it: "31 marzo 2027"
+chiusura_en: "31 March 2027"
+chiusura_es: "31 de marzo de 2027"
+# Ora legale dal 28 marzo 2027: +02:00
+chiusura_iso: "2027-03-31T23:59:00+02:00"
+# Numero chiuso: posti totali (Race + Experience). Il conteggio vero arriva dal portale.
+posti: 150
+# Indirizzo del portale che restituisce i posti rimasti (plugin Tembaine Portal, v0.5)
+posti_api: "https://iscrizioni.tembainedesertrally.com/wp-json/tdr/v1/posti"
+partecipanti: 150
+tappe: 6
+km_totali: "[KM]"
+
+quote:
+  early_bird: "2.950 €"
+  # Early bird: dall'apertura fino al 14 marzo 2027 compreso; quota standard dal 15 marzo 2027 (decisione del 17/12/2026)
+  early_bird_scadenza: "14 marzo 2027"
+  early_bird_scadenza_en: "14 March 2027"
+  early_bird_scadenza_es: "14 de marzo de 2027"
+  standard_dal: "15 marzo"
+  standard_dal_en: "15 March"
+  standard_dal_es: "15 de marzo"
+  standard: "3.250 €"
+  # Vuoti finché non sono decisi: le pagine mostrano "Quota 2027 in arrivo"
+  accompagnatori: ""
+  noleggio: ""
+  acconto: "500 €"
+  rate: "50% entro il 15 aprile, saldo entro il 15 settembre"
+
+# [PERCORSO] Base: edizione 2026 (diario di Peppe e tracce RideWithGPS). Da aggiornare.
+percorso:
+  - nome: Prova speciale a Tamerza
+    km: "12"
+    note: Prima presa di confidenza con il roadbook tra i canyon
+    breve: "Si comincia corti, tra i canyon dell'oasi di montagna di Tamerza. Una prova breve per prendere le misure: la bici carica, la sabbia sotto le ruote, le prime note del roadbook."
+    descrizione: "Si comincia corti, tra i canyon e le gole dell'oasi di montagna di Tamerza, a due passi dal confine algerino. Una prova breve per prendere le misure: la bici carica, la sabbia sotto le ruote, le prime note del roadbook da leggere. La sera si torna al Tamerza Palace."
+  - nome: Da Redeyef a Mos Espa
+    km: "80"
+    note: La grande discesa e il lago asciutto dello Chott el Gharsa
+    breve: "La tappa dei grandi spazi: da Redeyef si scende verso lo Chott el Gharsa, un lago salato asciutto sotto il livello del mare, fino a Mos Espa, il villaggio del set di Star Wars."
+    descrizione: "La tappa dei grandi spazi. Da Redeyef si scende verso la depressione dello Chott el Gharsa, un lago salato asciutto sotto il livello del mare, piatto e bianco fino all'orizzonte. Si arriva a Mos Espa, il villaggio costruito nel deserto per il set di Star Wars."
+  - nome: Dal Camp Ain El Seid a Douz
+    km: "69"
+    note: Piste e villaggi, sosta alla scuola di Djenna
+    breve: "Piste e strade di villaggio tra palmeti e case di terra. A metà strada la sosta alla scuola di Djenna, uno dei progetti solidali del Tembaine, poi l'arrivo a Douz, la porta del Sahara."
+    descrizione: "Dal campo di Ain El Seid si pedala su piste e strade di villaggio, tra palmeti e case di terra. A metà strada la sosta alla scuola di Djenna, uno dei progetti solidali del Tembaine. Arrivo a Douz, la porta del Sahara."
+  - nome: Da Douz alla porta di Tembaine
+    km: "50"
+    note: L'ingresso nel deserto, verso il parco di Jebil
+    breve: "Da Douz si lascia l'asfalto alle spalle. Le dune del Grand Erg Orientale si fanno sempre più alte, fino al parco nazionale di Jebil e al campo di Tembaine, dove si dorme in tenda."
+    descrizione: "Da Douz si lascia l'asfalto alle spalle. La sabbia diventa protagonista e le dune del Grand Erg Orientale si fanno sempre più alte, fino al parco nazionale di Jebil e al campo di Tembaine, che dà il nome al rally. Qui si dorme due notti in tenda."
+  - nome: Tappa a ragnatela attorno a Tembaine
+    km: "40"
+    note: Navigazione pura tra le dune attorno al campo
+    breve: "La tappa più amata del 2026: un percorso a ragnatela attorno al campo, navigando tra le dune con il roadbook. Niente trasferimenti, solo deserto e un punto fisso a cui tornare."
+    descrizione: "La tappa più amata del 2026. Un percorso \"a ragnatela\" attorno al campo di Tembaine: si parte e si torna allo stesso punto, navigando tra le dune con il roadbook. Niente trasferimenti, solo deserto, e un punto fisso a cui tornare per pranzo o a fine giornata."
+  - nome: Ritorno alla Porte du Désert
+    km: "61"
+    note: L'arrivo finale della carovana
+    breve: "L'ultima tappa riporta la carovana fuori dalle dune, fino alla Porte du Désert. Gli ultimi chilometri si pedalano insieme, poi a Douz premiazione, cena finale e festa."
+    descrizione: "L'ultima tappa riporta la carovana fuori dalle dune, fino alla Porte du Désert. Gli ultimi chilometri si pedalano insieme, poi il transfer a Douz per la premiazione, la cena finale e la festa con tutto il gruppo."
+
+categorie:
+  - nome: Race
+    sottotitolo: La gara cronometrata
+    punti:
+      - Classifica generale e navigazione completa con roadbook
+      - Motore limitato a 25 km/h, batteria fino a 860 Wh
+      - Assistenza meccanica a fine tappa
+    quota: standard
+  - nome: Experience
+    sottotitolo: Il rally senza cronometro
+    punti:
+      - Chilometri ridotti di circa il 35%
+      - Roadbook più traccia GPX
+      - Si può correre una singola tappa in modalità Race
+    quota: standard

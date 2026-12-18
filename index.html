@@ -1,0 +1,88 @@
+---
+layout: default
+title: Rally in e-bike nel Sahara tunisino
+description: Una settimana in e-bike nel Sahara tunisino, sei tappe di rally e una carovana che diventa un gruppo. Torni a casa diverso.
+---
+{% assign ev = site.data.evento %}
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/img/hero-poster.jpg' | relative_url }}" aria-hidden="true">
+    <source src="{{ '/assets/video/hero.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <div class="wrap">
+    <h1>Sei tappe nel Sahara. Il traguardo è solo l'inizio.</h1>
+    <p class="lead">Una settimana in e-bike nel sud della Tunisia, tra canyon, laghi salati e dune. Restano la traccia, l'acqua, chi pedala accanto a te.</p>
+    <div class="hero-actions">
+      <a class="btn btn-sun" href="{{ site.portale_iscrizione | relative_url }}">Iscriviti al rally</a>
+      <a class="btn btn-ghost" href="{{ '/guida/' | relative_url }}">Scarica la guida</a>
+    </div>
+  </div>
+  <div class="hero-route">
+    <div class="wrap">
+      <ol class="route-line" style="--n:{{ ev.percorso.size }}" aria-label="Le tappe">
+        {% for t in ev.percorso %}<li><b>{{ t.km }} km</b><span>{{ t.nome }}</span></li>{% endfor %}
+      </ol>
+      <div class="hero-facts">
+        <div><span class="ic ic-flag" aria-hidden="true"></span><div><b>{{ ev.tappe }} tappe</b>nel sud della Tunisia</div></div>
+        <div><span class="ic ic-timer" aria-hidden="true"></span><div><b>Race o Experience</b>con o senza cronometro</div></div>
+        <div><span class="ic ic-users" aria-hidden="true"></span><div><b>{{ ev.posti }} posti</b>numero chiuso</div></div>
+        <a class="cta-fact" href="#programma"><span class="ic ic-calendar" aria-hidden="true"></span><div><b>Il programma</b>giorno per giorno</div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include settimana.html %}
+
+<section class="section journey" aria-labelledby="journey-h">
+  <div class="wrap journey-grid">
+    <div class="journey-head">
+      <h2 id="journey-h">Dove finiscono le certezze, comincia l'avventura</h2>
+      <p>Si parte per un rally, si torna con qualcosa in più. Succede in tre momenti, e quasi tutti quelli che ci sono stati li raccontano nello stesso ordine.</p>
+      <a class="btn btn-dark" href="{{ '/il-rally/' | relative_url }}">Come funziona il rally</a>
+    </div>
+    <ol class="journey-list">
+      <li>
+        <figure><img src="{{ '/assets/img/home-sfida.jpg' | relative_url }}" alt="Un rider caduto nella sabbia morbida, mentre altri spingono le bici sulla duna" loading="lazy"></figure>
+        <div><span class="journey-when">Durante le tappe</span><h3>La sfida</h3><p>Sabbia, roadbook, tappe da gestire con la testa oltre che con le gambe. Arrivi in fondo e scopri di poter fare più di quanto pensavi, anche se in e-bike c'eri salito poche volte.</p></div>
+      </li>
+      <li>
+        <figure><img src="{{ '/assets/img/home-carovana.jpg' | relative_url }}" alt="Il gruppo di rider avanza insieme su una pista di pietre e polvere" loading="lazy"></figure>
+        <div><span class="journey-when">Giorno dopo giorno</span><h3>La carovana</h3><p>Si parte sconosciuti e si arriva come un gruppo. Ci si aspetta, ci si aiuta quando la sabbia diventa dura, la sera si racconta la tappa al bivacco.</p></div>
+      </li>
+      <li>
+        <figure><img src="{{ '/assets/img/home-ritorno.jpg' | relative_url }}" alt="Un rider sorridente passa sotto l'arco d'arrivo del Tembaine Desert Rally" loading="lazy"></figure>
+        <div><span class="journey-when">A casa</span><h3>Il ritorno</h3><p>Torni a casa con un'altra misura della fatica, del tempo e delle persone. Il rally dura una settimana, quello che ti lascia resta.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+{% include countdown-feature.html foto="/assets/img/panning.jpg" %}
+
+<figure class="photo-band">
+  <img src="{{ '/assets/img/home-libero.jpg' | relative_url }}" alt="Un rider da solo attraversa l'immensa distesa del chott" loading="lazy" style="object-position:center 72%">
+  <figcaption class="wrap">Let the desert set you free</figcaption>
+</figure>
+
+{% include testimonianze.html max="4" %}
+<section class="section section-alt">
+  <div class="wrap">
+    <h2>Scegli come vivere il deserto</h2>
+    <p>Stesso deserto, stessa carovana, due modi diversi di viverlo.</p>
+    {% include categorie-cards.html compatte="si" %}
+    <p style="margin-top:22px"><a href="{{ '/categorie/' | relative_url }}">Confronta le categorie e le quote</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Un account, tutto in un posto</h2>
+    <ol class="steps">
+      <li><b>1. Crea l'account</b>Un solo account per il rally, la Road to Tembaine e le prossime edizioni. Puoi farlo anche prima di iscriverti.<a class="step-link" href="{{ site.portale_account | relative_url }}">Clicca qui per creare l'account</a></li>
+      <li><b>2. Scegli e prenota</b>Categoria, bici propria o <a href="{{ '/noleggio-e-accompagnatori/' | relative_url }}#noleggio">a noleggio</a>, <a href="{{ '/noleggio-e-accompagnatori/' | relative_url }}#accompagnatori">accompagnatore</a> se viene qualcuno con te, acconto di {{ ev.quote.acconto }}.</li>
+      <li><b>3. Carica i documenti</b>Certificato medico agonistico e passaporto, una volta sola.</li>
+      <li><b>4. Preparati</b>Fino alla partenza segui tutto nella tua area iscritti. In Tunisia il riferimento è l'app gratuita Ride with GPS, anche senza rete. <a href="{{ '/app/' | relative_url }}">Come funziona</a></li>
+    </ol>
+  </div>
+</section>
+{% include cta-iscrizione.html %}

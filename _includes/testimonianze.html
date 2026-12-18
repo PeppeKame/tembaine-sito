@@ -1,0 +1,18 @@
+{% comment %}
+  Frasi dei partecipanti da _data/testimonianze.yml. Parametro "max": quante mostrarne.
+{% endcomment %}
+{% assign tmax = include.max | default: 4 %}
+<section class="section{% if include.alt %} section-alt{% endif %}">
+  <div class="wrap">
+    <h2>Si arriva per la sfida, si torna cambiati</h2>
+    <div class="quotes">
+      {% for t in site.data.testimonianze limit: tmax %}
+      <figure class="quote">
+        <blockquote>"{{ t.testo }}"</blockquote>
+        <figcaption>{{ t.firma }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <p class="quote-stat">Nel questionario di fine edizione 2026, più di metà di chi ha risposto l'ha definita "una delle esperienze più belle della mia vita".</p>
+  </div>
+</section>

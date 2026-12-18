@@ -1,0 +1,137 @@
+# Testi delle pagine di ringraziamento dei moduli (layout grazie.html), nelle tre lingue.
+# guida: dopo il modulo della guida. avviso: dopo il modulo "avvisami all'apertura".
+it:
+  guida:
+    title: La guida è tua
+    kicker: Fatto
+    intro: "Puoi scaricarla subito. Ti abbiamo mandato anche il link per email, così la ritrovi quando vuoi."
+    card_h: La guida al Tembaine Desert Rally
+    card_meta: PDF · 23 pagine · italiano
+    card_btn: Scarica la guida
+    card_note: "Non vedi l'email? Controlla in Promozioni o nello spam e sposta il messaggio nella posta principale: le prossime email, compresa quella dell'apertura, arriveranno lì."
+    altre: "La guida c'è anche in"
+    passi_h: E adesso
+    passi:
+      - icona: book-open
+        h: Leggila con calma
+        p: "Parti dalla giornata tipo e da Race o Experience: sono le due pagine che aiutano di più a capire se il Tembaine fa per te."
+      - icona: circle-user-round
+        h: Crea il tuo account
+        p: "Serve per iscriversi. Se lo crei adesso e compili i tuoi dati, il giorno dell'apertura ti iscrivi in pochi minuti."
+        link: account
+        link_t: Crea l'account
+      - icona: calendar-clock
+        h: Segna la data
+        p: "Le iscrizioni aprono il 22 febbraio 2027 alle 12, con 150 posti a numero chiuso. Ti scriviamo quel giorno con il link diretto."
+  avviso:
+    title: Sei nella lista
+    kicker: Avviso attivato
+    intro: "Il giorno dell'apertura ti scriviamo per primo, con il link diretto per iscriverti. Nel frattempo puoi portarti avanti."
+    card_h: "22 febbraio 2027, ore 12"
+    card_meta: Apertura delle iscrizioni · 150 posti
+    card_p: "Chi ha già partecipato a un'edizione del Tembaine riceve l'avviso prima degli altri. Controlla che le nostre email non finiscano in Promozioni o nello spam."
+    passi_h: Per arrivare pronto all'apertura
+    passi:
+      - icona: circle-user-round
+        h: Crea l'account e compila i dati
+        p: "Anagrafica, contatti e taglia della bici: se li inserisci adesso, il 22 febbraio ti resta solo da scegliere la categoria e pagare l'acconto."
+        link: account
+        link_t: Crea l'account
+      - icona: id-card
+        h: Controlla i documenti
+        p: "Passaporto valido almeno 6 mesi dopo la fine del rally e certificato medico agonistico per il ciclismo. Meglio muoversi per tempo."
+      - icona: book-open
+        h: Leggi la guida
+        p: "Tappe, giornata tipo, roadbook, bici e packing list: 23 pagine gratuite per decidere sapendo cosa ti aspetta."
+        link: guida
+        link_t: Scarica la guida
+en:
+  guida:
+    title: The guide is yours
+    kicker: Done
+    intro: "You can download it right now. We've also emailed you the link, so you can find it again whenever you like."
+    card_h: The Tembaine Desert Rally guide
+    card_meta: PDF · 23 pages · English
+    card_btn: Download the guide
+    card_note: "Can't see the email? Check your Promotions tab or spam folder and move the message to your main inbox: our next emails, including the opening day one, will land there."
+    altre: "The guide is also available in"
+    passi_h: What next
+    passi:
+      - icona: book-open
+        h: Read it at your own pace
+        p: "Start with the typical day and with Race or Experience: those two sections help most in deciding whether Tembaine is for you."
+      - icona: circle-user-round
+        h: Create your account
+        p: "You need it to register. If you create it now and fill in your details, on opening day you'll be registered in a few minutes."
+        link: account
+        link_t: Create your account
+      - icona: calendar-clock
+        h: Save the date
+        p: "Registration opens on 22 February 2027 at 12:00 (Italian time), with 150 places strictly limited. We'll email you that day with the direct link."
+  avviso:
+    title: You're on the list
+    kicker: Alert set
+    intro: "On opening day you'll be among the first to hear from us, with the direct link to register. In the meantime, you can get ahead."
+    card_h: "22 February 2027, 12:00"
+    card_meta: Registration opens (Italian time) · 150 places
+    card_p: "Riders who have already taken part in a Tembaine edition get the alert before everyone else. Make sure our emails don't end up in Promotions or spam."
+    passi_h: Be ready for opening day
+    passi:
+      - icona: circle-user-round
+        h: Create your account and add your details
+        p: "Personal details, contacts and bike size: if you enter them now, on 22 February all that's left is choosing your category and paying the deposit."
+        link: account
+        link_t: Create your account
+      - icona: id-card
+        h: Check your documents
+        p: "A passport valid for at least 6 months after the rally ends, and a medical certificate for competitive cycling. Best to sort them out early."
+      - icona: book-open
+        h: Read the guide
+        p: "Stages, a typical day, roadbook, bikes and packing list: 23 free pages to decide knowing what lies ahead."
+        link: guida
+        link_t: Download the guide
+es:
+  guida:
+    title: La guía ya es tuya
+    kicker: Hecho
+    intro: "Puedes descargarla ahora mismo. También te hemos enviado el enlace por email, para que la encuentres cuando quieras."
+    card_h: La guía del Tembaine Desert Rally
+    card_meta: PDF · 23 páginas · español
+    card_btn: Descarga la guía
+    card_note: "¿No ves el email? Mira en Promociones o en spam y mueve el mensaje a la bandeja principal: ahí llegarán los próximos emails, incluido el de la apertura."
+    altre: "La guía también está en"
+    passi_h: Y ahora
+    passi:
+      - icona: book-open
+        h: Léela con calma
+        p: "Empieza por el día tipo y por Race o Experience: son las dos partes que más ayudan a entender si el Tembaine es para ti."
+      - icona: circle-user-round
+        h: Crea tu cuenta
+        p: "La necesitas para inscribirte. Si la creas ahora y rellenas tus datos, el día de la apertura te inscribes en pocos minutos."
+        link: account
+        link_t: Crea tu cuenta
+      - icona: calendar-clock
+        h: Apunta la fecha
+        p: "Las inscripciones abren el 22 de febrero de 2027 a las 12:00 (hora de Italia), con 150 plazas, número cerrado. Ese día te escribimos con el enlace directo."
+  avviso:
+    title: Estás en la lista
+    kicker: Aviso activado
+    intro: "El día de la apertura serás de los primeros en saberlo, con el enlace directo para inscribirte. Mientras tanto, puedes adelantar trabajo."
+    card_h: "22 de febrero de 2027, 12:00"
+    card_meta: Apertura de inscripciones (hora de Italia) · 150 plazas
+    card_p: "Quien ya ha participado en una edición del Tembaine recibe el aviso antes que nadie. Comprueba que nuestros emails no acaben en Promociones o en spam."
+    passi_h: Para llegar listo a la apertura
+    passi:
+      - icona: circle-user-round
+        h: Crea la cuenta y rellena tus datos
+        p: "Datos personales, contacto y talla de la bici: si los introduces ahora, el 22 de febrero solo te queda elegir la categoría y pagar la señal."
+        link: account
+        link_t: Crea tu cuenta
+      - icona: id-card
+        h: Revisa tus documentos
+        p: "Pasaporte válido al menos 6 meses después del final del rally y certificado médico deportivo para ciclismo. Mejor moverse con tiempo."
+      - icona: book-open
+        h: Lee la guía
+        p: "Etapas, un día tipo, roadbook, bicis y lista de equipaje: 23 páginas gratuitas para decidir sabiendo lo que te espera."
+        link: guida
+        link_t: Descarga la guía

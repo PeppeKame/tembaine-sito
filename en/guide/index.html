@@ -1,0 +1,129 @@
+---
+layout: landing
+landing: true
+lang: en
+ref: guida
+title: The free guide to the Tembaine Desert Rally
+description: "Download the complete free guide to the Tembaine Desert Rally: route, typical day, roadbook, bikes, travel and packing list. A week by e-bike in the Sahara that changes you."
+---
+{% assign ev = site.data.evento %}
+<section class="lm2-hero">
+  <div class="lm2-hero-text">
+    <p class="kicker">Free guide · 23 pages · PDF</p>
+    <h1>A week that tests you. You come home different.</h1>
+    <p class="lead">Six days by e-bike in the Tunisian Sahara: roadbook, dunes, nights under the stars and a caravan that sets off as strangers and arrives as a group. The guide has everything you need to decide whether it's for you, and to get ready.</p>
+    <div id="scarica">
+      {% include form-guida.html pref="a" titolo="Get the free guide" %}
+    </div>
+  </div>
+  <figure class="lm2-hero-photo"><img src="{{ '/assets/img/guida-hero.jpg' | relative_url }}" alt="A rider descends alone down a large wind-rippled dune"></figure>
+</section>
+
+<section class="lm2-count" data-countdown="{{ ev.apertura_iso }}">
+  <div class="wrap lm2-count-row">
+    <div class="lm2-count-item"><span class="ic ic-calendar-days" aria-hidden="true"></span><p><b><span class="cd-d">--</span> days</b>until registration opens, on {{ ev.apertura_en }}</p></div>
+    <div class="lm2-count-item"><span class="ic ic-users-round" aria-hidden="true"></span><p><b>{{ ev.posti }} places</b>in total, strictly limited. When they're gone, they're gone.</p></div>
+    <div class="lm2-count-item"><span class="ic ic-bell-ring" aria-hidden="true"></span><p><b>Early alert</b>guide readers are the first to hear when registration opens</p></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="lm2-head">
+      <p class="kicker">Why read it</p>
+      <h2>Decide knowing what lies ahead</h2>
+    </div>
+    <div class="lm2-cards">
+      <article><span class="ic ic-map" aria-hidden="true"></span><b>01</b><h3>To see if it's for you</h3><p>What a week in the desert is really like: the stages, the sand, the heat and the cold, the camps. No sugar-coating.</p></article>
+      <article><span class="ic ic-scale" aria-hidden="true"></span><b>02</b><h3>To choose well</h3><p>Race or Experience, your own bike or <a href="{{ '/noleggio-e-accompagnatori/' | relative_url }}#noleggio">a rental</a>, how much battery you need: the choices to make before you sign up.</p></article>
+      <article><span class="ic ic-backpack" aria-hidden="true"></span><b>03</b><h3>To arrive ready</h3><p>Three months of preparation, the roadbook explained, a packing list to tick off. You'll keep using it after you register.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap media-split lm2-rumore">
+    <figure><img src="{{ '/assets/img/rumore.jpg' | relative_url }}" alt="A rider cornering on sand throws up a cloud of dust among the dunes" loading="lazy" style="object-position:56% 50%"></figure>
+    <div>
+      <p class="kicker">The desert</p>
+      <h2>The noise stays at home</h2>
+      <ul class="lm2-points">
+        <li><span class="ic ic-wind" aria-hidden="true"></span><div><strong>The desert</strong>No notifications, no rush. Just the track, the wind and sand that changes colour with the light.</div></li>
+        <li><span class="ic ic-users" aria-hidden="true"></span><div><strong>The caravan</strong>You ride together, wait for each other, help each other. After six days, the person next to you is no longer a stranger.</div></li>
+        <li><span class="ic ic-house" aria-hidden="true"></span><div><strong>Coming home</strong>You come back with a lighter head and the feeling of having done something big.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<figure class="photo-band">
+  <img src="{{ '/assets/img/claim.jpg' | relative_url }}" alt="A hug at the finish, the jersey reads Let the desert set you free" loading="lazy">
+  <figcaption><div class="wrap">You start as strangers, you finish together</div></figcaption>
+</figure>
+
+<section class="section">
+  <div class="wrap">
+    <h2>23 pages to arrive ready</h2>
+    <ul class="lm-list">
+      <li>How the rally works, stage by stage</li>
+      <li>A typical day, from dawn to the bivouac</li>
+      <li>Race or Experience: which one suits you</li>
+      <li>How to read a roadbook</li>
+      <li>The bike, the battery and the Sand Factor</li>
+      <li>Where you sleep, what you eat</li>
+      <li>Safety and support</li>
+      <li>Travel, documents, eSIM and dinars</li>
+      <li>Three months of preparation</li>
+      <li>Water and food on the stage: hydration pack, salts, snacks and supplements</li>
+      <li>The complete packing list, to tick off</li>
+      <li>Fees and registration</li>
+      <li>The desert as it really is: what to expect</li>
+      <li>Stories from those who've been</li>
+    </ul>
+    <div class="lm-pages">
+      <figure><img src="{{ '/assets/img/guida/en/copertina.jpg' | relative_url }}" alt="Guide cover" loading="lazy"><figcaption>The cover</figcaption></figure>
+      <figure><img src="{{ '/assets/img/guida/en/benvenuti.jpg' | relative_url }}" alt="Welcome page by Alessandro Bettini" loading="lazy"><figcaption>Alessandro's welcome</figcaption></figure>
+      <figure><img src="{{ '/assets/img/guida/en/roadbook.jpg' | relative_url }}" alt="Page about the roadbook" loading="lazy"><figcaption>Reading the roadbook</figcaption></figure>
+      <figure><img src="{{ '/assets/img/guida/en/packing-list.jpg' | relative_url }}" alt="Packing list page" loading="lazy"><figcaption>The packing list</figcaption></figure>
+    </div>
+    <p style="margin-top:24px">In English, Italian and Spanish. Download it straight away, and we'll email it to you too, as a PDF you can read offline.</p>
+  </div>
+</section>
+
+{% include testimonianze-strip.html %}
+
+<section class="section section-dark lm2-quote">
+  <div class="wrap lm2-quote-row">
+    <figure><img src="{{ '/assets/img/alessandro.jpg' | relative_url }}" alt="Alessandro Bettini" loading="lazy"></figure>
+    <blockquote>
+      <p>«Ride with us for a week in the desert, and you'll come home a different person.»</p>
+      <cite><b>Alessandro Bettini</b>Founder of the Tembaine Desert Rally</cite>
+    </blockquote>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap lm2-faq">
+    <div class="lm2-faq-head">
+      <p class="kicker">Before you download</p>
+      <h2>Four quick answers</h2>
+      <p>Got another question? <a href="mailto:{{ site.email }}">Write to us</a>: we answer in English.</p>
+    </div>
+    <div class="faq-group">
+      <details open><summary>Is it free?</summary><div><p>Yes. Leave your name and email and download it straight away.</p></div></details>
+      <details><summary>What format is it?</summary><div><p>A PDF to read on your phone, even offline, or to print. When we update it, the link in the email stays the same.</p></div></details>
+      <details><summary>Does it register me for the rally?</summary><div><p>No. You only register if and when you want to. We'll write to you when registration opens, on {{ ev.apertura_en }}.</p></div></details>
+      <details><summary>Will I get other emails?</summary><div><p>A few emails about Tembaine until registration opens. Unsubscribe with one click whenever you like.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section lm-final">
+  <div class="wrap grid-2" style="align-items:center">
+    <div>
+      <h2>The first step is reading</h2>
+      <p>No commitment: download the guide, read it at your own pace and decide. If you want to talk it through, you'll get an answer from us, not a call centre.</p>
+    </div>
+    {% include form-guida.html pref="b" titolo="Send me the guide" %}
+  </div>
+</section>

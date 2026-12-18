@@ -1,0 +1,48 @@
+# English menu. Pages not yet translated link to the Italian page (marked "in Italian").
+gruppi:
+  - titolo: The rally
+    voci:
+      - titolo: How it works
+        url: /il-rally/
+        testo: Stages, roadbook and a typical day (in Italian for now)
+      - titolo: Safety
+        url: /sicurezza/
+        testo: Doctor, tracking, recovery and workshop (in Italian for now)
+      - titolo: Road to Tembaine
+        url: /en/road-to-tembaine/
+        testo: Warm-up days in Italy
+      - titolo: Editions and media
+        url: /edizioni-e-media/
+        testo: 2024, 2025, 2026 and the press (in Italian for now)
+  - titolo: Take part
+    voci:
+      - titolo: Categories and fees
+        url: /en/categories/
+        testo: Race or Experience, prices and payments
+      - titolo: What's included
+        url: /cosa-e-incluso/
+        testo: Flights, hotels, meals, support and bikes (in Italian for now)
+      - titolo: Rental and companions
+        url: /noleggio-e-accompagnatori/
+        testo: E-bike rental and non-riding companions (in Italian for now)
+      - titolo: Rules
+        url: /regolamento/
+        testo: From e-bikes to penalties (in Italian for now)
+      - titolo: FAQ
+        url: /faq/
+        testo: Level, battery, navigation, travel (in Italian for now)
+  - titolo: About us
+    url: /chi-siamo/
+org:
+  - titolo: About us
+    url: /chi-siamo/
+  - titolo: Contact
+    url: /contatti/
+  - titolo: Press area
+    url: /en/press/
+  - titolo: Terms of sale
+    url: /condizioni-di-vendita/
+  - titolo: Refunds and cancellations
+    url: /rimborsi/
+  - titolo: Privacy and cookies
+    url: /privacy/

@@ -1,0 +1,12 @@
+{% assign L = page.lang | default: 'it' %}{% assign t = site.data.t[L] %}
+{% unless page.ref == 'guida' or page.ref == 'guida-grazie' or page.no_guida_band %}
+<section class="guida-band">
+  <div class="wrap cta-row">
+    <div>
+      <h2>{{ t.banda_h }}</h2>
+      <p>{{ t.banda_p }}</p>
+    </div>
+    <a class="btn btn-sun" href="{{ t.guida_url | relative_url }}">{{ t.scarica_guida }}</a>
+  </div>
+</section>
+{% endunless %}

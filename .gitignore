@@ -1,0 +1,12 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+Gemfile.lock
+.DS_Store
+
+# Materiale di lavoro che resta sul Mac e non va online (il repo GitHub Pages può essere pubblico)
+_to_delete/
+_archivio/
+_mockup/
+DA-FARE.md
+tools/

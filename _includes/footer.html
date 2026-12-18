@@ -1,0 +1,43 @@
+{% include lang-vars.html %}
+{% include guida-banner.html %}
+<footer class="site-footer" style="background-image:url('{{ '/assets/img/orme.jpg' | relative_url }}')">
+  <div class="wrap">
+    <p class="footer-claim">Let the desert<br><em>set you free</em></p>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img class="logo-f" src="{{ '/assets/img/logo-tembaine-white.png' | relative_url }}" alt="Tembaine Desert Rally" width="180" height="74" loading="lazy">
+        <p>{{ t.footer_p }}</p>
+        <div class="footer-social">
+          <a href="{{ site.instagram }}" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></svg></a>
+          <a href="{{ site.facebook }}" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><path d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4a20 20 0 0 0-2.3-.1c-2.3 0-3.8 1.4-3.8 3.9v2.3H9v3h2.5V21"/></svg></a>
+        </div>
+      </div>
+      {% for gruppo in nav.gruppi %}{% if gruppo.voci %}
+      <nav aria-label="{{ gruppo.titolo }}">
+        <h4>{{ gruppo.titolo }}</h4>
+        {% for voce in gruppo.voci %}<a href="{{ voce.url | relative_url }}">{{ voce.titolo }}</a>{% endfor %}
+        {% if forloop.index == 2 %}<a href="{{ t.guida_url | relative_url }}">{{ t.guida_gratuita }}</a>{% if L == 'it' %}<a href="{{ '/app/' | relative_url }}">Area iscritti e app</a>{% endif %}{% endif %}
+      </nav>
+      {% endif %}{% endfor %}
+      <nav aria-label="{{ t.organizzazione }}">
+        <h4>{{ t.organizzazione }}</h4>
+        {% for voce in nav.org %}<a href="{{ voce.url | relative_url }}">{{ voce.titolo }}</a>{% endfor %}
+      </nav>
+      <div class="footer-contact">
+        <h4>{{ t.contatti }}</h4>
+        <p><span class="ic ic-mail" aria-hidden="true"></span><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+        <p><span class="ic ic-phone" aria-hidden="true"></span><a href="tel:+390697842449">+39 06 9784 2449</a></p>
+        <p><span class="ic ic-map-pin" aria-hidden="true"></span><span>Via della Muratella 1735<br>00054 Fiumicino (RM)</span></p>
+        {% if site.portale_attivo %}<a class="hdr-account footer-account" href="{{ site.portale_account | relative_url }}"><span class="ic ic-circle-user-round" aria-hidden="true"></span><span class="acc-t"><small>{{ t.area_iscritti }}</small>{{ t.accedi }}</span></a>{% endif %}
+      </div>
+    </div>
+    <div class="legal">
+      <span>© {{ site.time | date: '%Y' }} S.S.D. Tembaine Desert Rally · Fiumicino (RM)</span>
+      <span class="legal-lang" aria-label="{{ t.lingua }}">
+        <a href="{{ alt_it | relative_url }}" lang="it"{% if L == 'it' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/it.svg' | relative_url }}" alt="">IT</a>
+        <a href="{{ alt_en | relative_url }}" lang="en"{% if L == 'en' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/en.svg' | relative_url }}" alt="">EN</a>
+        <a href="{{ alt_es | relative_url }}" lang="es"{% if L == 'es' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/es.svg' | relative_url }}" alt="">ES</a>
+      </span>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,161 @@
+---
+layout: rich
+lang: en
+ref: categorie
+no_cta: true
+hero_img: /assets/img/categorie-hero.jpg
+hero_pos: center 60%
+title: Categories and fees
+kicker: Race and Experience
+intro: "Same desert, same caravan, two different ways to live it."
+description: Race and Experience compared - rules, navigation, support and fees for the Tembaine Desert Rally.
+---
+{% assign ev = site.data.evento %}
+<section class="rich-intro">
+  <div class="wrap">
+    {% include edizione-2027.html %}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {% include categorie-cards.html %}
+  </div>
+</section>
+
+<section class="section section-alt vs">
+  <div class="wrap">
+    <p class="kicker">Side by side</p>
+    <h2>Race and Experience</h2>
+
+    <div class="vs-grid">
+      <article class="vs-card vs-race">
+        <header><span>Race</span><small>The timed race</small></header>
+        <dl>
+          <div><dt><span class="ic ic-user" aria-hidden="true"></span>For</dt><dd>Riders who want a real race and a classification</dd></div>
+          <div><dt><span class="ic ic-trophy" aria-hidden="true"></span>Classification</dt><dd>Overall on time, with a leader's jersey</dd></div>
+          <div><dt><span class="ic ic-compass" aria-hidden="true"></span>Navigation</dt><dd>Roadbook only</dd></div>
+          <div><dt><span class="ic ic-route" aria-hidden="true"></span>Distance</dt><dd>Full route</dd></div>
+        </dl>
+      </article>
+      <article class="vs-card vs-exp">
+        <header><span>Experience</span><small>The rally without the clock</small></header>
+        <dl>
+          <div><dt><span class="ic ic-user" aria-hidden="true"></span>For</dt><dd>Riders who want the desert without the clock</dd></div>
+          <div><dt><span class="ic ic-trophy" aria-hidden="true"></span>Classification</dt><dd>None, but you can ride single stages in Race mode</dd></div>
+          <div><dt><span class="ic ic-compass" aria-hidden="true"></span>Navigation</dt><dd>Roadbook and GPX track</dd></div>
+          <div><dt><span class="ic ic-route" aria-hidden="true"></span>Distance</dt><dd>About 35% shorter</dd></div>
+        </dl>
+      </article>
+    </div>
+
+    <div class="vs-common">
+      <p class="vs-common-label">For both</p>
+      <ul>
+        <li><span class="ic ic-wrench" aria-hidden="true"></span>Mechanical support at the end of each stage</li>
+        <li><span class="ic ic-bed-double" aria-hidden="true"></span>Nights in hotels and desert camps</li>
+        <li><span class="ic ic-ticket" aria-hidden="true"></span>Same fee, from {{ ev.quote.early_bird }}</li>
+      </ul>
+    </div>
+
+    <div class="vs-detail">
+      <div class="vs-col">
+        <p class="vs-tag vs-tag-race">Race</p>
+        <h3>A real race, the same rules for everyone</h3>
+        <p>Special stages with waypoints to hit in order, navigation by roadbook only, an overall classification on time and a leader's jersey.</p>
+        <ul class="icon-list compact">
+          <li><span class="ic ic-scroll-text" aria-hidden="true"></span><div>Rules published before registration opens</div></li>
+          <li><span class="ic ic-battery-charging" aria-hidden="true"></span><div>Checks on bikes and batteries</div></li>
+          <li><span class="ic ic-clock" aria-hidden="true"></span><div>Results published every evening at the same time</div></li>
+          <li><span class="ic ic-hourglass" aria-hidden="true"></span><div>30 minutes to lodge a complaint</div></li>
+        </ul>
+      </div>
+      <div class="vs-col">
+        <p class="vs-tag vs-tag-exp">Experience</p>
+        <h3>The desert, with less pressure</h3>
+        <p>You don't need to be an experienced cyclist: good base fitness is enough. Same stages and same caravan, with more margin and no clock.</p>
+        <ul class="icon-list compact">
+          <li><span class="ic ic-trending-down" aria-hidden="true"></span><div>About a third fewer kilometres</div></li>
+          <li><span class="ic ic-megaphone" aria-hidden="true"></span><div>Later starts or earlier finishes, announced at the briefing</div></li>
+          <li><span class="ic ic-map" aria-hidden="true"></span><div>You get the GPX track as well as the roadbook</div></li>
+          <li><span class="ic ic-flag" aria-hidden="true"></span><div>If a stage inspires you, ride it in Race mode</div></li>
+        </ul>
+      </div>
+    </div>
+    <p class="vs-rules">The full rules for both categories are in the <a href="{{ '/regolamento/' | relative_url }}">rulebook</a> (in Italian for now).</p>
+  </div>
+</section>
+
+<section class="section listino">
+  <div class="wrap">
+    <p class="kicker">2027 fees</p>
+    <h2>One price list, the same for everyone</h2>
+    <p class="listino-lead">No different prices from person to person: the only thing that matters is when you register. What the fee covers is explained in <a href="{{ '/cosa-e-incluso/' | relative_url }}">What's included</a> (in Italian for now).</p>
+
+    <ol class="rail rail-2">
+      <li class="tier tier-early">
+        <span class="rail-dot" aria-hidden="true"></span>
+        <p class="rail-when">From 22 February to {{ ev.quote.early_bird_scadenza_en }}</p>
+        <div class="price-box">
+          <p class="price-name">Early bird</p>
+          <p class="price-num">{{ ev.quote.early_bird }}</p>
+          <p class="price-note">The lowest price, for those who register first.</p>
+          <span class="price-chip">€300 less than the standard fee</span>
+        </div>
+      </li>
+      <li class="tier tier-std">
+        <span class="rail-dot" aria-hidden="true"></span>
+        <p class="rail-when">From {{ ev.quote.standard_dal_en }} to {{ ev.chiusura_en }}, if places remain</p>
+        <div class="price-box">
+          <p class="price-name">Standard fee</p>
+          <p class="price-num">{{ ev.quote.standard }}</p>
+          <p class="price-note">Same experience, your choice of category.</p>
+        </div>
+      </li>
+    </ol>
+
+    <div class="pay-wrap">
+      <h3 class="pay-title">How to pay</h3>
+      <ol class="rail rail-3 pay-rail">
+        <li>
+          <span class="rail-dot rail-ic" aria-hidden="true"><span class="ic ic-wallet"></span></span>
+          <p class="rail-when">When you register</p>
+          <p class="pay-big">{{ ev.quote.acconto }}</p>
+          <p class="pay-what"><strong>Non-refundable deposit.</strong> It secures your place.</p>
+        </li>
+        <li>
+          <span class="rail-dot rail-ic" aria-hidden="true"><span class="ic ic-calendar-clock"></span></span>
+          <p class="rail-when">By 15 April</p>
+          <p class="pay-big">50%</p>
+          <p class="pay-what"><strong>First balance instalment.</strong> Half of the remaining fee.</p>
+        </li>
+        <li>
+          <span class="rail-dot rail-ic" aria-hidden="true"><span class="ic ic-calendar-check"></span></span>
+          <p class="rail-when">By 15 September</p>
+          <p class="pay-big">The rest</p>
+          <p class="pay-what"><strong>Second balance instalment.</strong> And you're ready to go.</p>
+        </li>
+      </ol>
+      <ul class="pay-methods">
+        <li><span class="ic ic-credit-card" aria-hidden="true"></span><div><strong>Card</strong>Directly in the rider portal.</div></li>
+        <li><span class="ic ic-shield-check" aria-hidden="true"></span><div><strong>Stripe</strong>Secure online payment.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{% include countdown-feature.html foto="/assets/img/cd-categorie.jpg" %}
+
+<section class="section">
+  <div class="wrap">
+    <h2>What you need to take part</h2>
+    <ul class="icon-list cols">
+      <li><span class="ic ic-user-check" aria-hidden="true"></span><div><strong>Be over 18</strong>The rally is open to adults only.</div></li>
+      <li><span class="ic ic-bike" aria-hidden="true"></span><div><strong>A compliant e-bike</strong>Your own, as per the rules, or <a href="{{ '/noleggio-e-accompagnatori/' | relative_url }}">a rental</a>.</div></li>
+      <li><span class="ic ic-stethoscope" aria-hidden="true"></span><div><strong>Medical certificate</strong>For competitive cycling, valid until the last day of the rally. Riders from outside Italy can use the Tembaine template.</div></li>
+      <li><span class="ic ic-id-card" aria-hidden="true"></span><div><strong>Passport</strong>Valid for at least 6 months after the rally ends.</div></li>
+      <li><span class="ic ic-badge-check" aria-hidden="true"></span><div><strong>Sports membership card</strong>If you don't have one, you get it when you register.</div></li>
+    </ul>
+  </div>
+</section>
+{% include cta-iscrizione.html %}

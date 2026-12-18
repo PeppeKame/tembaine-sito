@@ -1,0 +1,87 @@
+# Menu della testata (v2, 15/12/2026): tre voci, due con sottomenu.
+gruppi:
+  - titolo: Il rally
+    voci:
+      - titolo: Come funziona
+        url: /il-rally/
+        testo: Tappe, roadbook e una giornata tipo nel deserto
+      - titolo: Sicurezza
+        url: /sicurezza/
+        testo: Medico, tracking, recuperi e officina
+      - titolo: Road to Tembaine
+        url: /road-to-tembaine/
+        testo: Le giornate di avvicinamento in Italia
+      - titolo: Edizioni e media
+        url: /edizioni-e-media/
+        testo: 2024, 2025, 2026 e cosa ne hanno scritto
+  - titolo: Partecipa
+    voci:
+      - titolo: Categorie e quote
+        url: /categorie/
+        testo: Race o Experience, prezzi e pagamenti
+      - titolo: Cosa è incluso
+        url: /cosa-e-incluso/
+        testo: Voli, hotel, pasti, assistenza e bici
+      - titolo: Noleggio e accompagnatori
+        url: /noleggio-e-accompagnatori/
+        testo: E-bike a noleggio e chi viene senza pedalare
+      - titolo: Regolamento
+        url: /regolamento/
+        testo: Le regole del rally, dalle e-bike alle penalità
+      - titolo: Domande frequenti
+        url: /faq/
+        testo: Livello, batteria, navigazione, viaggio
+  - titolo: Chi siamo
+    url: /chi-siamo/
+
+# Colonna Organizzazione del piè di pagina
+org:
+  - titolo: Chi siamo
+    url: /chi-siamo/
+  - titolo: Contatti
+    url: /contatti/
+  - titolo: Area stampa
+    url: /stampa/
+  - titolo: Condizioni di vendita
+    url: /condizioni-di-vendita/
+  - titolo: Rimborsi e cancellazioni
+    url: /rimborsi/
+  - titolo: Privacy e cookie
+    url: /privacy/
+
+# Vecchio menu piatto (non più usato nella testata, resta per riferimento).
+# Menu principale (italiano). Le versioni EN ed ES si aggiungono qui sotto quando le pagine sono pronte.
+it:
+  - titolo: Il rally
+    url: /il-rally/
+  - titolo: Categorie e quote
+    url: /categorie/
+  - titolo: Cosa è incluso
+    url: /cosa-e-incluso/
+  - titolo: Sicurezza
+    url: /sicurezza/
+  - titolo: Road to Tembaine
+    url: /road-to-tembaine/
+  - titolo: Chi siamo
+    url: /chi-siamo/
+  - titolo: FAQ
+    url: /faq/
+  - titolo: Guida gratuita
+    url: /guida/
+footer:
+  - titolo: Area iscritti e app
+    url: /app/
+  - titolo: Noleggio e accompagnatori
+    url: /noleggio-e-accompagnatori/
+  - titolo: Edizioni e media
+    url: /edizioni-e-media/
+  - titolo: Contatti
+    url: /contatti/
+  - titolo: Regolamento
+    url: /regolamento/
+  - titolo: Condizioni di vendita
+    url: /condizioni-di-vendita/
+  - titolo: Privacy
+    url: /privacy/
+  - titolo: Rimborsi
+    url: /rimborsi/

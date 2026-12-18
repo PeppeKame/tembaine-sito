@@ -1,0 +1,190 @@
+# Area stampa (pagine /stampa/, /en/press/, /es/prensa/) e comunicato stampa 2027 nelle tre lingue.
+# Gli stessi testi generano i PDF del comunicato (tools/press_kit.py): se cambi qui, rigenera PDF e ZIP.
+foto:
+  - file: 01-carovana-tra-le-dune
+    it: La carovana del Tembaine attraversa la pianura tra le dune
+    en: The Tembaine caravan crosses the plain between the dunes
+    es: La caravana del Tembaine cruza la llanura entre las dunas
+  - file: 02-carovana-controluce
+    it: I rider in fila controluce, con gli altopiani del sud tunisino sullo sfondo
+    en: Riders in single file against the light, with the plateaus of southern Tunisia behind
+    es: Los riders en fila a contraluz, con las mesetas del sur de Túnez al fondo
+  - file: 03-partenza-di-tappa
+    it: La partenza di una tappa tra le dune, edizione 2026
+    en: A stage start among the dunes, 2026 edition
+    es: La salida de una etapa entre las dunas, edición 2026
+  - file: 04-impennata-sulla-duna
+    it: Un rider in impennata sulla cresta di una duna
+    en: A rider pulling a wheelie on a dune crest
+    es: Un rider haciendo un caballito en la cresta de una duna
+  - file: 05-tre-rider-tra-le-dune
+    it: Tre rider affrontano le dune morbide di una prova speciale
+    en: Three riders tackle the soft dunes of a special stage
+    es: Tres riders afrontan las dunas blandas de una especial
+  - file: 06-rider-sulla-sabbia
+    it: Un rider da solo sulla sabbia increspata dal vento
+    en: A lone rider on wind-rippled sand
+    es: Un rider solo sobre la arena rizada por el viento
+  - file: 07-caduta-nella-sabbia
+    it: Una caduta nella sabbia morbida, mentre altri spingono le bici sulla duna
+    en: A fall in soft sand while others push their bikes up the dune
+    es: Una caída en la arena blanda mientras otros empujan la bici duna arriba
+  - file: 08-curva-al-campo
+    it: Una curva nella sabbia davanti alle tende del campo
+    en: Carving through the sand in front of the camp tents
+    es: Una curva en la arena delante de las tiendas del campamento
+  - file: 09-arrivo-tra-gli-applausi
+    it: Un rider arriva in cima alla salita, accolto dagli applausi della gente del posto
+    en: A rider reaches the top of the climb, cheered on by local people
+    es: Un rider llega a lo alto de la subida entre los aplausos de la gente del lugar
+  - file: 10-discesa-dalla-duna
+    it: Un rider scende da solo lungo una grande duna
+    en: A rider descends alone down a large dune
+    es: Un rider baja solo por una gran duna
+  - file: 11-gruppo-su-pista
+    it: Il gruppo avanza su una pista di pietre e polvere
+    en: The group rides along a track of stones and dust
+    es: El grupo avanza por una pista de piedras y polvo
+  - file: 12-alessandro-bettini-fondatore
+    it: Alessandro Bettini, fondatore del Tembaine Desert Rally
+    en: Alessandro Bettini, founder of the Tembaine Desert Rally
+    es: Alessandro Bettini, fundador del Tembaine Desert Rally
+
+it:
+  title: Area stampa
+  kicker: Giornalisti, testate e creator
+  intro: "Comunicato, numeri, foto e loghi per raccontare il Tembaine Desert Rally. Liberi per l'uso editoriale, con il credito indicato."
+  scarica_h: Il press kit completo
+  scarica_p: "Un unico file con il comunicato in tre lingue, 12 foto, i loghi e le note d'uso."
+  scarica_btn: Scarica il press kit (ZIP)
+  comunicato_btn: Comunicato (PDF)
+  zip_meta: ZIP · circa 10 MB
+  com_kicker: Comunicato stampa · dicembre 2026
+  com_title: "Tembaine Desert Rally 2027: il rally in e-bike nel Sahara tunisino apre le iscrizioni il 22 febbraio"
+  com_sub: "Quarta edizione per la gara a tappe che porta 150 persone tra canyon, laghi salati e dune del sud della Tunisia. Due categorie, Race ed Experience, e posti a numero chiuso."
+  com_body:
+    - "Il Tembaine Desert Rally torna nel 2027 con la sua quarta edizione. Le iscrizioni aprono il 22 febbraio 2027 alle 12 sul sito tembainedesertrally.com, con 150 posti a numero chiuso tra le due categorie."
+    - "Il rally nasce da un viaggio di Alessandro Bettini nel sud della Tunisia: tra una tappa e l'altra in moto, Alessandro esplora le dune in e-bike e capisce che lì c'è qualcosa di nuovo, un rally nel deserto alla portata di chi pedala. Dalla prima edizione del 2024, con una cinquantina di pionieri, il Tembaine è cresciuto fino a portare nel Sahara una carovana di circa 150 persone nel 2026, tra rider, staff, fotografi e videomaker."
+    - "Sei giornate di gara tra canyon, chott e le dune del Grand Erg Orientale, con trasferimenti, prove speciali e navigazione con il roadbook. La categoria Race è cronometrata, con classifica generale e maglia del leader; la categoria Experience è pensata per chi vuole il deserto senza cronometro, con circa un terzo dei chilometri in meno e la traccia GPX oltre al roadbook. Le notti si alternano tra hotel nelle oasi e campi tendati nel deserto."
+    - "Ogni sera il Tembaine Bar raccoglie il racconto della giornata con campioni, staff e partecipanti. Dal 2025 una parte di ogni iscrizione sostiene progetti solidali nel sud della Tunisia, con l'associazione Bambini nel Deserto."
+    - "Prima della partenza, la Road to Tembaine porta in Italia giornate di avvicinamento in primavera per imparare il roadbook e provare la guida sulla sabbia. Le date dell'edizione 2027 sono in definizione e saranno comunicate a breve."
+  com_quote: "«Se vieni a pedalare una settimana con noi nel deserto, quando torni sei una persona diversa.»"
+  com_quote_by: Alessandro Bettini, fondatore del Tembaine Desert Rally
+  numeri_h: Il Tembaine in numeri
+  numeri:
+    - n: "4ª"
+      t: edizione nel 2027, la prima nel 2024
+    - n: "6"
+      t: giornate di gara nel sud della Tunisia
+    - n: "150"
+      t: posti a numero chiuso, tra Race ed Experience
+    - n: "2"
+      t: categorie, Race ed Experience
+  foto_h: Foto
+  foto_p: "Libere per l'uso editoriale sul Tembaine Desert Rally, con il credito «Foto Tembaine Desert Rally». Per la stampa su carta chiedici gli originali ad alta risoluzione."
+  foto_dl: Scarica
+  loghi_h: Loghi
+  loghi_p: "Vettoriali (SVG e PDF) e PNG ad alta risoluzione con sfondo trasparente."
+  loghi:
+    - {file: colori-fondo-chiaro, t: "A colori, per fondi chiari", bg: light}
+    - {file: nero, t: "Nero", bg: light}
+    - {file: giallo, t: "Giallo, per fondi scuri", bg: dark}
+    - {file: bianco, t: "Bianco, per fondi scuri", bg: dark}
+  loghi_pdf: Tutte le versioni (PDF vettoriale)
+  media_h: Hanno raccontato il Tembaine
+  contatto_h: Contatto stampa
+  contatto_nome: Peppe Esposto
+  contatto_p: "Interviste, accrediti, foto ad alta risoluzione e video: scrivici, ti rispondiamo noi."
+  pdf_lang: italiano
+en:
+  title: Press area
+  kicker: Journalists, media and creators
+  intro: "Press release, key figures, photos and logos to tell the story of the Tembaine Desert Rally. Free for editorial use, with the credit shown."
+  scarica_h: The complete press kit
+  scarica_p: "One file with the press release in three languages, 12 photos, the logos and usage notes."
+  scarica_btn: Download the press kit (ZIP)
+  comunicato_btn: Press release (PDF)
+  zip_meta: ZIP · about 10 MB
+  com_kicker: Press release · December 2026
+  com_title: "Tembaine Desert Rally 2027: the e-bike rally in the Tunisian Sahara opens registration on 22 February"
+  com_sub: "Fourth edition for the stage race that takes 150 people through the canyons, salt lakes and dunes of southern Tunisia. Two categories, Race and Experience, and strictly limited places."
+  com_body:
+    - "The Tembaine Desert Rally returns in 2027 for its fourth edition. Registration opens on 22 February 2027 at 12:00 (Italian time) at tembainedesertrally.com, with 150 places strictly limited across the two categories."
+    - "The rally was born from a trip Alessandro Bettini made to southern Tunisia: between motorbike stages, he explored the dunes on an e-bike and realised there was something new out there, a desert rally within reach of anyone who rides a bike. Since the first edition in 2024, with around fifty pioneers, Tembaine has grown to bring a caravan of around 150 people into the Sahara in 2026, including riders, staff, photographers and videomakers."
+    - "Six days of racing through canyons, chotts and the dunes of the Grand Erg Oriental, with transfers, special stages and roadbook navigation. The Race category is timed, with an overall classification and a leader's jersey; the Experience category is designed for those who want the desert without the clock, with about a third fewer kilometres and a GPX track as well as the roadbook. Nights alternate between oasis hotels and tented desert camps."
+    - "Every evening the Tembaine Bar gathers the story of the day with champions, staff and riders. Since 2025, part of every entry fee has supported charity projects in southern Tunisia, together with the association Bambini nel Deserto."
+    - "Before departure, Road to Tembaine brings warm-up days to Italy in spring, to learn the roadbook and practise riding on sand. The dates of the 2027 edition are being finalised and will be announced soon."
+  com_quote: "«Ride with us for a week in the desert, and you'll come home a different person.»"
+  com_quote_by: Alessandro Bettini, founder of the Tembaine Desert Rally
+  numeri_h: Tembaine in figures
+  numeri:
+    - n: "4th"
+      t: edition in 2027, the first in 2024
+    - n: "6"
+      t: race days in southern Tunisia
+    - n: "150"
+      t: places, strictly limited, across Race and Experience
+    - n: "2"
+      t: categories, Race and Experience
+  foto_h: Photos
+  foto_p: "Free for editorial use about the Tembaine Desert Rally, credited «Photo Tembaine Desert Rally». For print, ask us for the high-resolution originals."
+  foto_dl: Download
+  loghi_h: Logos
+  loghi_p: "Vector (SVG and PDF) and high-resolution PNG with transparent background."
+  loghi:
+    - {file: colori-fondo-chiaro, t: "Full colour, for light backgrounds", bg: light}
+    - {file: nero, t: "Black", bg: light}
+    - {file: giallo, t: "Yellow, for dark backgrounds", bg: dark}
+    - {file: bianco, t: "White, for dark backgrounds", bg: dark}
+  loghi_pdf: All versions (vector PDF)
+  media_h: Media coverage
+  contatto_h: Press contact
+  contatto_nome: Peppe Esposto
+  contatto_p: "Interviews, accreditation, high-resolution photos and video: write to us and we'll get back to you."
+  pdf_lang: English
+es:
+  title: Área de prensa
+  kicker: Periodistas, medios y creadores
+  intro: "Nota de prensa, cifras, fotos y logotipos para contar el Tembaine Desert Rally. Libres para uso editorial, con el crédito indicado."
+  scarica_h: El press kit completo
+  scarica_p: "Un único archivo con la nota de prensa en tres idiomas, 12 fotos, los logotipos y las condiciones de uso."
+  scarica_btn: Descarga el press kit (ZIP)
+  comunicato_btn: Nota de prensa (PDF)
+  zip_meta: ZIP · unos 10 MB
+  com_kicker: Nota de prensa · diciembre de 2026
+  com_title: "Tembaine Desert Rally 2027: el rally en e-bike por el Sáhara tunecino abre inscripciones el 22 de febrero"
+  com_sub: "Cuarta edición de la carrera por etapas que lleva a 150 personas por los cañones, lagos salados y dunas del sur de Túnez. Dos categorías, Race y Experience, y plazas limitadas."
+  com_body:
+    - "El Tembaine Desert Rally vuelve en 2027 con su cuarta edición. Las inscripciones abren el 22 de febrero de 2027 a las 12:00 (hora de Italia) en tembainedesertrally.com, con 150 plazas, número cerrado, entre las dos categorías."
+    - "El rally nace de un viaje de Alessandro Bettini al sur de Túnez: entre una etapa y otra en moto, explora las dunas en e-bike y entiende que ahí hay algo nuevo, un rally en el desierto al alcance de quien pedalea. Desde la primera edición de 2024, con una cincuentena de pioneros, el Tembaine ha crecido hasta llevar al Sáhara una caravana de unas 150 personas en 2026, entre riders, staff, fotógrafos y videomakers."
+    - "Seis jornadas de carrera entre cañones, chotts y las dunas del Gran Erg Oriental, con enlaces, especiales y navegación con roadbook. La categoría Race es cronometrada, con clasificación general y maillot de líder; la categoría Experience está pensada para quien quiere el desierto sin cronómetro, con alrededor de un tercio menos de kilómetros y el track GPX además del roadbook. Las noches se alternan entre hoteles en los oasis y campamentos de tiendas en el desierto."
+    - "Cada noche el Tembaine Bar reúne el relato del día con campeones, staff y participantes. Desde 2025 una parte de cada inscripción apoya proyectos solidarios en el sur de Túnez, junto a la asociación Bambini nel Deserto."
+    - "Antes de la salida, la Road to Tembaine lleva a Italia jornadas de preparación en primavera para aprender el roadbook y practicar sobre la arena. Las fechas de la edición 2027 se están definiendo y se comunicarán pronto."
+  com_quote: "«Si vienes a pedalear una semana con nosotros por el desierto, cuando vuelves eres otra persona.»"
+  com_quote_by: Alessandro Bettini, fundador del Tembaine Desert Rally
+  numeri_h: El Tembaine en cifras
+  numeri:
+    - n: "4.ª"
+      t: edición en 2027, la primera en 2024
+    - n: "6"
+      t: jornadas de carrera en el sur de Túnez
+    - n: "150"
+      t: plazas, número cerrado, entre Race y Experience
+    - n: "2"
+      t: categorías, Race y Experience
+  foto_h: Fotos
+  foto_p: "Libres para uso editorial sobre el Tembaine Desert Rally, con el crédito «Foto Tembaine Desert Rally». Para prensa en papel, pídenos los originales en alta resolución."
+  foto_dl: Descargar
+  loghi_h: Logotipos
+  loghi_p: "Vectoriales (SVG y PDF) y PNG en alta resolución con fondo transparente."
+  loghi:
+    - {file: colori-fondo-chiaro, t: "A color, para fondos claros", bg: light}
+    - {file: nero, t: "Negro", bg: light}
+    - {file: giallo, t: "Amarillo, para fondos oscuros", bg: dark}
+    - {file: bianco, t: "Blanco, para fondos oscuros", bg: dark}
+  loghi_pdf: Todas las versiones (PDF vectorial)
+  media_h: Han contado el Tembaine
+  contatto_h: Contacto de prensa
+  contatto_nome: Peppe Esposto
+  contatto_p: "Entrevistas, acreditaciones, fotos en alta resolución y vídeo: escríbenos y te respondemos."
+  pdf_lang: español

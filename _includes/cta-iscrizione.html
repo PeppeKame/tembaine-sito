@@ -1,0 +1,27 @@
+{% comment %}
+  Fascia finale per l'iscrizione. Cambia da sola all'apertura delle iscrizioni (data in _data/evento.yml).
+  Prima: crea l'account e ricevi l'avviso. Dopo: prenota il posto sul portale.
+{% endcomment %}
+{% assign ev = site.data.evento %}
+{% assign L = page.lang | default: 'it' %}{% assign t = site.data.t[L] %}{% assign apertura_key = 'apertura_' | append: L %}{% assign eb_key = 'early_bird_scadenza' %}{% if L != 'it' %}{% assign eb_key = 'early_bird_scadenza_' | append: L %}{% endif %}
+<section class="cta-band" data-countdown="{{ ev.apertura_iso }}">
+  <div class="wrap cta-grid">
+    <div class="cta-text">
+      <h2 class="cd-before">{{ t.aprono_il }} {{ ev[apertura_key] | default: ev.apertura_iscrizioni }}</h2>
+      <h2 class="cd-after" hidden>{{ t.edizione }} {{ ev.edizione }}: {{ t.cta_aperte }}</h2>
+      <p class="cd-before">{{ t.cta_before }}</p>
+      <p class="cd-after" hidden>{{ ev.posti }} {{ t.cta_after }}</p>
+    </div>
+    <ul class="cta-prices" aria-label="{{ t.quote_aria }}">
+      <li><small>Early bird</small><b>{{ ev.quote.early_bird }}</b><span>{{ t.fino_al }} {{ ev.quote[eb_key] | default: ev.quote.early_bird_scadenza }}</span></li>
+      <li><small>{{ t.quota_piena }}</small><b>{{ ev.quote.standard }}</b><span>{{ t.dopo_early }}</span></li>
+      <li><small>{{ t.acconto }}</small><b>{{ ev.quote.acconto }}</b><span>{{ t.resto_rate }}</span></li>
+    </ul>
+    <div class="cta-actions">
+      {% if site.portale_attivo %}<a class="btn btn-dark cd-before" href="{{ site.portale_account | relative_url }}">{{ t.crea_account }}</a>{% endif %}
+      <a class="btn btn-ghost-dark cd-before" href="{{ t.guida_url | relative_url }}">{{ t.scarica_guida }}</a>
+      <a class="btn btn-dark cd-after" hidden href="{{ site.portale_iscrizione | relative_url }}">{{ t.prenota }}</a>
+      <a class="btn btn-ghost-dark cd-after" hidden href="{{ t.categorie_url | relative_url }}">{{ t.categorie_quote }}</a>
+    </div>
+  </div>
+</section>

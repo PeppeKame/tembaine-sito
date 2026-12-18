@@ -1,0 +1,277 @@
+# Testi fissi del sito nelle tre lingue (testata, piè di pagina, countdown, fasce ricorrenti).
+# Nelle pagine: {% assign t = site.data.t[page.lang] | default: site.data.t.it %}
+# Le pagine con la stessa chiave "ref" nelle tre lingue si collegano dal selettore della lingua.
+it:
+  home: /
+  skip: Vai al contenuto
+  menu: Menu
+  menu_label: Menu principale
+  home_aria: Tembaine Desert Rally, home
+  promo_t: La guida al Tembaine
+  promo_p: Tappe, giornata tipo, bici e viaggio. Gratis, in italiano, inglese e spagnolo.
+  scarica_guida: Scarica la guida
+  guida_gratuita: Guida gratuita
+  guida_breve: Guida
+  iscriviti: Iscriviti
+  lingua: Lingua
+  lingua_btn: "Lingua: italiano. Cambia lingua"
+  area_iscritti: Area iscritti
+  accedi: Accedi
+  guida_url: /guida/
+  categorie_url: /categorie/
+  privacy_url: /privacy/
+  # Fascia arancione
+  numero_chiuso: "Numero chiuso: %n posti."
+  iscrizioni_dal: Iscrizioni dal
+  mancano: mancano
+  giorni: giorni
+  ore: ore
+  min: min
+  sec: sec
+  iscrizioni_aperte: Iscrizioni aperte.
+  restano: Restano
+  posti_su: posti su
+  come_funziona: Come funziona
+  prenota: Prenota il tuo posto
+  # Countdown
+  aprono_il: Le iscrizioni aprono il
+  posti_numero_chiuso: posti, numero chiuso.
+  lista_attesa: Quando sono finiti, si apre la lista d'attesa.
+  lista_attesa2: "Numero chiuso: quando i posti finiscono si apre la lista d'attesa."
+  posti_rimasti_su: posti rimasti su
+  posti_in_tutto: posti in tutto
+  si_apre_il: Si apre il
+  sono_aperte: Le iscrizioni sono aperte
+  cd_feature_note: "posti in tutto, tra Race ed Experience.</strong> È il numero che ci permette di seguire bene ognuno, dai ristori alla ricarica. Quando sono finiti si apre la lista d'attesa."
+  cd_feature_btn: Scarica la guida e ricevi l'avviso
+  categorie_quote: Categorie e quote
+  posti_chiuso_aria: posti a numero chiuso
+  gia_presi: già presi
+  # Fascia iscrizione
+  edizione: Edizione
+  cta_aperte: "le iscrizioni sono aperte"
+  cta_before: "Crea adesso il tuo account: ti serve per iscriverti, e il giorno dell'apertura ti avvisiamo per primo."
+  cta_after: "posti a numero chiuso. Quando sono finiti si apre la lista d'attesa."
+  quote_aria: Quote
+  quota_piena: Quota piena
+  fino_al: fino al
+  dopo_early: dal 15 al 31 marzo 2027
+  acconto: Acconto
+  resto_rate: il resto in due rate
+  crea_account: Crea il tuo account
+  # Fascia guida
+  banda_h: Tutto il Tembaine in una guida da scaricare
+  banda_p: Tappe, giornata tipo, navigazione, bici, documenti e come prepararsi. In italiano, inglese e spagnolo.
+  # Edizione 2027 in definizione
+  ed_small: Edizione 2027
+  ed_stato: In definizione
+  ed_p: "Date, tappe e formato sono in conferma con l'organizzazione e li pubblichiamo a breve. Qui sotto trovi com'è andata nel 2026: lascia la tua email e ti avvisiamo appena è tutto confermato."
+  avvisami: Avvisami
+  # Piè di pagina
+  footer_p: Il rally in e-bike nel Sahara tunisino. Sei tappe, una carovana, una settimana che resta.
+  organizzazione: Organizzazione
+  contatti: Contatti
+  partner: Partner 2027
+  # Testimonianze
+  voci_kicker: Parola di chi c'è stato
+  voci_h: Si arriva per la sfida, si torna cambiati
+  voci_stat: "di chi ha risposto al questionario 2026 l'ha definita «una delle esperienze più belle della mia vita»."
+  voci_aria: Le parole dei partecipanti, da scorrere
+  voci_f1: Sei giorni, una carovana
+  voci_f1_alt: La carovana di rider avanza tra le dune
+  voci_f2: Si parte sconosciuti, si arriva amici
+  voci_f2_alt: Un rider arriva in cima alla salita accolto dagli applausi della gente del posto
+  voci_f3: Il silenzio, le stelle, il fuoco
+  voci_f3_alt: Un rider seduto in silenzio al campo, dopo la tappa
+  # Modulo guida
+  f_nome: Nome
+  f_email: Email
+  f_lingua: Lingua della guida
+  f_cat: Categoria che ti interessa
+  f_scegli: Scegli
+  f_nonso: Non lo so ancora
+  f_consenso: "Accetto di ricevere la guida e le email sul Tembaine (obbligatorio, ti cancelli quando vuoi)."
+  f_privacy: Privacy
+  f_invio: Mandami la guida
+  f_attendi: Un attimo…
+  f_errore: "Qualcosa non ha funzionato. Riprova tra poco, oppure scrivici a info@tembainedesertrally.com."
+  f_errore_email: Controlla l'indirizzo email.
+  f_errore_consenso: Spunta il consenso per ricevere la guida.
+
+en:
+  home: /en/
+  skip: Skip to content
+  menu: Menu
+  menu_label: Main menu
+  home_aria: Tembaine Desert Rally, home
+  promo_t: The Tembaine guide
+  promo_p: Stages, a typical day, bikes and travel. Free, in English, Italian and Spanish.
+  scarica_guida: Download the guide
+  guida_gratuita: Free guide
+  guida_breve: Guide
+  iscriviti: Sign up
+  lingua: Language
+  lingua_btn: "Language: English. Change language"
+  area_iscritti: Rider area
+  accedi: Log in
+  guida_url: /en/guide/
+  categorie_url: /en/categories/
+  privacy_url: /privacy/
+  numero_chiuso: "Limited to %n places."
+  iscrizioni_dal: Registration opens
+  mancano: in
+  giorni: days
+  ore: hours
+  min: min
+  sec: sec
+  iscrizioni_aperte: Registration is open.
+  restano: Only
+  posti_su: places left out of
+  come_funziona: How it works
+  prenota: Book your place
+  aprono_il: Registration opens on
+  posti_numero_chiuso: places, strictly limited.
+  lista_attesa: When they are gone, the waiting list opens.
+  lista_attesa2: "Strictly limited: when places run out, the waiting list opens."
+  posti_rimasti_su: places left out of
+  posti_in_tutto: places in total
+  si_apre_il: Opens on
+  sono_aperte: Registration is open
+  cd_feature_note: "places in total, across Race and Experience.</strong> That number lets us look after every rider properly, from refreshment points to battery charging. When they are gone, the waiting list opens."
+  cd_feature_btn: Get the guide and an early alert
+  categorie_quote: Categories and fees
+  posti_chiuso_aria: places, strictly limited
+  gia_presi: already taken
+  edizione: Edition
+  cta_aperte: "registration is open"
+  cta_before: "Create your account now: you need it to register, and on opening day you'll be the first to know."
+  cta_after: "places, strictly limited. When they are gone, the waiting list opens."
+  quote_aria: Fees
+  quota_piena: Full fee
+  fino_al: until
+  dopo_early: 15 to 31 March 2027
+  acconto: Deposit
+  resto_rate: the rest in two instalments
+  crea_account: Create your account
+  banda_h: The whole Tembaine in one free guide
+  banda_p: Stages, a typical day, navigation, bikes, documents and how to prepare. In English, Italian and Spanish.
+  ed_small: 2027 edition
+  ed_stato: Being finalised
+  ed_p: "Dates, stages and format are being confirmed with the organisers and will be published soon. Below you can see how 2026 went: leave your email and we'll let you know as soon as everything is confirmed."
+  avvisami: Keep me posted
+  footer_p: The e-bike rally in the Tunisian Sahara. Six stages, one caravan, a week that stays with you.
+  organizzazione: Organisation
+  contatti: Contact
+  partner: 2027 partners
+  voci_kicker: In their own words
+  voci_h: You come for the challenge, you leave changed
+  voci_stat: "of those who answered the 2026 survey called it «one of the best experiences of my life»."
+  voci_aria: What riders say, scroll to read
+  voci_f1: Six days, one caravan
+  voci_f1_alt: The caravan of riders moves through the dunes
+  voci_f2: You start as strangers, you finish as friends
+  voci_f2_alt: A rider reaches the top of the climb, cheered on by local people
+  voci_f3: Silence, stars and the campfire
+  voci_f3_alt: A rider sits quietly at camp after the stage
+  f_nome: First name
+  f_email: Email
+  f_lingua: Guide language
+  f_cat: Category you're interested in
+  f_scegli: Choose
+  f_nonso: Not sure yet
+  f_consenso: "I agree to receive the guide and emails about Tembaine (required, unsubscribe any time)."
+  f_privacy: Privacy
+  f_invio: Send me the guide
+  f_attendi: One moment…
+  f_errore: "Something went wrong. Please try again shortly, or write to info@tembainedesertrally.com."
+  f_errore_email: Please check your email address.
+  f_errore_consenso: Please tick the consent box to receive the guide.
+
+es:
+  home: /es/
+  skip: Ir al contenido
+  menu: Menú
+  menu_label: Menú principal
+  home_aria: Tembaine Desert Rally, inicio
+  promo_t: La guía del Tembaine
+  promo_p: Etapas, un día tipo, bicis y viaje. Gratis, en español, italiano e inglés.
+  scarica_guida: Descarga la guía
+  guida_gratuita: Guía gratuita
+  guida_breve: Guía
+  iscriviti: Inscríbete
+  lingua: Idioma
+  lingua_btn: "Idioma: español. Cambiar idioma"
+  area_iscritti: Área de inscritos
+  accedi: Acceder
+  guida_url: /es/guia/
+  categorie_url: /es/categorias/
+  privacy_url: /privacy/
+  numero_chiuso: "Plazas limitadas: %n."
+  iscrizioni_dal: Inscripciones desde el
+  mancano: faltan
+  giorni: días
+  ore: horas
+  min: min
+  sec: seg
+  iscrizioni_aperte: Inscripciones abiertas.
+  restano: Quedan
+  posti_su: plazas de
+  come_funziona: Cómo funciona
+  prenota: Reserva tu plaza
+  aprono_il: Las inscripciones abren el
+  posti_numero_chiuso: plazas, número cerrado.
+  lista_attesa: Cuando se agotan, se abre la lista de espera.
+  lista_attesa2: "Número cerrado: cuando se agotan las plazas, se abre la lista de espera."
+  posti_rimasti_su: plazas libres de
+  posti_in_tutto: plazas en total
+  si_apre_il: Abre el
+  sono_aperte: Las inscripciones están abiertas
+  cd_feature_note: "plazas en total, entre Race y Experience.</strong> Es el número que nos permite cuidar bien de cada participante, de los avituallamientos a la recarga. Cuando se agotan, se abre la lista de espera."
+  cd_feature_btn: Descarga la guía y recibe el aviso
+  categorie_quote: Categorías y cuotas
+  posti_chiuso_aria: plazas, número cerrado
+  gia_presi: ya ocupadas
+  edizione: Edición
+  cta_aperte: "las inscripciones están abiertas"
+  cta_before: "Crea ya tu cuenta: la necesitas para inscribirte, y el día de la apertura te avisamos los primeros."
+  cta_after: "plazas, número cerrado. Cuando se agotan, se abre la lista de espera."
+  quote_aria: Cuotas
+  quota_piena: Cuota completa
+  fino_al: hasta el
+  dopo_early: del 15 al 31 de marzo de 2027
+  acconto: Señal
+  resto_rate: el resto en dos plazos
+  crea_account: Crea tu cuenta
+  banda_h: Todo el Tembaine en una guía gratuita
+  banda_p: Etapas, un día tipo, navegación, bicis, documentos y cómo prepararse. En español, italiano e inglés.
+  ed_small: Edición 2027
+  ed_stato: En definición
+  ed_p: "Fechas, etapas y formato se están confirmando con la organización y los publicaremos pronto. Aquí abajo ves cómo fue 2026: déjanos tu email y te avisamos en cuanto todo esté confirmado."
+  avvisami: Avísame
+  footer_p: El rally en e-bike por el Sáhara tunecino. Seis etapas, una caravana, una semana que se queda contigo.
+  organizzazione: Organización
+  contatti: Contacto
+  partner: Socios 2027
+  voci_kicker: Palabra de quien estuvo
+  voci_h: Se llega por el reto, se vuelve cambiado
+  voci_stat: "de quienes respondieron a la encuesta de 2026 lo definió como «una de las mejores experiencias de mi vida»."
+  voci_aria: Las palabras de los participantes, para deslizar
+  voci_f1: Seis días, una caravana
+  voci_f1_alt: La caravana de riders avanza entre las dunas
+  voci_f2: Se sale como desconocidos, se llega como amigos
+  voci_f2_alt: Un rider llega a lo alto de la subida entre los aplausos de la gente del lugar
+  voci_f3: El silencio, las estrellas, el fuego
+  voci_f3_alt: Un rider sentado en silencio en el campamento, después de la etapa
+  f_nome: Nombre
+  f_email: Email
+  f_lingua: Idioma de la guía
+  f_cat: Categoría que te interesa
+  f_scegli: Elige
+  f_nonso: Aún no lo sé
+  f_consenso: "Acepto recibir la guía y los emails sobre el Tembaine (obligatorio, puedes darte de baja cuando quieras)."
+  f_privacy: Privacidad
+  f_invio: Envíame la guía
+  f_attendi: Un momento…
+  f_errore: "Algo no ha funcionado. Inténtalo de nuevo en un rato o escríbenos a info@tembainedesertrally.com."
+  f_errore_email: Revisa tu dirección de email.
+  f_errore_consenso: Marca la casilla de consentimiento para recibir la guía.

@@ -1,0 +1,57 @@
+{% assign ev = site.data.evento %}
+{% include lang-vars.html %}
+<a class="skip" href="#contenuto">{{ t.skip }}</a>
+<header class="site-header" data-countdown="{{ ev.apertura_iso }}">
+  <div class="wrap header-row">
+    <a class="logo" href="{{ t.home | relative_url }}" aria-label="{{ t.home_aria }}">
+      <img src="{{ '/assets/img/logo-tembaine-white.png' | relative_url }}" alt="Tembaine Desert Rally" width="170" height="70">
+    </a>
+    {% unless page.landing %}
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu"><span class="ic ic-menu" aria-hidden="true"></span><span class="ic ic-x" aria-hidden="true"></span><span class="menu-label">{{ t.menu }}</span></button>
+    <nav id="menu" class="main-nav" aria-label="{{ t.menu_label }}">
+      {% for gruppo in nav.gruppi %}
+      {% if gruppo.voci %}
+      <div class="nav-group">
+        <button class="nav-top" type="button" aria-expanded="false">{{ gruppo.titolo }}<span class="ic ic-chevron-down" aria-hidden="true"></span></button>
+        <div class="nav-drop">
+          <p class="nav-drop-title">{{ gruppo.titolo }}</p>
+          {% for voce in gruppo.voci %}
+          <a href="{{ voce.url | relative_url }}"{% if page.url == voce.url %} aria-current="page"{% endif %}><b>{{ voce.titolo }}</b><small>{{ voce.testo }}</small></a>
+          {% endfor %}
+        </div>
+      </div>
+      {% else %}
+      <a class="nav-top" href="{{ gruppo.url | relative_url }}"{% if page.url == gruppo.url %} aria-current="page"{% endif %}>{{ gruppo.titolo }}</a>
+      {% endif %}
+      {% endfor %}
+      <figure class="nav-promo">
+        <img src="{{ '/assets/img/carovana-dune.jpg' | relative_url }}" alt="" loading="lazy">
+        <figcaption><b>{{ t.promo_t }}</b>{{ t.promo_p }}<a class="btn btn-sun" href="{{ t.guida_url | relative_url }}">{{ t.scarica_guida }}</a></figcaption>
+      </figure>
+      <div class="nav-mobile-actions">
+        <a class="btn btn-sun" href="{{ site.portale_iscrizione | relative_url }}">{{ t.iscriviti }}</a>
+        <div class="lang-row" aria-label="{{ t.lingua }}">
+          <a href="{{ alt_it | relative_url }}" lang="it"{% if L == 'it' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/it.svg' | relative_url }}" alt="">Italiano</a>
+          <a href="{{ alt_en | relative_url }}" lang="en"{% if L == 'en' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/en.svg' | relative_url }}" alt="">English</a>
+          <a href="{{ alt_es | relative_url }}" lang="es"{% if L == 'es' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/es.svg' | relative_url }}" alt="">Español</a>
+        </div>
+      </div>
+    </nav>
+    <div class="header-cta">
+      <a class="btn hdr-guida" href="{{ t.guida_url | relative_url }}"><span class="ic ic-book-open" aria-hidden="true"></span><span class="t-long">{{ t.guida_gratuita }}</span><span class="t-short">{{ t.guida_breve }}</span></a>
+      <a class="btn hdr-iscriviti" href="{{ site.portale_iscrizione | relative_url }}">{{ t.iscriviti }}</a>
+    </div>
+    <div class="lang-switch">
+      <button type="button" class="lang-btn" aria-expanded="false" aria-label="{{ t.lingua_btn }}"><img src="{{ '/assets/img/flags/' | append: L | append: '.svg' | relative_url }}" alt="">{{ L | upcase }}<span class="ic ic-chevron-down" aria-hidden="true"></span></button>
+      <div class="lang-drop">
+        <a href="{{ alt_it | relative_url }}" lang="it"{% if L == 'it' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/it.svg' | relative_url }}" alt="">Italiano</a>
+        <a href="{{ alt_en | relative_url }}" lang="en"{% if L == 'en' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/en.svg' | relative_url }}" alt="">English</a>
+        <a href="{{ alt_es | relative_url }}" lang="es"{% if L == 'es' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/es.svg' | relative_url }}" alt="">Español</a>
+      </div>
+    </div>
+    {% if site.portale_attivo %}<a class="hdr-account" href="{{ site.portale_account | relative_url }}"><span class="ic ic-circle-user-round" aria-hidden="true"></span><span class="acc-t"><small>{{ t.area_iscritti }}</small>{{ t.accedi }}</span></a>{% endif %}
+    {% else %}
+    <a class="btn btn-sun" href="#scarica">{{ t.scarica_guida }}</a>
+    {% endunless %}
+  </div>
+</header>

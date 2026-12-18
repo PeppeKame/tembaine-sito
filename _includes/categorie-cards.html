@@ -1,0 +1,25 @@
+{% assign ev = site.data.evento %}{% assign L = page.lang | default: 'it' %}{% assign cc = site.data.cat_cards[L] %}
+    <div class="cat-cards{% if include.compatte %} compact{% endif %}">
+      <article class="cat dark">
+        <figure class="cat-img"><img src="{{ '/assets/img/race.jpg' | relative_url }}" alt="{{ cc.race_alt }}" loading="lazy"><h2>Race</h2></figure>
+        <div class="cat-body">
+          <p class="sub">{{ cc.race_sub }}</p>
+          <ul class="icon-list compact">
+            {% for x in cc.race %}<li><span>{{ x }}</span></li>
+            {% endfor %}
+          </ul>
+          <div class="price">{{ cc.da }} <strong>{{ ev.quote.early_bird }}</strong></div>
+        </div>
+      </article>
+      <article class="cat">
+        <figure class="cat-img"><img src="{{ '/assets/img/experience.jpg' | relative_url }}" alt="{{ cc.exp_alt }}" loading="lazy"><h2>Experience</h2></figure>
+        <div class="cat-body">
+          <p class="sub">{{ cc.exp_sub }}</p>
+          <ul class="icon-list compact">
+            {% for x in cc.exp %}<li><span>{{ x }}</span></li>
+            {% endfor %}
+          </ul>
+          <div class="price">{{ cc.da }} <strong>{{ ev.quote.early_bird }}</strong></div>
+        </div>
+      </article>
+    </div>

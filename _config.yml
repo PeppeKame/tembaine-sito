@@ -1,0 +1,52 @@
+# Configurazione del sito vetrina Tembaine Desert Rally
+# GitHub Pages compila questo sito con Jekyll ad ogni push sul branch main.
+title: Tembaine Desert Rally
+description: Rally a tappe in e-bike nel Sahara tunisino. Sei tappe, due categorie, 150 posti a numero chiuso.
+# Sito di prova su GitHub Pages: https://advlabbik.github.io/tembaine-sito/
+# Al passaggio del dominio: url "https://tembainedesertrally.com", baseurl "", sito_di_prova: false e file CNAME
+url: "https://advlabbik.github.io"
+baseurl: "/tembaine-sito"
+lang: it
+
+# Indirizzo del portale iscrizioni (WordPress + WooCommerce)
+portale_url: "https://iscrizioni.tembainedesertrally.com"
+# Finché il portale non è online (portale_attivo: false) i pulsanti "Iscriviti" portano alla guida,
+# che promette l'avviso all'apertura, e i link all'area iscritti sono nascosti.
+# Quando il portale è online: portale_attivo: true e rimettere i due indirizzi del portale:
+#   portale_iscrizione: "https://iscrizioni.tembainedesertrally.com/iscrizione/"
+#   portale_account: "https://iscrizioni.tembainedesertrally.com/il-mio-account/"
+portale_attivo: false
+portale_iscrizione: "/guida/#scarica"
+portale_account: "/guida/#scarica"
+
+# Pagine legali in bozza (regolamento, rimborsi, condizioni, privacy): false = mostra l'avviso "in pubblicazione".
+mostra_bozze: false
+# Sito di prova (indirizzo github.io): true = i motori di ricerca non lo indicizzano. Mettere false al passaggio del dominio.
+sito_di_prova: true
+
+# Ponte dei moduli verso Brevo (Google Apps Script, account Tembaine). Vedi "Moduli del sito → Brevo".
+form_endpoint: "https://script.google.com/macros/s/AKfycbzZFq-MKA2tIAtCOj2kyq4-kczkTbs18GaQRJmsIuXxseI2ahTezyi5ZM32x0EYMjyx3g/exec"
+
+# Contatti
+email: "info@tembainedesertrally.com"   # da creare: oggi si usa la Gmail
+whatsapp: ""
+instagram: "https://www.instagram.com/tembaine.desertrally/"
+facebook: "https://www.facebook.com/profile.php?id=61559052725288"
+
+permalink: pretty
+markdown: kramdown
+plugins:
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+exclude:
+  - tools/
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - DA-FARE.md

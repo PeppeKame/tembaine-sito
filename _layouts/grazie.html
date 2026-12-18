@@ -1,0 +1,67 @@
+---
+layout: default
+---
+{% comment %}
+  Pagina di ringraziamento dei moduli (guida, avviso). Testi in _data/grazie.yml.
+  Front matter: lang, tipo (guida|avviso), ref. Non indicizzata.
+{% endcomment %}
+{% assign L = page.lang | default: 'it' %}{% assign t = site.data.t[L] %}
+{% assign g = site.data.grazie[L][page.tipo] %}
+<section class="page-hero has-img ty-hero" style="background-image:url('{{ page.hero_img | relative_url }}');background-position:{{ page.hero_pos | default: 'center' }}">
+  <div class="wrap">
+    <p class="kicker"><span class="ic ic-badge-check" aria-hidden="true"></span> {{ g.kicker }}</p>
+    <h1>{{ g.title }}</h1>
+    <p class="lead">{{ g.intro }}</p>
+  </div>
+</section>
+
+<section class="section ty-main">
+  <div class="wrap">
+    {% if page.tipo == 'guida' %}
+    {% assign pdf = '/assets/pdf/tembaine-2027-guida-' | append: L | append: '.pdf' %}
+    <div class="ty-card">
+      <a class="ty-cover" href="{{ pdf | relative_url }}" download><img src="{{ '/assets/img/guida/copertina-' | append: L | append: '.jpg' | relative_url }}" alt="{{ g.card_h }}" width="420" height="594"></a>
+      <div class="ty-card-text">
+        <p class="kicker">{{ g.card_meta }}</p>
+        <h2>{{ g.card_h }}</h2>
+        <a class="btn btn-sun ty-dl" href="{{ pdf | relative_url }}" download><span class="ic ic-download" aria-hidden="true"></span>{{ g.card_btn }}</a>
+        <p class="ty-note"><span class="ic ic-mail" aria-hidden="true"></span>{{ g.card_note }}</p>
+        <p class="ty-langs">{{ g.altre }}
+          {% if L != 'it' %}<a href="{{ '/assets/pdf/tembaine-2027-guida-it.pdf' | relative_url }}" download lang="it">italiano</a>{% endif %}
+          {% if L != 'en' %}<a href="{{ '/assets/pdf/tembaine-2027-guida-en.pdf' | relative_url }}" download lang="en">English</a>{% endif %}
+          {% if L != 'es' %}<a href="{{ '/assets/pdf/tembaine-2027-guida-es.pdf' | relative_url }}" download lang="es">español</a>{% endif %}
+        </p>
+      </div>
+    </div>
+    {% else %}
+    <div class="ty-card ty-card-date">
+      <div class="ty-date" aria-hidden="true"><span class="ic ic-bell-ring"></span></div>
+      <div class="ty-card-text">
+        <p class="kicker">{{ g.card_meta }}</p>
+        <h2>{{ g.card_h }}</h2>
+        <p>{{ g.card_p }}</p>
+      </div>
+    </div>
+    {% endif %}
+
+    <h2 class="ty-steps-h">{{ g.passi_h }}</h2>
+    <ol class="ty-steps">
+      {% for p in g.passi %}
+      <li>
+        <span class="ty-n">{{ forloop.index }}</span>
+        <span class="ic ic-{{ p.icona }}" aria-hidden="true"></span>
+        <h3>{{ p.h }}</h3>
+        <p>{{ p.p }}</p>
+        {% if p.link == 'account' %}<a class="link-arrow" href="{{ site.portale_account | relative_url }}">{{ p.link_t }} <span class="ic ic-arrow-right" aria-hidden="true"></span></a>
+        {% elsif p.link == 'guida' %}<a class="link-arrow" href="{{ t.guida_url | relative_url }}">{{ p.link_t }} <span class="ic ic-arrow-right" aria-hidden="true"></span></a>{% endif %}
+      </li>
+      {% endfor %}
+    </ol>
+  </div>
+</section>
+
+<section class="section section-dark ty-cd">
+  <div class="wrap">
+    {% include countdown.html stile="band" %}
+  </div>
+</section>

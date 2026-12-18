@@ -1,0 +1,21 @@
+{% comment %}
+  Modulo per ricevere la guida. Invia i dati al ponte Apps Script (site.form_endpoint),
+  che li passa a Brevo (lista 36, attributi LINGUA, CATEGORIA_INTERESSE, ORIGINE).
+  Dopo l'invio il ponte risponde con "next": la pagina di ringraziamento nella lingua della guida scelta.
+  Specifica completa nel documento del progetto "Moduli del sito → Brevo".
+{% endcomment %}
+{% assign L = page.lang | default: 'it' %}{% assign t = site.data.t[L] %}
+{% assign fp = include.pref | default: "g" %}
+<form class="form-guida js-modulo" data-form="guida" data-lingua="{{ L }}" method="post" action="{{ site.form_endpoint }}" novalidate>
+  {% if include.titolo %}<h2>{{ include.titolo }}</h2>{% endif %}
+  <div class="field"><label for="{{ fp }}-nome">{{ t.f_nome }}</label><input id="{{ fp }}-nome" name="nome" type="text" autocomplete="given-name" required></div>
+  <div class="field"><label for="{{ fp }}-email">{{ t.f_email }}</label><input id="{{ fp }}-email" name="email" type="email" autocomplete="email" required></div>
+  <div class="field"><label for="{{ fp }}-lingua">{{ t.f_lingua }}</label>
+    <select id="{{ fp }}-lingua" name="lingua_guida" required><option value="it"{% if L == 'it' %} selected{% endif %}>Italiano</option><option value="en"{% if L == 'en' %} selected{% endif %}>English</option><option value="es"{% if L == 'es' %} selected{% endif %}>Español</option></select></div>
+  <div class="field"><label for="{{ fp }}-cat">{{ t.f_cat }}</label>
+    <select id="{{ fp }}-cat" name="categoria" required><option value="" disabled selected>{{ t.f_scegli }}</option><option value="Race">Race</option><option value="Experience">Experience</option><option value="Non so ancora">{{ t.f_nonso }}</option></select></div>
+  <div class="hp" aria-hidden="true"><label for="{{ fp }}-website">Website</label><input id="{{ fp }}-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+  <label class="check"><input type="checkbox" name="consenso" value="1" required> {{ t.f_consenso }} <a href="{{ t.privacy_url | relative_url }}">{{ t.f_privacy }}</a></label>
+  <button class="btn btn-dark" type="submit" data-attendi="{{ t.f_attendi }}">{{ t.f_invio }}</button>
+  <p class="form-msg" role="alert" hidden data-errore="{{ t.f_errore }}" data-errore-email="{{ t.f_errore_email }}" data-errore-consenso="{{ t.f_errore_consenso }}"></p>
+</form>

@@ -1,0 +1,43 @@
+{% comment %}
+  Fascia del countdown in evidenza, con la mappa dei 150 posti.
+  Parametri: foto (percorso immagine di sfondo).
+  Prima dell'apertura: conto alla rovescia grande e posti tutti liberi.
+  Dopo: posti presi colorati, letti dal portale; se il portale non risponde resta "150 posti in tutto".
+{% endcomment %}
+{% assign ev = site.data.evento %}
+{% assign L = page.lang | default: 'it' %}{% assign t = site.data.t[L] %}{% assign apertura_key = 'apertura_' | append: L %}
+{% assign foto = include.foto | default: "/assets/img/panning.jpg" %}
+<section class="cd-feature" style="background-image:url('{{ foto | relative_url }}')" data-countdown="{{ ev.apertura_iso }}" data-posti="{{ ev.posti }}" data-api="{{ ev.posti_api }}">
+  <div class="wrap">
+    <div>
+      <h2 class="cd-before">{{ t.si_apre_il }} {{ ev[apertura_key] | default: ev.apertura_iscrizioni }}</h2>
+      <h2 class="cd-after" hidden>{{ t.sono_aperte }}</h2>
+      <div class="cd cd--feature">
+        <div class="cd-before">
+          <p class="cd-label">{{ t.mancano | capitalize }}</p>
+          <div class="cd-clock" aria-live="off">
+            <span><b class="cd-d">--</b>{{ t.giorni }}</span><span><b class="cd-h">--</b>{{ t.ore }}</span><span><b class="cd-m">--</b>{{ t.min }}</span><span><b class="cd-s">--</b>{{ t.sec }}</span>
+          </div>
+          <p class="cd-note"><strong>{{ ev.posti }} {{ t.cd_feature_note }}</p>
+        </div>
+        <div class="cd-after" hidden>
+          <p class="cd-seats cd-live" hidden><b class="cd-rimasti"></b> {{ t.posti_rimasti_su }} {{ ev.posti }}</p>
+          <p class="cd-seats cd-fallback"><b>{{ ev.posti }}</b> {{ t.posti_in_tutto }}</p>
+          <p class="cd-note">{{ t.lista_attesa2 }}</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn btn-sun cd-before" href="{{ t.guida_url | relative_url }}">{{ t.cd_feature_btn }}</a>
+        <a class="btn btn-sun cd-after" hidden href="{{ site.portale_iscrizione | relative_url }}">{{ t.prenota }}</a>
+        <a class="btn btn-ghost" href="{{ t.categorie_url | relative_url }}">{{ t.categorie_quote }}</a>
+      </div>
+    </div>
+    <div aria-label="{{ ev.posti }} {{ t.posti_chiuso_aria }}">
+      <div class="seatmap" aria-hidden="true">{% for i in (1..150) %}<i></i>{% endfor %}</div>
+      <div class="seat-legend">
+        <span><b>{{ ev.posti }}</b>{{ t.posti_chiuso_aria }}</span>
+        <span class="cd-after" hidden><b class="cd-presi">–</b>{{ t.gia_presi }}</span>
+      </div>
+    </div>
+  </div>
+</section>

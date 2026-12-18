@@ -1,0 +1,129 @@
+---
+layout: landing
+landing: true
+lang: es
+ref: guida
+title: La guía gratuita del Tembaine Desert Rally
+description: "Descarga gratis la guía completa del Tembaine Desert Rally: recorrido, día tipo, roadbook, bicis, viaje y lista de equipaje. Una semana en e-bike por el Sáhara que te cambia."
+---
+{% assign ev = site.data.evento %}
+<section class="lm2-hero">
+  <div class="lm2-hero-text">
+    <p class="kicker">Guía gratuita · 23 páginas · PDF</p>
+    <h1>Una semana que te pone a prueba. Vuelves a casa distinto.</h1>
+    <p class="lead">Seis días en e-bike por el Sáhara tunecino: roadbook, dunas, noches bajo las estrellas y una caravana que sale como desconocidos y llega como un grupo. En la guía tienes todo para saber si es para ti, y para prepararte.</p>
+    <div id="scarica">
+      {% include form-guida.html pref="a" titolo="Recibe la guía gratis" %}
+    </div>
+  </div>
+  <figure class="lm2-hero-photo"><img src="{{ '/assets/img/guida-hero.jpg' | relative_url }}" alt="Un rider baja solo por una gran duna rizada por el viento"></figure>
+</section>
+
+<section class="lm2-count" data-countdown="{{ ev.apertura_iso }}">
+  <div class="wrap lm2-count-row">
+    <div class="lm2-count-item"><span class="ic ic-calendar-days" aria-hidden="true"></span><p><b><span class="cd-d">--</span> días</b>para la apertura de inscripciones, el {{ ev.apertura_es }}</p></div>
+    <div class="lm2-count-item"><span class="ic ic-users-round" aria-hidden="true"></span><p><b>{{ ev.posti }} plazas</b>en total, número cerrado. Cuando se acaban, se acaban.</p></div>
+    <div class="lm2-count-item"><span class="ic ic-bell-ring" aria-hidden="true"></span><p><b>Aviso anticipado</b>quien descarga la guía lo recibe el primero, en la apertura</p></div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="lm2-head">
+      <p class="kicker">Por qué leerla</p>
+      <h2>Decide sabiendo lo que te espera</h2>
+    </div>
+    <div class="lm2-cards">
+      <article><span class="ic ic-map" aria-hidden="true"></span><b>01</b><h3>Para saber si es para ti</h3><p>Cómo es de verdad una semana en el desierto: las etapas, la arena, el calor y el frío, los campamentos. Sin rodeos.</p></article>
+      <article><span class="ic ic-scale" aria-hidden="true"></span><b>02</b><h3>Para elegir bien</h3><p>Race o Experience, tu bici o <a href="{{ '/noleggio-e-accompagnatori/' | relative_url }}#noleggio">de alquiler</a>, cuánta batería hace falta: las decisiones que tomar antes de inscribirte.</p></article>
+      <article><span class="ic ic-backpack" aria-hidden="true"></span><b>03</b><h3>Para llegar preparado</h3><p>Tres meses de preparación, el roadbook explicado, la lista de equipaje para marcar. Te sirve también después de inscribirte.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap media-split lm2-rumore">
+    <figure><img src="{{ '/assets/img/rumore.jpg' | relative_url }}" alt="Un rider en curva sobre la arena levanta una nube de polvo entre las dunas" loading="lazy" style="object-position:56% 50%"></figure>
+    <div>
+      <p class="kicker">El desierto</p>
+      <h2>El ruido se queda en casa</h2>
+      <ul class="lm2-points">
+        <li><span class="ic ic-wind" aria-hidden="true"></span><div><strong>El desierto</strong>Sin notificaciones, sin prisa. Solo el track, el viento y la arena que cambia de color con la luz.</div></li>
+        <li><span class="ic ic-users" aria-hidden="true"></span><div><strong>La caravana</strong>Se pedalea juntos, nos esperamos, nos ayudamos. Después de seis días, quien iba a tu lado ya no es un desconocido.</div></li>
+        <li><span class="ic ic-house" aria-hidden="true"></span><div><strong>La vuelta</strong>Vuelves con la cabeza más ligera y la sensación de haber hecho algo grande.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<figure class="photo-band">
+  <img src="{{ '/assets/img/claim.jpg' | relative_url }}" alt="Un abrazo en la llegada, en la camiseta se lee Let the desert set you free" loading="lazy">
+  <figcaption><div class="wrap">Se sale como desconocidos, se llega juntos</div></figcaption>
+</figure>
+
+<section class="section">
+  <div class="wrap">
+    <h2>23 páginas para llegar preparado</h2>
+    <ul class="lm-list">
+      <li>Cómo funciona el rally, etapa por etapa</li>
+      <li>Un día tipo, del amanecer al vivac</li>
+      <li>Race o Experience: cuál es para ti</li>
+      <li>Cómo se lee un roadbook</li>
+      <li>La bici, la batería y el Sand Factor</li>
+      <li>Dónde se duerme, qué se come</li>
+      <li>Seguridad y asistencia</li>
+      <li>Viaje, documentos, eSIM y dinares</li>
+      <li>Tres meses de preparación</li>
+      <li>Agua y comida en etapa: mochila de hidratación, sales, snacks y suplementos</li>
+      <li>La lista de equipaje completa, para marcar</li>
+      <li>Cuotas e inscripción</li>
+      <li>El desierto tal como es: qué esperar</li>
+      <li>Las historias de quien ya estuvo</li>
+    </ul>
+    <div class="lm-pages">
+      <figure><img src="{{ '/assets/img/guida/es/copertina.jpg' | relative_url }}" alt="Portada de la guía" loading="lazy"><figcaption>La portada</figcaption></figure>
+      <figure><img src="{{ '/assets/img/guida/es/benvenuti.jpg' | relative_url }}" alt="Página de bienvenida de Alessandro Bettini" loading="lazy"><figcaption>La bienvenida de Alessandro</figcaption></figure>
+      <figure><img src="{{ '/assets/img/guida/es/roadbook.jpg' | relative_url }}" alt="Página sobre el roadbook" loading="lazy"><figcaption>Leer el roadbook</figcaption></figure>
+      <figure><img src="{{ '/assets/img/guida/es/packing-list.jpg' | relative_url }}" alt="Página de la lista de equipaje" loading="lazy"><figcaption>La lista de equipaje</figcaption></figure>
+    </div>
+    <p style="margin-top:24px">En español, italiano e inglés. La descargas al momento y también te llega por email, en PDF para leer sin conexión.</p>
+  </div>
+</section>
+
+{% include testimonianze-strip.html %}
+
+<section class="section section-dark lm2-quote">
+  <div class="wrap lm2-quote-row">
+    <figure><img src="{{ '/assets/img/alessandro.jpg' | relative_url }}" alt="Alessandro Bettini" loading="lazy"></figure>
+    <blockquote>
+      <p>«Si vienes a pedalear una semana con nosotros por el desierto, cuando vuelves eres otra persona.»</p>
+      <cite><b>Alessandro Bettini</b>Fundador del Tembaine Desert Rally</cite>
+    </blockquote>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap lm2-faq">
+    <div class="lm2-faq-head">
+      <p class="kicker">Antes de descargarla</p>
+      <h2>Cuatro respuestas rápidas</h2>
+      <p>¿Tienes otra pregunta? <a href="mailto:{{ site.email }}">Escríbenos</a>: respondemos en español.</p>
+    </div>
+    <div class="faq-group">
+      <details open><summary>¿Es gratis?</summary><div><p>Sí. Dejas nombre y email y la descargas al momento.</p></div></details>
+      <details><summary>¿En qué formato llega?</summary><div><p>Un PDF para leer en el móvil, incluso sin conexión, o para imprimir. Cuando la actualizamos, el enlace del email sigue siendo el mismo.</p></div></details>
+      <details><summary>¿Me inscribe en el rally?</summary><div><p>No. Te inscribes solo si quieres y cuando quieras. Te escribimos en la apertura de inscripciones, el {{ ev.apertura_es }}.</p></div></details>
+      <details><summary>¿Recibiré otros emails?</summary><div><p>Algunos emails sobre el Tembaine hasta la apertura de inscripciones. Te das de baja con un clic cuando quieras.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section lm-final">
+  <div class="wrap grid-2" style="align-items:center">
+    <div>
+      <h2>El primer paso es leer</h2>
+      <p>Sin compromiso: descargas la guía, la lees con calma y decides. Si luego quieres hablarlo, te respondemos nosotros, no un call center.</p>
+    </div>
+    {% include form-guida.html pref="b" titolo="Envíame la guía" %}
+  </div>
+</section>
