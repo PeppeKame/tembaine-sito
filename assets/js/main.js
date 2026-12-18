@@ -172,8 +172,10 @@ document.addEventListener('DOMContentLoaded', function () {
           .then(function (r) { return r.json(); })
           .then(function (r) {
             var pdf = f.getAttribute('data-pdf');
-            if (r && r.ok && r.next && /^https?:\/\/[^\[]+$/.test(r.next) && !pdf) { location.href = r.next; return; }
-            if (r && r.ok && pdf) { location.href = pdf; return; }
+            if (r && r.ok && window.tdrTrack) window.tdrTrack('Lead', {content_name: d.form});
+            function vai(u) { setTimeout(function () { location.href = u; }, 400); }
+            if (r && r.ok && r.next && /^https?:\/\/[^\[]+$/.test(r.next) && !pdf) { vai(r.next); return; }
+            if (r && r.ok && pdf) { vai(pdf); return; }
             if (r && r.ok) { btn.textContent = '✓'; return; }
             throw new Error((r && r.error) || 'ko');
           })
