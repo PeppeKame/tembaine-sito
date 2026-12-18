@@ -1,0 +1,206 @@
+---
+ref: iscriviti
+layout: rich
+no_cta: true
+permalink: /iscriviti/
+title: Iscriviti al Tembaine 2027
+intro: "Sei tappe nel Sahara tunisino. 150 posti in tutto, tra Race ed Experience: quando finiscono, si apre la lista d'attesa."
+description: Iscrizioni al Tembaine Desert Rally 2027 - scegli categoria, bici e cassa, poi completi l'iscrizione nel portale.
+hero_img: /assets/img/partenza-palme.jpg
+hero_pos: center 55%
+noindex: true
+sitemap: false
+---
+{% comment %}
+  Pagina di iscrizione (GitHub). Tre stati, scelti in automatico dalle date in _data/evento.yml:
+  - prima dell'apertura: conto alla rovescia, modulo «avvisami» (Brevo lista 37), crea l'account sul portale;
+  - iscrizioni aperte: scelta di categoria, bici, cassa e accompagnatori, poi «Continua sul portale»
+    (WooCommerce su iscrizioni.tembainedesertrally.com, con le scelte nell'indirizzo);
+  - chiuse o posti esauriti: lista d'attesa (Brevo lista 38).
+  Per vedere uno stato prima del tempo: /iscriviti/?stato=prima | aperte | esaurite
+  Finché site.portale_attivo è false la pagina non è indicizzata e nessun pulsante del sito ci porta.
+{% endcomment %}
+{% assign ev = site.data.evento %}{% assign q = ev.quote %}
+<div id="iscr" data-apertura="{{ ev.apertura_iso }}" data-chiusura="{{ ev.chiusura_iso }}" data-eb="2027-03-15T00:00:00+01:00"
+     data-api="{{ ev.posti_api }}" data-posti="{{ ev.posti }}" data-portale="{{ site.portale_checkout }}">
+
+<!-- Stato 1 · prima dell'apertura -->
+<div class="iscr-stato" data-stato="prima">
+  {% include countdown-feature.html foto="/assets/img/carovana-dune.jpg" %}
+  <section class="section">
+    <div class="wrap iscr-due">
+      <div>
+        <h2>Non perdere l'apertura</h2>
+        <p>Il {{ ev.apertura_it }} alle 12:00 questa pagina diventa il modulo di iscrizione. Lasciaci la tua email: ti scriviamo il giorno prima e la mattina dell'apertura, con il link diretto.</p>
+        <ol class="iscr-passi">
+          <li><b>Crea l'account sul portale.</b> Email e password, un minuto. Un solo account per te, per la Road to Tembaine e per le prossime edizioni.</li>
+          <li><b>Completa i tuoi dati.</b> Anagrafica e residenza, nel tuo profilo. Il giorno dell'apertura ti restano solo le scelte e il pagamento.</li>
+          <li><b>{{ ev.apertura_it | capitalize }}, ore 12:00.</b> Scegli categoria, bici e cassa e paghi l'acconto. Il posto è tuo.</li>
+        </ol>
+        {% if site.portale_attivo %}<p><a class="btn btn-dark" href="{{ site.portale_account | relative_url }}">Crea il tuo account</a></p>{% endif %}
+      </div>
+      <form class="form-guida js-modulo" data-form="avviso" data-lingua="it" method="post" action="{{ site.form_endpoint }}" novalidate>
+        <h3>Avvisami all'apertura</h3>
+        <div class="field"><label for="av-nome">Nome</label><input id="av-nome" name="nome" type="text" autocomplete="given-name" required></div>
+        <div class="field"><label for="av-email">Email</label><input id="av-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="av-cat">Categoria che ti interessa</label>
+          <select id="av-cat" name="categoria"><option value="" disabled selected>Scegli</option><option value="Race">Race</option><option value="Experience">Experience</option><option value="Non so ancora">Non lo so ancora</option></select></div>
+        <div class="hp" aria-hidden="true"><label for="av-website">Website</label><input id="av-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="check"><input type="checkbox" name="gia_partecipato" value="1"> Ho già partecipato a un Tembaine</label>
+        <label class="check"><input type="checkbox" name="consenso" value="1" required> Acconsento a ricevere email dal Tembaine Desert Rally. <a href="{{ '/privacy/' | relative_url }}">Privacy</a></label>
+        <button class="btn btn-dark" type="submit" data-attendi="Invio…">Avvisami</button>
+        <p class="form-msg" role="alert" hidden data-errore="Qualcosa non ha funzionato. Riprova tra poco o scrivici a {{ site.email }}." data-errore-email="Controlla l'indirizzo email." data-errore-consenso="Serve il consenso per scriverti."></p>
+      </form>
+    </div>
+  </section>
+</div>
+
+<!-- Stato 2 · iscrizioni aperte -->
+<div class="iscr-stato" data-stato="aperte" hidden>
+  <section class="section">
+    <div class="wrap">
+      <div class="iscr-posti"><b class="iscr-rimasti">{{ ev.posti }}</b> posti rimasti su {{ ev.posti }} <span class="iscr-eb"></span></div>
+      <div class="iscr-grid">
+        <form class="iscr-form" id="iscr-form" novalidate>
+          <fieldset>
+            <legend><span>1</span> Scegli la categoria</legend>
+            <p class="iscr-help">Stessa quota per tutti. <a href="{{ '/categorie/' | relative_url }}">Race ed Experience a confronto</a></p>
+            <div class="iscr-opts">
+              <label class="iscr-opt"><input type="radio" name="categoria" value="race" required><b>Race</b><span>Cronometro, classifica, solo roadbook. Il percorso completo.</span></label>
+              <label class="iscr-opt"><input type="radio" name="categoria" value="experience"><b>Experience</b><span>Senza cronometro, roadbook e traccia GPX, percorso più corto.</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>2</span> La tua bici</legend>
+            <p class="iscr-help">Porti la tua e-bike o la trovi pronta in Tunisia. <a href="{{ '/noleggio-e-accompagnatori/' | relative_url }}">Come funziona il noleggio</a></p>
+            <div class="iscr-opts">
+              <label class="iscr-opt"><input type="radio" name="bici" value="propria" required><b>Bici mia</b><span>Viaggia in Tunisia insieme alla tua cassa.</span><em>Inclusa</em></label>
+              <label class="iscr-opt"><input type="radio" name="bici" value="noleggio"><b>E-bike a noleggio</b><span>e-MTB preparata per la sabbia. Gli eventuali danni sono a carico di chi noleggia.</span><em>{% if q.noleggio != "" %}+ {{ q.noleggio }}{% else %}Quota in arrivo{% endif %}</em></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>3</span> La tua cassa</legend>
+            <p class="iscr-help">La cassa è la tua valigia: ci metti tutta l'attrezzatura, viaggia con la bici e ti segue a ogni campo. In aereo porti solo uno zainetto.</p>
+            <div class="iscr-opts">
+              <label class="iscr-opt"><input type="radio" name="cassa" value="ho-gia" required><b>Ho già la mia cassa</b><span>Ho già partecipato al Tembaine: non me ne spedite una nuova.</span></label>
+              <label class="iscr-opt"><input type="radio" name="cassa" value="nuova"><b>Mi serve la cassa</b><span>Prima partecipazione: ve la spediamo noi.</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend><span>4</span> Accompagnatori</legend>
+            <p class="iscr-help">Chi viene con te senza pedalare segue la carovana in jeep. Fino a 5 persone. {% if q.accompagnatori != "" %}{{ q.accompagnatori }} a persona.{% else %}Quota 2027 in arrivo.{% endif %}</p>
+            <div class="iscr-num"><button type="button" data-d="-1" aria-label="Uno in meno">−</button><output name="acc" id="iscr-acc">0</output><button type="button" data-d="1" aria-label="Uno in più">+</button></div>
+          </fieldset>
+          <p class="form-msg" role="alert" hidden>Scegli categoria, bici e cassa per continuare.</p>
+        </form>
+        <aside class="iscr-riepilogo" aria-live="polite">
+          <h3>Il tuo riepilogo</h3>
+          <dl>
+            <dt>Quota</dt><dd class="r-quota">{{ q.early_bird }}</dd>
+            <dt>Categoria</dt><dd class="r-cat">–</dd>
+            <dt>Bici</dt><dd class="r-bici">–</dd>
+            <dt>Cassa</dt><dd class="r-cassa">–</dd>
+            <dt>Accompagnatori</dt><dd class="r-acc">0</dd>
+          </dl>
+          <p class="r-oggi">Oggi paghi l'acconto di <b>{{ q.acconto }}</b>. Poi {{ q.rate }}.</p>
+          <button class="btn btn-sun" type="submit" form="iscr-form">Continua sul portale</button>
+          <p class="iscr-small">Sul portale entri nel tuo account (o lo crei), controlli i dati e paghi con carta tramite Stripe. <a href="{{ '/condizioni-di-vendita/' | relative_url }}">Condizioni</a> · <a href="{{ '/rimborsi/' | relative_url }}">Rimborsi</a></p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- Stato 3 · chiuse o esaurite -->
+<div class="iscr-stato" data-stato="esaurite" hidden>
+  <section class="section">
+    <div class="wrap iscr-due">
+      <div>
+        <h2 class="iscr-titolo-chiuse">Posti esauriti</h2>
+        <p>Se qualcuno rinuncia, il posto passa alla lista d'attesa in ordine di arrivo: ti scriviamo e hai 48 ore per confermare. Nessun pagamento finché il posto non è tuo.</p>
+      </div>
+      <form class="form-guida js-modulo" data-form="attesa" data-lingua="it" method="post" action="{{ site.form_endpoint }}" novalidate>
+        <h3>Entra in lista d'attesa</h3>
+        <div class="field"><label for="at-nome">Nome e cognome</label><input id="at-nome" name="nome" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="at-email">Email</label><input id="at-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="at-cat">Categoria</label>
+          <select id="at-cat" name="categoria"><option value="" disabled selected>Scegli</option><option value="Race">Race</option><option value="Experience">Experience</option><option value="Non so ancora">Non lo so ancora</option></select></div>
+        <div class="hp" aria-hidden="true"><label for="at-website">Website</label><input id="at-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="check"><input type="checkbox" name="consenso" value="1" required> Acconsento a ricevere email dal Tembaine Desert Rally. <a href="{{ '/privacy/' | relative_url }}">Privacy</a></label>
+        <button class="btn btn-dark" type="submit" data-attendi="Invio…">Mettimi in lista</button>
+        <p class="form-msg" role="alert" hidden data-errore="Qualcosa non ha funzionato. Riprova tra poco o scrivici a {{ site.email }}." data-errore-email="Controlla l'indirizzo email." data-errore-consenso="Serve il consenso per scriverti."></p>
+      </form>
+    </div>
+  </section>
+</div>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <h2>Cosa ti serve per iscriverti</h2>
+    <div class="iscr-serve">
+      <div><b>Un account sul portale</b><p>Lo crei con email e password. Ti serve anche dopo: documenti, pagamenti, informazioni di viaggio.</p></div>
+      <div><b>Passaporto</b><p>Valido almeno sei mesi dopo il rally. Lo carichi nell'area iscritti dopo l'iscrizione.</p></div>
+      <div><b>Certificato medico</b><p>Agonistico. Anche questo si carica nell'area iscritti: lo staff lo verifica e tu vedi lo stato.</p></div>
+      <div><b>Una carta</b><p>Acconto di {{ q.acconto }} all'iscrizione, poi {{ q.rate }}. Solo carta, tramite Stripe.</p></div>
+    </div>
+    <p class="iscr-links"><a href="{{ '/cosa-e-incluso/' | relative_url }}">Cosa è incluso nella quota</a> · <a href="{{ '/faq/' | relative_url }}">Domande frequenti</a> · <a href="{{ '/contatti/' | relative_url }}">Scrivici</a></p>
+  </div>
+</section>
+</div>
+
+<script>
+(function () {
+  var box = document.getElementById('iscr'); if (!box) return;
+  var now = Date.now(), ap = Date.parse(box.dataset.apertura), ch = Date.parse(box.dataset.chiusura), eb = Date.parse(box.dataset.eb);
+  var forza = new URLSearchParams(location.search).get('stato');
+  var stato = forza || (now < ap ? 'prima' : (now > ch ? 'esaurite' : 'aperte'));
+  function mostra(s) { box.querySelectorAll('.iscr-stato').forEach(function (n) { n.hidden = n.dataset.stato !== s; }); }
+  mostra(stato);
+  if (now > ch && !forza) { var t = box.querySelector('.iscr-titolo-chiuse'); if (t) t.textContent = 'Iscrizioni chiuse'; }
+
+  // Posti rimasti dal portale (se risponde). Zero posti = lista d'attesa.
+  if (stato === 'aperte' && box.dataset.api) {
+    fetch(box.dataset.api).then(function (r) { return r.json(); }).then(function (d) {
+      if (d && typeof d.rimasti === 'number') {
+        box.querySelectorAll('.iscr-rimasti').forEach(function (b) { b.textContent = d.rimasti; });
+        if (d.rimasti <= 0 && !forza) mostra('esaurite');
+      }
+    }).catch(function () {});
+  }
+
+  // Quota del giorno: early bird fino al 14 marzo compreso
+  var early = now < eb;
+  var quota = early ? '{{ q.early_bird }}' : '{{ q.standard }}';
+  box.querySelectorAll('.r-quota').forEach(function (n) { n.textContent = quota + (early ? ' (early bird)' : ''); });
+  var ebn = box.querySelector('.iscr-eb');
+  if (ebn && early) ebn.textContent = '· Early bird {{ q.early_bird }} fino al {{ q.early_bird_scadenza }}, poi {{ q.standard }}';
+
+  var f = document.getElementById('iscr-form'); if (!f) return;
+  var acc = 0, out = document.getElementById('iscr-acc');
+  var nomi = { race: 'Race', experience: 'Experience', propria: 'Bici mia', noleggio: 'E-bike a noleggio', 'ho-gia': 'Ho già la mia', nuova: 'Mi serve' };
+  function val(n) { var i = f.querySelector('[name=' + n + ']:checked'); return i ? i.value : ''; }
+  function aggiorna() {
+    box.querySelector('.r-cat').textContent = nomi[val('categoria')] || '–';
+    box.querySelector('.r-bici').textContent = nomi[val('bici')] || '–';
+    box.querySelector('.r-cassa').textContent = nomi[val('cassa')] || '–';
+    box.querySelector('.r-acc').textContent = acc;
+    out.textContent = acc;
+  }
+  f.addEventListener('change', aggiorna);
+  f.querySelectorAll('.iscr-num button').forEach(function (b) {
+    b.addEventListener('click', function () { acc = Math.max(0, Math.min(5, acc + Number(b.dataset.d))); aggiorna(); });
+  });
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var msg = f.querySelector('.form-msg');
+    if (!val('categoria') || !val('bici') || !val('cassa')) { msg.hidden = false; return; }
+    msg.hidden = true;
+    var p = new URLSearchParams({ categoria: val('categoria'), bici: val('bici'), cassa: val('cassa'), accompagnatori: acc });
+    var src = new URLSearchParams(location.search).get('utm_source'); if (src) p.set('utm_source', src);
+    if (window.tdrTrack) window.tdrTrack('InitiateCheckout', { content_name: val('categoria') });
+    var u = box.dataset.portale; var sep = u.indexOf('?') < 0 ? '?' : '&';
+    setTimeout(function () { location.href = u + sep + p.toString(); }, 300);
+  });
+  aggiorna();
+})();
+</script>

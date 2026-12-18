@@ -16,6 +16,10 @@ portale_url: "https://iscrizioni.tembainedesertrally.com"
 #   portale_iscrizione: "https://iscrizioni.tembainedesertrally.com/iscrizione/"
 #   portale_account: "https://iscrizioni.tembainedesertrally.com/il-mio-account/"
 portale_attivo: false
+# Pagina del portale (WooCommerce) dove «Continua sul portale» porta le scelte fatte su /iscriviti/
+# (parametri: categoria, bici, cassa, accompagnatori). Quando il portale è online, mettere anche
+# portale_iscrizione: "/iscriviti/" così tutti i pulsanti «Iscriviti» del sito portano alla pagina di iscrizione.
+portale_checkout: "https://iscrizioni.tembainedesertrally.com/iscrizione/"
 portale_iscrizione: "/guida/#scarica"
 portale_account: "/guida/#scarica"
 
