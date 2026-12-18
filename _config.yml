@@ -24,6 +24,16 @@ mostra_bozze: false
 # Sito di prova (indirizzo github.io): true = i motori di ricerca non lo indicizzano. Mettere false al passaggio del dominio.
 sito_di_prova: false
 
+# Tracciamento. ID ripresi dal vecchio sito WordPress (18/12/2026): stesso pixel e stesso account Google Ads, così lo storico resta.
+# consenso_richiesto: true = pixel e Google partono "senza consenso" finché il banner cookie (iubenda) non chiama tdrConsenso(true).
+tracciamento:
+  consenso_richiesto: true
+  meta_pixel: "791929193002978"
+  google_ads: "AW-16713836028"
+  ga4: ""
+  clarity: "my1h9bz6vm"
+  google_site_verification: "Y0JDwFnZPre99S7ryN7kYJDg9YSkvzjv2LOiiwkv8UU"
+
 # Ponte dei moduli verso Brevo (Google Apps Script, account Tembaine). Vedi "Moduli del sito → Brevo".
 form_endpoint: "https://script.google.com/macros/s/AKfycbzZFq-MKA2tIAtCOj2kyq4-kczkTbs18GaQRJmsIuXxseI2ahTezyi5ZM32x0EYMjyx3g/exec"
 
