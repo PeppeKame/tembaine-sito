@@ -1,0 +1,122 @@
+---
+ref: ambassador
+layout: landing
+landing: true
+lang: it
+permalink: /ambassador/
+title: Diventa ambassador del Tembaine Desert Rally
+description: "Porta la tua community nel Sahara: il programma ambassador del Tembaine Desert Rally 2027 per rider, allenatori, club e creator. Sconti per i tuoi amici e per te."
+---
+{% comment %}
+  Pagina del programma ambassador (19/12/2026). Il modulo invia al ponte Apps Script (form "ambassador")
+  → Brevo lista 59 «27 · Sito · Ambassador (modulo)» + lista 47 «Community · Ambassador», AMBASSADOR_LIVELLO = Candidato.
+  L'automazione Brevo 6 manda subito l'email di benvenuto con la locandina «Seguimi al Tembaine».
+  Dopo l'invio si apre /ambassador/grazie/ (data-pdf qui sotto), dove il kit si scarica subito.
+  Regole e scala degli sconti dal documento «Sconti e codici – Tembaine 2027 (proposta)»: DA CONFERMARE con Alessandro prima di pubblicare.
+{% endcomment %}
+{% assign ev = site.data.evento %}{% assign t = site.data.t.it %}
+<section class="lm2-hero">
+  <div class="lm2-hero-text">
+    <p class="kicker">Programma ambassador · Tembaine 2027</p>
+    <h1>Porta la tua community nel deserto</h1>
+    <p class="lead">Sei un rider, alleni un gruppo, guidi un club o racconti la bici a chi ti segue? Diventa ambassador del Tembaine: ricevi un kit da condividere e, dall'apertura delle iscrizioni, un codice che fa risparmiare i tuoi amici e abbassa la tua quota.</p>
+    <div id="candidati">
+      <form class="form-guida js-modulo" data-form="ambassador" data-lingua="it" data-pdf="{{ '/ambassador/grazie/' | relative_url }}" method="post" action="{{ site.form_endpoint }}" novalidate>
+        <h2>Diventa ambassador</h2>
+        <div class="field"><label for="am-nome">{{ t.f_nome }}</label><input id="am-nome" name="nome" type="text" autocomplete="given-name" required></div>
+        <div class="field"><label for="am-cognome">Cognome</label><input id="am-cognome" name="cognome" type="text" autocomplete="family-name" required></div>
+        <div class="field"><label for="am-email">{{ t.f_email }}</label><input id="am-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="am-tel">Telefono (WhatsApp)</label><input id="am-tel" name="telefono" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="am-profilo">Chi sei</label>
+          <select id="am-profilo" name="profilo" required><option value="" disabled selected>{{ t.f_scegli }}</option><option value="Rider">Rider</option><option value="Allenatore">Allenatore o preparatore</option><option value="Club">Club, ASD o gruppo</option><option value="Negozio">Negozio di bici</option><option value="Creator">Creator o giornalista</option></select></div>
+        <div class="field"><label for="am-social">Il tuo profilo social</label><input id="am-social" name="social" type="text" placeholder="@nome su Instagram, Facebook o Strava"></div>
+        <div class="field"><label for="am-comm">La tua community</label><input id="am-comm" name="community" type="text" placeholder="Club, città, numero di persone"></div>
+        <div class="hp" aria-hidden="true"><label for="am-website">Website</label><input id="am-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="check"><input type="checkbox" name="gia_partecipato" value="1"> Ho già partecipato al Tembaine</label>
+        <label class="check"><input type="checkbox" name="consenso" value="1" required> Accetto di ricevere le email del programma ambassador e del Tembaine (obbligatorio, ti cancelli quando vuoi). <a href="{{ t.privacy_url | relative_url }}">{{ t.f_privacy }}</a></label>
+        <button class="btn btn-dark" type="submit" data-attendi="{{ t.f_attendi }}"><span class="ic ic-megaphone" aria-hidden="true"></span>Voglio diventare ambassador</button>
+        <p class="form-msg" role="alert" hidden data-errore="{{ t.f_errore }}" data-errore-email="{{ t.f_errore_email }}" data-errore-consenso="Spunta il consenso per entrare nel programma."></p>
+      </form>
+    </div>
+  </div>
+  <figure class="lm2-hero-photo"><img src="{{ '/assets/img/salita-ombra.jpg' | relative_url }}" alt="Un rider sale una duna con la sua ombra proiettata sulla sabbia"></figure>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="lm2-head">
+      <p class="kicker">Come funziona</p>
+      <h2>Tre passi, nessun contratto</h2>
+    </div>
+    <div class="lm2-cards">
+      <article><span class="ic ic-package" aria-hidden="true"></span><b>01</b><h3>Ricevi il kit</h3><p>Appena lasci i tuoi dati scarichi la locandina «Seguimi al Tembaine», in PDF e in formato storia. Se ci mandi una tua foto in bici, prepariamo la versione con il tuo volto.</p></article>
+      <article><span class="ic ic-megaphone" aria-hidden="true"></span><b>02</b><h3>Condividi la guida</h3><p>Porti la tua community alla guida gratuita, con un link che ci dice che arrivano da te. Chi la scarica resta aggiornato e all'apertura sa già tutto.</p></article>
+      <article><span class="ic ic-ticket" aria-hidden="true"></span><b>03</b><h3>Usa il tuo codice</h3><p>Dal {{ ev.apertura_iscrizioni }} hai un codice personale. Chi si iscrive con il tuo codice ha 100 € di sconto, e tu accumuli uno sconto sulla tua quota.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap amb-scala">
+    <div>
+      <p class="kicker">Più amici, meno paghi</p>
+      <h2>Il tuo sconto cresce con la carovana</h2>
+      <p>Per ogni amico che si iscrive con il tuo codice e paga l'acconto, ricevi uno sconto sulla tua quota. Lo sconto per amico cresce con il numero di amici, e si ricalcola su tutti: con tre amici hai 250 € per ciascuno dei tre.</p>
+      <p class="amb-nota">Lo sconto si scala sulle rate ancora da pagare, è personale e non si converte in denaro. Le regole complete arrivano con il kit, appena ti candidi.</p>
+    </div>
+    <table class="amb-tab">
+      <thead><tr><th>Amici iscritti</th><th>Sconto per amico</th><th>Il tuo sconto</th></tr></thead>
+      <tbody>
+        <tr><td>1-2</td><td>200 €</td><td>200-400 €</td></tr>
+        <tr><td>3-4</td><td>250 €</td><td>750-1.000 €</td></tr>
+        <tr><td>5-9</td><td>300 €</td><td>1.500-2.700 €</td></tr>
+        <tr class="amb-top"><td>10 o più</td><td>–</td><td>Posto gratuito</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap media-split">
+    <figure><img src="{{ '/assets/img/briefing-rider.jpg' | relative_url }}" alt="Un gruppo di rider ascolta il briefing prima della tappa" loading="lazy"></figure>
+    <div>
+      <p class="kicker">Per allenatori, club e ASD</p>
+      <h2>Il deserto come obiettivo di stagione</h2>
+      <p>Se alleni un gruppo, il Tembaine può diventare il traguardo della tua squadra. Costruisci con i tuoi atleti un programma di preparazione verso il deserto, e partite insieme.</p>
+      <ul class="lm2-points">
+        <li><span class="ic ic-route" aria-hidden="true"></span><div><strong>Un obiettivo chiaro</strong>Sei tappe nel Sahara tunisino: mesi di uscite lunghe, sabbia e gestione della batteria hanno finalmente un perché.</div></li>
+        <li><span class="ic ic-compass" aria-hidden="true"></span><div><strong>Le basi dal nostro staff</strong>Il profilo delle tappe, come si legge un roadbook e il programma di preparazione della guida, da adattare al tuo gruppo.</div></li>
+        <li><span class="ic ic-users-round" aria-hidden="true"></span><div><strong>Una squadra in carovana</strong>Ogni iscritto del tuo gruppo ha i 100 € di sconto del tuo codice, e tu accumuli il tuo sconto per ogni persona che porti.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap media-split rev amb-kit">
+    <div>
+      <p class="kicker">Il kit</p>
+      <h2>Seguimi al Tembaine</h2>
+      <p>Una pagina sola, pensata per i social, per il gruppo WhatsApp del club o per la vetrina del negozio. Dice a chi ti segue che tu ci sarai, e porta alla guida gratuita con un pulsante e un QR code.</p>
+      <p>La ricevi appena ti candidi. La versione con la tua foto te la prepariamo noi.</p>
+      <a class="btn btn-dark" href="#candidati"><span class="ic ic-megaphone" aria-hidden="true"></span>Diventa ambassador</a>
+    </div>
+    <figure><img src="{{ '/assets/img/ambassador/seguimi-al-tembaine-storia.jpg' | relative_url }}" alt="La locandina Seguimi al Tembaine, in formato storia" loading="lazy" width="1080" height="1920"></figure>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap lm2-faq">
+    <div class="lm2-faq-head">
+      <p class="kicker">Domande</p>
+      <h2>Prima di candidarti</h2>
+      <p>Hai un'altra domanda? <a href="{{ '/contatti/' | relative_url }}">Scrivici</a>.</p>
+    </div>
+    <div class="faq-group">
+      <details open><summary>Chi può diventare ambassador?</summary><div><p>Chiunque abbia una community che pedala: ex partecipanti, rider, allenatori, club, negozi e creator. Non serve avere migliaia di follower: conta la fiducia di chi ti segue.</p></div></details>
+      <details><summary>Devo iscrivermi al rally?</summary><div><p>Per avere lo sconto sulla tua quota sì, perché si scala sulle tue rate. Se non parti ma vuoi portare il tuo gruppo, scrivici: per club, negozi e agenzie c'è un accordo dedicato.</p></div></details>
+      <details><summary>Quando ricevo il codice?</summary><div><p>All'apertura delle iscrizioni, il {{ ev.apertura_iscrizioni }}. Fino ad allora condividi la guida gratuita con il tuo link: chi la scarica riceve l'avviso dell'apertura.</p></div></details>
+      <details><summary>Lo sconto si può convertire in denaro?</summary><div><p>No. È uno sconto personale sulla tua iscrizione e non si cede. Abbassa solo le rate ancora da pagare: quello che hai già versato non si restituisce.</p></div></details>
+    </div>
+  </div>
+</section>
