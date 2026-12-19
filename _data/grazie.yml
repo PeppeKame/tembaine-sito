@@ -45,6 +45,27 @@ it:
         p: "Tappe, giornata tipo, roadbook, bici e packing list: 23 pagine gratuite per decidere sapendo cosa ti aspetta."
         link: guida
         link_t: Scarica la guida
+  ambassador:
+    title: Sei nella squadra
+    kicker: Candidatura ricevuta
+    intro: "Grazie. Ti abbiamo mandato un'email di benvenuto con il kit e le regole del programma. Intanto puoi scaricarlo da qui."
+    card_h: "Seguimi al Tembaine"
+    card_meta: Il tuo kit · PDF e storia
+    card_btn: Scarica la locandina (PDF)
+    card_btn2: Scarica la storia per Instagram
+    card_note: "Non vedi l'email? Controlla in Promozioni o nello spam e sposta il messaggio nella posta principale: lì arriverà anche il tuo codice personale."
+    passi_h: E adesso
+    passi:
+      - icona: megaphone
+        h: Condividi la locandina
+        p: "Sui social, nel gruppo del club o in negozio. Il pulsante e il QR code portano alla guida gratuita, con il link che ci dice che arrivano da te."
+      - icona: user
+        h: Mandaci una tua foto
+        p: "Rispondi all'email di benvenuto con una foto in bici, in verticale e ben illuminata: prepariamo noi la locandina con il tuo volto."
+      - icona: ticket
+        h: Il 22 febbraio, il tuo codice
+        p: "All'apertura delle iscrizioni ricevi il codice personale: 100 € di sconto per i tuoi amici e uno sconto che cresce sulla tua quota."
+
 en:
   guida:
     title: The guide is yours

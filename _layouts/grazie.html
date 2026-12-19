@@ -33,6 +33,17 @@ layout: default
         </p>
       </div>
     </div>
+    {% elsif page.tipo == 'ambassador' %}
+    <div class="ty-card">
+      <a class="ty-cover" href="{{ '/assets/pdf/tembaine-2027-ambassador-kit-it.pdf' | relative_url }}" download><img src="{{ '/assets/img/ambassador/seguimi-al-tembaine-a4.jpg' | relative_url }}" alt="{{ g.card_h }}" width="420" height="594"></a>
+      <div class="ty-card-text">
+        <p class="kicker">{{ g.card_meta }}</p>
+        <h2>{{ g.card_h }}</h2>
+        <a class="btn btn-sun ty-dl" href="{{ '/assets/pdf/tembaine-2027-ambassador-kit-it.pdf' | relative_url }}" download><span class="ic ic-download" aria-hidden="true"></span>{{ g.card_btn }}</a>
+        <p><a class="link-arrow" href="{{ '/assets/img/ambassador/seguimi-al-tembaine-storia.jpg' | relative_url }}" download>{{ g.card_btn2 }} <span class="ic ic-arrow-right" aria-hidden="true"></span></a></p>
+        <p class="ty-note"><span class="ic ic-mail" aria-hidden="true"></span>{{ g.card_note }}</p>
+      </div>
+    </div>
     {% else %}
     <div class="ty-card ty-card-date">
       <div class="ty-date" aria-hidden="true"><span class="ic ic-bell-ring"></span></div>
