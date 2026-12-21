@@ -63,3 +63,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - DA-FARE.md
+  # Note di lavoro interne: non vanno pubblicate né finire nella sitemap
+  - assets/img/LEGGIMI.md
+  - assets/icons/LEGGIMI.md
