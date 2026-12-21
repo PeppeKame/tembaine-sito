@@ -2,26 +2,23 @@
 # GitHub Pages compila questo sito con Jekyll ad ogni push sul branch main.
 title: Tembaine Desert Rally
 description: Rally a tappe in e-bike nel Sahara tunisino. Sei tappe, due categorie, 150 posti a numero chiuso.
-# Sito ufficiale su GitHub Pages (repo advlabbik/tembaine-sito, branch main, dominio nel file CNAME)
-# Indirizzo di prova, se serve: url "https://advlabbik.github.io", baseurl "/tembaine-sito", togliere il file CNAME
+# Sito ufficiale su GitHub Pages (repo PeppeKame/tembaine-sito, trasferito da advlabbik il 21/12/2026; branch main, dominio nel file CNAME)
+# Indirizzo di prova, se serve: url "https://peppekame.github.io", baseurl "/tembaine-sito", togliere il file CNAME
 url: "https://tembainedesertrally.com"
 baseurl: ""
 lang: it
 
 # Indirizzo del portale iscrizioni (WordPress + WooCommerce)
 portale_url: "https://iscrizioni.tembainedesertrally.com"
-# Finché il portale non è online (portale_attivo: false) i pulsanti "Iscriviti" portano alla guida,
-# che promette l'avviso all'apertura, e i link all'area iscritti sono nascosti.
-# Quando il portale è online: portale_attivo: true e rimettere i due indirizzi del portale:
-#   portale_iscrizione: "https://iscrizioni.tembainedesertrally.com/iscrizione/"
-#   portale_account: "https://iscrizioni.tembainedesertrally.com/il-mio-account/"
-portale_attivo: false
+# Portale attivo dal 21/12/2026: i pulsanti «Iscriviti» portano alla pagina /iscriviti/ del sito
+# e il pulsante «Area iscritti» porta a «Il mio account» sul portale.
+# Per tornare indietro: portale_attivo: false e portale_iscrizione/portale_account: "/guida/#scarica".
+portale_attivo: true
 # Pagina del portale (WooCommerce) dove «Continua sul portale» porta le scelte fatte su /iscriviti/
-# (parametri: categoria, bici, cassa, accompagnatori). Quando il portale è online, mettere anche
-# portale_iscrizione: "/iscriviti/" così tutti i pulsanti «Iscriviti» del sito portano alla pagina di iscrizione.
+# (parametri: categoria, bici, cassa, accompagnatori, più invito e codice per la prevendita).
 portale_checkout: "https://iscrizioni.tembainedesertrally.com/iscrizione/"
-portale_iscrizione: "/guida/#scarica"
-portale_account: "/guida/#scarica"
+portale_iscrizione: "/iscriviti/"
+portale_account: "https://iscrizioni.tembainedesertrally.com/il-mio-account/"
 
 # Pagine legali in bozza (regolamento, rimborsi, condizioni, privacy): false = mostra l'avviso "in pubblicazione".
 mostra_bozze: false
