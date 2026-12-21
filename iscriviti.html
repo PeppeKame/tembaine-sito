@@ -8,8 +8,6 @@ intro: "Sei tappe nel Sahara tunisino. 150 posti in tutto, tra Race ed Experienc
 description: Iscrizioni al Tembaine Desert Rally 2027 - scegli categoria, bici e cassa, poi completi l'iscrizione nel portale.
 hero_img: /assets/img/partenza-palme.jpg
 hero_pos: center 55%
-noindex: true
-sitemap: false
 ---
 {% comment %}
   Pagina di iscrizione (GitHub). Tre stati, scelti in automatico dalle date in _data/evento.yml:
@@ -18,7 +16,8 @@ sitemap: false
     (WooCommerce su iscrizioni.tembainedesertrally.com, con le scelte nell'indirizzo);
   - chiuse o posti esauriti: lista d'attesa (Brevo lista 38).
   Per vedere uno stato prima del tempo: /iscriviti/?stato=prima | aperte | esaurite
-  Finché site.portale_attivo è false la pagina non è indicizzata e nessun pulsante del sito ci porta.
+  Prevendita (ex partecipanti, amici, ambassador): /iscriviti/?codice=CODICE (oppure ?invito=1) apre subito
+  il modulo anche prima del 22 febbraio; codice e invito passano al portale, che applica il codice in cassa.
 {% endcomment %}
 {% assign ev = site.data.evento %}{% assign q = ev.quote %}
 <div id="iscr" data-apertura="{{ ev.apertura_iso }}" data-chiusura="{{ ev.chiusura_iso }}" data-eb="2027-03-15T00:00:00+01:00"
@@ -59,6 +58,10 @@ sitemap: false
 <div class="iscr-stato" data-stato="aperte" hidden>
   <section class="section">
     <div class="wrap">
+      <div class="iscr-prevendita" hidden style="background:var(--sun);color:var(--ink);border-radius:var(--radius);padding:18px 22px;margin-bottom:24px">
+        <b style="font-family:var(--display);text-transform:uppercase;font-size:24px">Prevendita riservata</b>
+        <p style="margin:6px 0 0">Ti iscrivi prima dell'apertura pubblica del {{ ev.apertura_it }}. <span class="iscr-prev-codice"></span></p>
+      </div>
       <div class="iscr-posti"><b class="iscr-rimasti">{{ ev.posti }}</b> posti rimasti su {{ ev.posti }} <span class="iscr-eb"></span></div>
       <div class="iscr-grid">
         <form class="iscr-form" id="iscr-form" novalidate>
@@ -152,8 +155,19 @@ sitemap: false
 (function () {
   var box = document.getElementById('iscr'); if (!box) return;
   var now = Date.now(), ap = Date.parse(box.dataset.apertura), ch = Date.parse(box.dataset.chiusura), eb = Date.parse(box.dataset.eb);
-  var forza = new URLSearchParams(location.search).get('stato');
+  var qs = new URLSearchParams(location.search);
+  var forza = qs.get('stato');
   var stato = forza || (now < ap ? 'prima' : (now > ch ? 'esaurite' : 'aperte'));
+  // Prevendita: chi arriva con un codice o un invito vede subito il modulo, anche prima dell'apertura.
+  var codice = (qs.get('codice') || '').trim().toUpperCase().replace(/[^A-Z0-9_-]/g, '').slice(0, 40);
+  var invito = qs.get('invito') === '1' || codice !== '';
+  var prezziCodice = { BENTORNATO2027: '2.750 €' };
+  if (invito && !forza && now < ap) {
+    stato = 'aperte';
+    var pv = box.querySelector('.iscr-prevendita'); if (pv) pv.hidden = false;
+    var pc = box.querySelector('.iscr-prev-codice');
+    if (pc && codice) pc.textContent = 'Il codice ' + codice + ' viene applicato in cassa' + (prezziCodice[codice] ? ': la tua quota è ' + prezziCodice[codice] + '.' : '.');
+  }
   function mostra(s) { box.querySelectorAll('.iscr-stato').forEach(function (n) { n.hidden = n.dataset.stato !== s; }); }
   mostra(stato);
   if (now > ch && !forza) { var t = box.querySelector('.iscr-titolo-chiuse'); if (t) t.textContent = 'Iscrizioni chiuse'; }
@@ -171,7 +185,9 @@ sitemap: false
   // Quota del giorno: early bird fino al 14 marzo compreso
   var early = now < eb;
   var quota = early ? '{{ q.early_bird }}' : '{{ q.standard }}';
-  box.querySelectorAll('.r-quota').forEach(function (n) { n.textContent = quota + (early ? ' (early bird)' : ''); });
+  box.querySelectorAll('.r-quota').forEach(function (n) {
+    n.textContent = prezziCodice[codice] ? prezziCodice[codice] + ' (con il codice)' : quota + (early ? ' (early bird)' : '');
+  });
   var ebn = box.querySelector('.iscr-eb');
   if (ebn && early) ebn.textContent = '· Early bird {{ q.early_bird }} fino al {{ q.early_bird_scadenza }}, poi {{ q.standard }}';
 
@@ -196,7 +212,9 @@ sitemap: false
     if (!val('categoria') || !val('bici') || !val('cassa')) { msg.hidden = false; return; }
     msg.hidden = true;
     var p = new URLSearchParams({ categoria: val('categoria'), bici: val('bici'), cassa: val('cassa'), accompagnatori: acc });
-    var src = new URLSearchParams(location.search).get('utm_source'); if (src) p.set('utm_source', src);
+    var src = qs.get('utm_source'); if (src) p.set('utm_source', src);
+    if (invito) p.set('invito', '1');
+    if (codice) p.set('codice', codice);
     if (window.tdrTrack) window.tdrTrack('InitiateCheckout', { content_name: val('categoria') });
     var u = box.dataset.portale; var sep = u.indexOf('?') < 0 ? '?' : '&';
     setTimeout(function () { location.href = u + sep + p.toString(); }, 300);
