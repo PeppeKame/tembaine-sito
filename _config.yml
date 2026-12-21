@@ -10,16 +10,16 @@ lang: it
 
 # Indirizzo del portale iscrizioni (WordPress + WooCommerce)
 portale_url: "https://iscrizioni.tembainedesertrally.com"
-# Portale spento sul sito dal 21/12/2026 (decisione di Peppe): «Iscriviti» porta alla guida e il pulsante
+# Portale spento sul sito dal 21/12/2026 (decisione di Peppe): il pulsante
 # «Area iscritti» è nascosto finché il portale non ha la grafica nuova (plugin 0.8 installato).
-# Per riaccendere: portale_attivo: true, portale_iscrizione: "/iscriviti/" e
+# «Iscriviti» porta già a /iscriviti/ (21/12). Per riaccendere l'area iscritti: portale_attivo: true e
 #   portale_account: "https://iscrizioni.tembainedesertrally.com/il-mio-account/"
 # La pagina /iscriviti/ resta raggiungibile con il link diretto (prevendita: /iscriviti/?codice=BENTORNATO2027).
 portale_attivo: false
 # Pagina del portale (WooCommerce) dove «Continua sul portale» porta le scelte fatte su /iscriviti/
 # (parametri: categoria, bici, cassa, accompagnatori, più invito e codice per la prevendita).
 portale_checkout: "https://iscrizioni.tembainedesertrally.com/iscrizione/"
-portale_iscrizione: "/guida/#scarica"
+portale_iscrizione: "/iscriviti/"
 portale_account: "/guida/#scarica"
 
 # Pagine legali in bozza (regolamento, rimborsi, condizioni, privacy): false = mostra l'avviso "in pubblicazione".
