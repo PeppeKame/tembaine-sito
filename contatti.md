@@ -17,6 +17,7 @@ hero_class: hero-compact
         <ul class="contatti-list">
           <li><span class="ic ic-mail" aria-hidden="true"></span><div><small>Email</small><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></li>
           <li><span class="ic ic-phone" aria-hidden="true"></span><div><small>Telefono</small><a href="tel:+390697842449">+39 06 9784 2449</a></div></li>
+          {% if site.whatsapp and site.whatsapp != "" %}<li><span class="ic ic-smartphone" aria-hidden="true"></span><div><small>WhatsApp</small><a href="https://wa.me/{{ site.whatsapp }}">Scrivici su WhatsApp</a></div></li>{% endif %}
           <li><span class="ic ic-at-sign" aria-hidden="true"></span><div><small>Social</small><a href="{{ site.instagram }}">Instagram</a> · <a href="{{ site.facebook }}">Facebook</a></div></li>
           <li><span class="ic ic-map-pin" aria-hidden="true"></span><div><small>Sede</small>S.S.D. Tembaine Desert Rally, Via della Muratella 1735, 00054 Fiumicino (RM)</div></li>
         </ul>

@@ -1472,3 +1472,7 @@ html.nav-lock{overflow:hidden}
 .media-split.amb-kit figure img{width:100%;max-width:420px;height:auto;object-fit:contain;border-radius:4px;box-shadow:0 2px 6px rgba(23,19,15,.12),0 24px 48px rgba(23,19,15,.22);transform:rotate(-2deg)}
 .media-split.amb-kit figure:hover img{transform:rotate(0deg) scale(1.02)}
 @media(max-width:860px){.amb-scala{grid-template-columns:1fr;gap:24px}.amb-tab{font-size:15px}.amb-tab th,.amb-tab td{padding:12px 14px}}
+
+/* Pulsante WhatsApp fisso (compare solo se site.whatsapp è compilato in _config.yml) */
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.wa-float:hover{transform:translateY(-2px)}

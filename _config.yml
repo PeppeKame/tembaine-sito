@@ -42,6 +42,8 @@ form_endpoint: "https://script.google.com/macros/s/AKfycbzZFq-MKA2tIAtCOj2kyq4-k
 
 # Contatti
 email: "info@tembainedesertrally.com"   # da creare: oggi si usa la Gmail
+# WhatsApp Business Tembaine: solo cifre con prefisso internazionale, senza + né spazi (es. "393331234567").
+# Vuoto = il pulsante WhatsApp non compare. Appena c'è il numero nuovo basta scriverlo qui.
 whatsapp: ""
 instagram: "https://www.instagram.com/tembaine.desertrally/"
 facebook: "https://www.facebook.com/profile.php?id=61559052725288"
