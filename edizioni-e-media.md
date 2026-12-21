@@ -60,7 +60,7 @@ hero_pos: center 55%
           <li><span>Tappe</span><b>6</b></li>
           <li><span>Vincitore</span><b>Miguel Martinez · 13h 16' 58"</b></li>
         </ul>
-        <a class="link-arrow" href="https://tembainedesertrally.com/wp-content/uploads/2024/12/TembaineDesertRally_Class_GEN_Cat_Stage_6.pdf" target="_blank" rel="noopener">Classifica generale 2024 (PDF) <span class="ic ic-arrow-up-right" aria-hidden="true"></span></a>
+        <a class="link-arrow" href="https://iscrizioni.tembainedesertrally.com/wp-content/uploads/2024/12/TembaineDesertRally_Class_GEN_Cat_Stage_6.pdf" target="_blank" rel="noopener">Classifica generale 2024 (PDF) <span class="ic ic-arrow-up-right" aria-hidden="true"></span></a>
       </div>
     </article>
   </div>
