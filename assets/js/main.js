@@ -184,3 +184,28 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 })();
+
+
+/* Link email (21/12/2026): oltre ad aprire l'app di posta, copia l'indirizzo e lo dice con un avviso.
+   Così funziona anche su computer dove nessuna app di posta è configurata. */
+(function () {
+  var testi = {
+    it: 'Indirizzo copiato: {m}. Se non si apre la tua app di posta, incollalo in una nuova email.',
+    en: 'Address copied: {m}. If your mail app does not open, paste it into a new email.',
+    es: 'Dirección copiada: {m}. Si no se abre tu app de correo, pégala en un nuevo email.'
+  };
+  var timer;
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="mailto:"]');
+    if (!a) return;
+    var mail = decodeURIComponent(a.getAttribute('href').slice(7).split('?')[0]);
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(mail).catch(function () {});
+    var lang = (document.documentElement.lang || 'it').slice(0, 2);
+    var t = document.querySelector('.mail-toast');
+    if (!t) { t = document.createElement('div'); t.className = 'mail-toast'; t.setAttribute('role', 'status'); document.body.appendChild(t); }
+    t.textContent = (testi[lang] || testi.it).replace('{m}', mail);
+    requestAnimationFrame(function () { t.classList.add('on'); });
+    clearTimeout(timer);
+    timer = setTimeout(function () { t.classList.remove('on'); }, 5000);
+  });
+})();
