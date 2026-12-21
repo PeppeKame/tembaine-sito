@@ -21,7 +21,7 @@ description: "Scarica gratis la guida completa al Tembaine Desert Rally: percors
       {% include form-guida.html pref="a" titolo="Ricevi la guida gratis" %}
     </div>
   </div>
-  <figure class="lm2-hero-photo"><img src="{{ '/assets/img/guida-hero.jpg' | relative_url }}" alt="Un rider scende da solo lungo una grande duna increspata dal vento"></figure>
+  <figure class="lm2-hero-photo"><img src="{{ '/assets/img/guida-hero.jpg' | relative_url }}" alt="Il gruppo del Tembaine pedala compatto su una pista nel deserto"></figure>
 </section>
 
 <section class="lm2-count" data-countdown="{{ ev.apertura_iso }}">
