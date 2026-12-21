@@ -801,6 +801,10 @@ main>.hero:first-child,main>.page-hero.has-img:first-child{margin-top:calc(-1 * 
 .press-card{display:grid;grid-template-columns:auto 1fr auto;gap:16px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px 20px;text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
 .press-card:hover{border-color:var(--rust);transform:translateY(-2px);color:var(--ink)}
 .press-card>.ic:first-child{font-size:26px;color:var(--rust)}
+/* Loghi ufficiali delle testate (21/12/2026): stessa misura delle icone, che restano per Studio Aperto e Bike4Trade */
+.press-card>.ic:first-child{width:30px;text-align:center}
+.press-logo{display:block;width:30px;height:30px;flex:none}
+.press-logo img{width:30px;height:30px;object-fit:contain;border-radius:7px;display:block}
 .press-card small{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
 .press-card b{display:block;font-family:var(--display);font-weight:800;font-size:22px;text-transform:uppercase;line-height:1.05;margin:3px 0 4px}
 .press-card div>span{display:block;font-size:14px;color:#3E352C;line-height:1.35}
