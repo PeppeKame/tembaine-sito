@@ -21,7 +21,7 @@ description: "Scarica gratis la guida completa al Tembaine Desert Rally: percors
       {% include form-guida.html pref="a" titolo="Ricevi la guida gratis" %}
     </div>
   </div>
-  <figure class="lm2-hero-photo"><img src="{{ '/assets/img/guida-hero.jpg' | relative_url }}" alt="Alessandro Bettini, fondatore del Tembaine, alza il pollice al passaggio della carovana"></figure>
+  <figure class="lm2-hero-photo"><img src="{{ '/assets/img/guida-hero.jpg' | relative_url }}" alt="Alessandro Bettini, fondatore del Tembaine, festeggia con un rider nel deserto"></figure>
 </section>
 
 <section class="lm2-count" data-countdown="{{ ev.apertura_iso }}">
