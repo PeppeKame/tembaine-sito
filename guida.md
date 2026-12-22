@@ -16,7 +16,7 @@ description: "Scarica gratis la guida completa al Tembaine Desert Rally: percors
   <div class="lm2-hero-text">
     <p class="kicker">Guida gratuita · 23 pagine · PDF</p>
     <h1>Una settimana che ti mette alla prova. Torni a casa diverso.</h1>
-    <p class="lead">Sei giorni in e-bike nel Sahara tunisino: roadbook, dune, notti sotto le stelle e una carovana che parte sconosciuta e arriva come un gruppo. Nella guida trovi tutto per capire se fa per te, e per prepararti.</p>
+    <p class="lead">Sei giorni in e-bike nel Sahara tunisino: roadbook, dune, notti sotto le stelle e una carovana che parte sconosciuta e arriva come un gruppo. Nella guida trovi tutte le informazioni per capire se il Tembaine fa per te e come prepararti.</p>
     <div id="scarica">
       {% include form-guida.html pref="a" titolo="Ricevi la guida gratis" %}
     </div>

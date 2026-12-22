@@ -30,6 +30,7 @@ hero_pos: center 55%
         <ul class="ed-facts">
           <li><span>Persone</span><b>~150</b></li>
           <li><span>Tappe</span><b>Prologo + 5</b></li>
+          <li><span>Podio Race</span><b>1. Daniele Braidot · 2. James Shirley · 3. Angelo Guiducci</b></li>
         </ul>
       </div>
     </article>
@@ -45,7 +46,7 @@ hero_pos: center 55%
           <li><span>Tappe</span><b>6</b></li>
           <li><span>Vincitori</span><b>Daniele Braidot, Angelo Guiducci</b></li>
         </ul>
-        <a class="link-arrow" href="https://tembainedesertrally.com/ranking-tdr-2025/" target="_blank" rel="noopener">Classifiche finali 2025 <span class="ic ic-arrow-up-right" aria-hidden="true"></span></a>
+        <p class="ed-links"><a class="link-arrow" href="https://iscrizioni.tembainedesertrally.com/wp-content/uploads/2026/01/TembaineDesertRally2025_class_Rally_gen_dopo__tappa_6_page-0001--e1769685869376.webp" target="_blank" rel="noopener">Classifica generale Rally 2025 <span class="ic ic-arrow-up-right" aria-hidden="true"></span></a> <a class="link-arrow" href="https://iscrizioni.tembainedesertrally.com/wp-content/uploads/2026/01/TembaineDesertRally2025_class_Desert_gen_dopo_tappa_6_page-0001-.webp" target="_blank" rel="noopener">Classifica generale Desert 2025 <span class="ic ic-arrow-up-right" aria-hidden="true"></span></a></p>
       </div>
     </article>
 

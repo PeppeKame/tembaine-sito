@@ -72,7 +72,7 @@ hero_pos: center 98%
       <li><b>01</b><strong>Scarica l'app</strong>Da App Store o Google Play, con i pulsanti qui sopra.</li>
       <li><b>02</b><strong>Apri la scorciatoia</strong>Tocca Altro (More), poi Apri scorciatoia (Open Shortcut). Se hai già un account non serve uscire.</li>
       <li><b>03</b><strong>Inserisci il codice</strong>Quello della tua categoria, oppure inquadra il QR.</li>
-      <li><b>04</b><strong>Scarica tutto a casa</strong>Tocca Scarica (Download) con il wifi: percorsi, mappe e guida restano sul telefono.</li>
+      <li><b>04</b><strong>Scarica tutto a casa</strong>Tocca Scarica (Download) con il Wi-Fi: percorsi, mappe e guida restano sul telefono.</li>
       <li><b>05</b><strong>Ogni sera</strong>Con la rete in hotel o al campo, apri l'app per gli ultimi aggiornamenti.</li>
     </ol>
   </div>

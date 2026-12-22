@@ -45,6 +45,8 @@ email: "info@tembainedesertrally.com"   # da creare: oggi si usa la Gmail
 # WhatsApp Business Tembaine: solo cifre con prefisso internazionale, senza + né spazi (es. "393331234567").
 # Vuoto = il pulsante WhatsApp non compare. Appena c'è il numero nuovo basta scriverlo qui.
 whatsapp: ""
+# Telefono pubblico (vuoto = non compare). Il vecchio numero +39 06 9784 2449 e l'indirizzo di Fiumicino erano di Logic Bike: tolti il 22/12/2026.
+telefono: ""
 instagram: "https://www.instagram.com/tembaine.desertrally/"
 facebook: "https://www.facebook.com/profile.php?id=61559052725288"
 

@@ -113,7 +113,7 @@ description: L'idea di Alessandro Bettini, lo spirito della carovana, lo staff, 
     {% include press-grid.html %}
     <div class="org">
       <h3>L'organizzazione</h3>
-      <p><strong>S.S.D. Tembaine Desert Rally</strong><br>Via della Muratella 1735, 00054 Fiumicino (RM)<br>Telefono <a href="tel:+390697842449">+39 06 9784 2449</a> · <a href="mailto:tembainedesertrally@gmail.com">tembainedesertrally@gmail.com</a></p>
+      <p><strong>Tembaine Desert Rally</strong><br><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% if site.telefono and site.telefono != "" %} · Telefono <a href="tel:{{ site.telefono | remove: ' ' }}">{{ site.telefono }}</a>{% endif %}</p>
     </div>
   </div>
 </section>

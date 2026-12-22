@@ -40,7 +40,7 @@ hero_pos: 62% 30%
 
     <h3 class="nol-sub">La bici</h3>
     <ul class="spec-grid">
-      <li><span class="ic ic-bike" aria-hidden="true"></span><b>Full suspension</b>Bi-ammortizzata, per assorbire la sabbia e le piste sassose.</li>
+      <li><span class="ic ic-bike" aria-hidden="true"></span><b>Full suspension</b>Biammortizzata, per affrontare terreni sabbiosi e piste pietrose.</li>
       <li><span class="ic ic-battery-full" aria-hidden="true"></span><b>Batteria da almeno 750 Wh</b>L'autonomia per finire le tappe più lunghe senza ansia.</li>
       <li><span class="ic ic-zap" aria-hidden="true"></span><b>Motore da 250 W</b>Assistenza fino a 25 km/h, a norma EN 15194.</li>
       <li><span class="ic ic-ruler" aria-hidden="true"></span><b>Regolata su di te</b>Taglia e set-up in base ad altezza e peso che ci indichi all'iscrizione.</li>
@@ -62,7 +62,7 @@ hero_pos: 62% 30%
         <ul class="tick-list tick-no">
           <li>Pedali, sella e manopole tue, se preferisci le tue abitudini</li>
           <li>Casco, zaino idrico e il kit di riparazione personale</li>
-          <li><strong>Gli eventuali danni alla bici</strong>, che sono a carico di chi la noleggia</li>
+          <li><strong>Gli eventuali danni alla bici</strong>: sono a carico di chi la noleggia</li>
           <li>Il deposito cauzionale, restituito alla riconsegna della bici</li>
         </ul>
       </div>
@@ -76,7 +76,7 @@ hero_pos: 62% 30%
       <li><b>04</b><strong>La riconsegna</strong>La lasci all'arrivo dell'ultima tappa. Riparti leggero.</li>
     </ol>
     <div class="nol-notes">
-      <p class="nol-note"><span class="ic ic-triangle-alert" aria-hidden="true"></span> <span><strong>Le bici sono un numero limitato</strong> e si assegnano in ordine di iscrizione: se ti serve, prenotala subito insieme al tuo posto.</span></p>
+      <p class="nol-note"><span class="ic ic-triangle-alert" aria-hidden="true"></span> <span><strong>Le biciclette disponibili sono in numero limitato</strong> e si assegnano in ordine di iscrizione: se ti serve, prenotala subito insieme al tuo posto.</span></p>
       <p class="nol-note nol-note-strong"><span class="ic ic-shield-alert" aria-hidden="true"></span> <span><strong>Gli eventuali danni alla bici sono a carico di chi la noleggia.</strong> Alla consegna controlliamo la bici insieme a te; alla riconsegna i danni, esclusa la normale usura, si scalano dal deposito o si pagano a parte.</span></p>
     </div>
 

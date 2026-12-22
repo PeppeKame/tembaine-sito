@@ -7,7 +7,7 @@ layout: legal
 aggiornato: "[DATA] · bozza"
 no_cta: true
 bozza: true
-bozza_msg: "Stiamo completando l'informativa privacy e cookie. Nel frattempo: i dati che ci lasci con i moduli del sito (nome ed email) servono solo per mandarti quello che hai chiesto e le notizie sul Tembaine Desert Rally. Puoi disiscriverti da ogni email e chiedere la cancellazione dei tuoi dati in qualsiasi momento."
+bozza_msg: "Stiamo completando l'informativa privacy e cookie. Nel frattempo: i dati che ci lasci con i moduli del sito (nome ed email) servono solo per mandarti quello che hai chiesto e le notizie sul Tembaine Desert Rally. Puoi disiscriverti da ogni email e chiedere la cancellazione dei tuoi dati in qualsiasi momento, scrivendo a info@tembainedesertrally.com. Cookie: il sito usa cookie tecnici e, solo se li accetti dal banner, cookie di statistica e di marketing (Meta Pixel, Google Analytics e Google Ads, Microsoft Clarity) per misurare le visite e le campagne. Puoi cambiare la scelta quando vuoi dal link «Preferenze cookie» in fondo a ogni pagina."
 ---
 
 L'informativa completa deve indicare:
