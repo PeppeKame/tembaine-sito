@@ -1486,3 +1486,14 @@ html.nav-lock{overflow:hidden}
 /* Pulsante WhatsApp fisso (compare solo se site.whatsapp è compilato in _config.yml) */
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .wa-float:hover{transform:translateY(-2px)}
+
+/* Banner cookie provvisorio (22/12/2026) */
+.cookie-bar{position:fixed;left:16px;bottom:16px;z-index:10000;max-width:560px;background:var(--ink);color:var(--white);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:18px 20px;box-shadow:0 14px 40px rgba(0,0,0,.35);font-size:14.5px;line-height:1.5}
+.cookie-bar p{margin:0 0 14px}
+.cookie-bar a{color:var(--sun);text-decoration:underline}
+.cookie-btns{display:flex;gap:10px;flex-wrap:wrap}
+.cookie-btns .btn{flex:1 1 140px;justify-content:center;padding:11px 18px}
+.btn-ghost-light{background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.55)}.btn-ghost-light:hover{background:rgba(255,255,255,.08);color:var(--white)}
+.legal a[data-cookie-pref]{color:inherit;text-decoration:underline}
+.ed-links{display:flex;flex-wrap:wrap;gap:6px 26px;margin:0}
+@media(max-width:600px){.cookie-bar{left:8px;right:8px;bottom:8px;max-width:none}}
