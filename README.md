@@ -52,5 +52,5 @@ Riferimento scelto da Peppe: desertbikerace.org (video in apertura, programma gi
 - **Editoriale, foto grandi**: le foto a pieno formato raccontano, il testo accompagna. Sfondo sabbia chiaro, sezioni scure solo per contrasto.
 - **Icone sottili a linea** (Lucide, tratto 1.3), un solo colore (ruggine, giallo su scuro), senza riquadri o cerchi colorati. Si generano con `python3 tools/icone.py .`
 - **Niente schede chiuse**: blocchi aperti separati da filetti sottili.
-- **Home**: video in apertura (`assets/video/hero.mp4`, oggi provvisorio fatto con le foto 2024: `tools/hero_video.py`), striscia con le tappe e i numeri chiave, poi "La tua settimana, giorno per giorno" (`_includes/settimana.html`).
+- **Home**: video in apertura (`assets/video/hero.mp4`, montaggio di Igor Biddau, dicembre 2026; ricompresso a 1280x720 senza audio), striscia con le tappe e i numeri chiave, poi "La tua settimana, giorno per giorno" (`_includes/settimana.html`).
 - **Foto**: solo dalla cartella professionale 2024 (o Soldano quando arrivano), tutte con lo stesso color grade: `python3 tools/grade.py <originali> assets/img`. Mai foto con Peppe; Alessandro solo in Chi siamo.
