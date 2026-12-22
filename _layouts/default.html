@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 {% include tracciamento.html %}
 </head>
 <body>
@@ -33,6 +33,6 @@
 {% include footer.html %}
 {% if site.whatsapp and site.whatsapp != "" %}{% unless page.landing %}<a class="wa-float" href="https://wa.me/{{ site.whatsapp }}" aria-label="WhatsApp" target="_blank" rel="noopener"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9 10.5c.5 1.8 2.2 3.5 4 4l1.2-1.1 2 .8v1.6c-3.6.4-8-4-7.6-7.6h1.6l.8 2Z"/></svg></a>{% endunless %}{% endif %}
 {% include cookie-banner.html %}
-<script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
+<script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
