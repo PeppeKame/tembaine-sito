@@ -25,6 +25,7 @@ km_totali: "[KM]"
 
 quote:
   early_bird: "2.950 €"
+  early_bird_en: "€2,950"
   # Early bird: dall'apertura fino al 14 marzo 2027 compreso; quota standard dal 15 marzo 2027 (decisione del 17/12/2026)
   early_bird_scadenza: "14 marzo 2027"
   early_bird_scadenza_en: "14 March 2027"
@@ -33,6 +34,7 @@ quote:
   standard_dal_en: "15 March"
   standard_dal_es: "15 de marzo"
   standard: "3.250 €"
+  standard_en: "€3,250"
   # Vuoti finché non sono decisi: le pagine mostrano "Quota 2027 in arrivo"
   accompagnatori: ""
   noleggio: ""
@@ -44,8 +46,8 @@ percorso:
   - nome: Prova speciale a Tamerza
     km: "12"
     note: Prima presa di confidenza con il roadbook tra i canyon
-    breve: "Si comincia corti, tra i canyon dell'oasi di montagna di Tamerza. Una prova breve per prendere le misure: la bici carica, la sabbia sotto le ruote, le prime note del roadbook."
-    descrizione: "Si comincia corti, tra i canyon e le gole dell'oasi di montagna di Tamerza, a due passi dal confine algerino. Una prova breve per prendere le misure: la bici carica, la sabbia sotto le ruote, le prime note del roadbook da leggere. La sera si torna al Tamerza Palace."
+    breve: "Si comincia con una prova breve tra i canyon dell'oasi di montagna di Tamerza, per prendere le misure: la bici carica, la sabbia sotto le ruote, le prime note del roadbook."
+    descrizione: "Si comincia con una prova breve tra i canyon e le gole dell'oasi di montagna di Tamerza, a due passi dal confine algerino, per prendere le misure: la bici carica, la sabbia sotto le ruote, le prime note del roadbook da leggere. La sera si torna al Tamerza Palace."
   - nome: Da Redeyef a Mos Espa
     km: "80"
     note: La grande discesa e il lago asciutto dello Chott el Gharsa

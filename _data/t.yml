@@ -20,6 +20,12 @@ it:
   guida_url: /guida/
   categorie_url: /categorie/
   privacy_url: /privacy/
+  cookie_titolo: "Cookie"
+  cookie_testo: "Usiamo cookie tecnici e, solo se accetti, cookie di statistica e marketing (Meta, Google, Microsoft Clarity) per misurare le visite e le nostre campagne. Puoi cambiare la scelta quando vuoi da «Preferenze cookie» in fondo alla pagina."
+  cookie_info: Privacy e cookie
+  cookie_accetta: Accetta
+  cookie_rifiuta: Rifiuta
+  cookie_pref: Preferenze cookie
   # Fascia arancione
   numero_chiuso: "Numero chiuso: %n posti."
   iscrizioni_dal: Iscrizioni dal
@@ -50,7 +56,7 @@ it:
   # Fascia iscrizione
   edizione: Edizione
   cta_aperte: "le iscrizioni sono aperte"
-  cta_before: "Crea adesso il tuo account: ti serve per iscriverti, e il giorno dell'apertura ti avvisiamo per primo."
+  cta_before: "Crea il tuo account per ricevere l'avviso all'apertura delle iscrizioni."
   cta_after: "posti a numero chiuso. Quando sono finiti si apre la lista d'attesa."
   quote_aria: Quote
   quota_piena: Quota piena
@@ -115,8 +121,15 @@ en:
   area_iscritti: Rider area
   accedi: Log in
   guida_url: /en/guide/
+  iscriviti_url: /en/guide/#scarica
   categorie_url: /en/categories/
   privacy_url: /privacy/
+  cookie_titolo: "Cookies"
+  cookie_testo: "We use technical cookies and, only if you accept, analytics and marketing cookies (Meta, Google, Microsoft Clarity) to measure visits and our campaigns. You can change your choice at any time from «Cookie preferences» at the bottom of the page."
+  cookie_info: Privacy and cookies
+  cookie_accetta: Accept
+  cookie_rifiuta: Reject
+  cookie_pref: Cookie preferences
   numero_chiuso: "Limited to %n places."
   iscrizioni_dal: Registration opens
   mancano: in
@@ -144,7 +157,7 @@ en:
   gia_presi: already taken
   edizione: Edition
   cta_aperte: "registration is open"
-  cta_before: "Create your account now: you need it to register, and on opening day you'll be the first to know."
+  cta_before: "Create your account to be notified when registration opens."
   cta_after: "places, strictly limited. When they are gone, the waiting list opens."
   quote_aria: Fees
   quota_piena: Full fee
@@ -204,8 +217,15 @@ es:
   area_iscritti: Área de inscritos
   accedi: Acceder
   guida_url: /es/guia/
+  iscriviti_url: /es/guia/#scarica
   categorie_url: /es/categorias/
   privacy_url: /privacy/
+  cookie_titolo: "Cookies"
+  cookie_testo: "Usamos cookies técnicas y, solo si aceptas, cookies de estadística y marketing (Meta, Google, Microsoft Clarity) para medir las visitas y nuestras campañas. Puedes cambiar tu elección cuando quieras desde «Preferencias de cookies» al final de la página."
+  cookie_info: Privacidad y cookies
+  cookie_accetta: Aceptar
+  cookie_rifiuta: Rechazar
+  cookie_pref: Preferencias de cookies
   numero_chiuso: "Plazas limitadas: %n."
   iscrizioni_dal: Inscripciones desde el
   mancano: faltan
@@ -233,7 +253,7 @@ es:
   gia_presi: ya ocupadas
   edizione: Edición
   cta_aperte: "las inscripciones están abiertas"
-  cta_before: "Crea ya tu cuenta: la necesitas para inscribirte, y el día de la apertura te avisamos los primeros."
+  cta_before: "Crea tu cuenta y serás de los primeros en recibir el aviso de apertura de las inscripciones."
   cta_after: "plazas, número cerrado. Cuando se agotan, se abre la lista de espera."
   quote_aria: Cuotas
   quota_piena: Cuota completa
