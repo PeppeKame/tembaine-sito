@@ -12,7 +12,7 @@
     </ul>
     <div class="week-panel" id="wp-0" role="tabpanel" aria-labelledby="wt-0">
       <figure><img src="{{ '/assets/img/' | append: foto[0] | append: '.jpg' | relative_url }}" alt="Una rider in e-bike vista dal finestrino di un fuoristrada dell'assistenza" loading="lazy"></figure>
-      <div><small>Prima del rally</small><h3>Benvenuto in Tunisia</h3><p>Volo da Roma, transfer all'hotel della partenza e prima sera con la carovana: ritiro del pettorale, la bici che esce dalla cassa, il primo briefing al Tembaine Bar.</p></div>
+      <div><small>Prima del rally</small><h3>Benvenuto in Tunisia</h3><p>Volo da Roma, transfer all'hotel della partenza e prima sera con la carovana: ritiro del pettorale, la bici che esce dal suo cartone, il primo Bar Tembaine e il primo briefing.</p></div>
     </div>
     {% for t in ev.percorso %}{% assign f = foto[forloop.index] %}
     <div class="week-panel" id="wp-{{ forloop.index }}" role="tabpanel" aria-labelledby="wt-{{ forloop.index }}" hidden>
@@ -21,7 +21,7 @@
     </div>{% endfor %}
     <div class="week-panel" id="wp-{{ ev.percorso.size | plus: 1 }}" role="tabpanel" aria-labelledby="wt-{{ ev.percorso.size | plus: 1 }}" hidden>
       <figure><img src="{{ '/assets/img/' | append: foto[7] | append: '.jpg' | relative_url }}" alt="La carovana schierata tra le dune l'ultimo giorno" loading="lazy"></figure>
-      <div><small>Il ritorno</small><h3>Si torna a casa, diversi</h3><p>Premiazione, la bici di nuovo nella cassa e il volo verso l'Italia. Con le gambe stanche, il telefono pieno di sabbia e di foto, e un gruppo che non si scioglie più.</p></div>
+      <div><small>Il ritorno</small><h3>Si torna a casa, diversi</h3><p>Premiazione, la bici di nuovo nel suo cartone e il volo verso l'Italia. Con le gambe stanche, il telefono pieno di sabbia e di foto, e un gruppo che non si scioglie più.</p></div>
     </div>
   </div>
 </section>

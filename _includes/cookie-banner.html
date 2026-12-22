@@ -1,0 +1,32 @@
+{% comment %}
+  Banner cookie provvisorio (22/12/2026), finché non c'è iubenda. Compare solo se tracciamento.consenso_richiesto è true
+  e il visitatore non ha ancora scelto. «Accetta» e «Rifiuta» hanno lo stesso peso; la scelta resta salvata nel browser
+  (localStorage «tdr_consenso») e si cambia dal link «Preferenze cookie» nel piè di pagina.
+  Quando arriva iubenda: togliere l'include da _layouts/default.html e far chiamare a iubenda window.tdrConsenso(true/false).
+{% endcomment %}
+{% if site.tracciamento.consenso_richiesto %}{% assign L = page.lang | default: 'it' %}{% assign t = site.data.t[L] %}
+<div class="cookie-bar" id="cookie-bar" role="dialog" aria-live="polite" aria-label="{{ t.cookie_titolo }}" hidden>
+  <p><strong>{{ t.cookie_titolo }}</strong> {{ t.cookie_testo }} <a href="{{ t.privacy_url | relative_url }}">{{ t.cookie_info }}</a></p>
+  <div class="cookie-btns">
+    <button type="button" class="btn btn-ghost-light" data-cookie="no">{{ t.cookie_rifiuta }}</button>
+    <button type="button" class="btn btn-sun" data-cookie="si">{{ t.cookie_accetta }}</button>
+  </div>
+</div>
+<script>
+(function () {
+  var bar = document.getElementById('cookie-bar'); if (!bar) return;
+  function apri() { bar.hidden = false; }
+  var scelto = null; try { scelto = localStorage.getItem('tdr_consenso'); } catch (e) {}
+  if (scelto !== 'si' && scelto !== 'no') apri();
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-cookie]'); if (!b) return;
+    if (window.tdrConsenso) window.tdrConsenso(b.getAttribute('data-cookie') === 'si');
+    bar.hidden = true;
+  });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('[data-cookie-pref]'); if (!a) return;
+    e.preventDefault(); apri();
+  });
+})();
+</script>
+{% endif %}

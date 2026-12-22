@@ -4,6 +4,6 @@
   <div class="wrap urgency-row">
     <span class="cd-before"><strong>{{ t.numero_chiuso | replace: "%n", ev.posti }}</strong> {{ t.iscrizioni_dal }} {{ ev[apertura_key] | default: ev.apertura_iscrizioni }} · {{ t.mancano }} <b class="cd-d">--</b> {{ t.giorni }} <b class="cd-h">--</b> {{ t.ore }}</span>
     <span class="cd-after" hidden><strong>{{ t.iscrizioni_aperte }}</strong> <span class="cd-fallback">{{ t.numero_chiuso | replace: "%n", ev.posti }}</span><span class="cd-live" hidden>{{ t.restano }} <b class="cd-rimasti"></b> {{ t.posti_su }} {{ ev.posti }}.</span></span>
-    <a href="{{ site.portale_iscrizione | relative_url }}" class="urgency-link"><span class="cd-before">{{ t.come_funziona }}</span><span class="cd-after" hidden>{{ t.prenota }}</span></a>
+    <a href="{{ t.iscriviti_url | default: site.portale_iscrizione | relative_url }}" class="urgency-link"><span class="cd-before">{{ t.come_funziona }}</span><span class="cd-after" hidden>{{ t.prenota }}</span></a>
   </div>
 </div>

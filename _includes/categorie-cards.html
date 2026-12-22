@@ -8,7 +8,7 @@
             {% for x in cc.race %}<li><span>{{ x }}</span></li>
             {% endfor %}
           </ul>
-          <div class="price">{{ cc.da }} <strong>{{ ev.quote.early_bird }}</strong></div>
+          <div class="price">{{ cc.da }} <strong>{% if L == 'en' %}{{ ev.quote.early_bird_en }}{% else %}{{ ev.quote.early_bird }}{% endif %}</strong></div>
         </div>
       </article>
       <article class="cat">
@@ -19,7 +19,7 @@
             {% for x in cc.exp %}<li><span>{{ x }}</span></li>
             {% endfor %}
           </ul>
-          <div class="price">{{ cc.da }} <strong>{{ ev.quote.early_bird }}</strong></div>
+          <div class="price">{{ cc.da }} <strong>{% if L == 'en' %}{{ ev.quote.early_bird_en }}{% else %}{{ ev.quote.early_bird }}{% endif %}</strong></div>
         </div>
       </article>
     </div>

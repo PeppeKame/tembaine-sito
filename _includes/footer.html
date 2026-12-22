@@ -27,14 +27,13 @@
       <div class="footer-contact">
         <h4>{{ t.contatti }}</h4>
         <p><span class="ic ic-mail" aria-hidden="true"></span><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
-        <p><span class="ic ic-phone" aria-hidden="true"></span><a href="tel:+390697842449">+39 06 9784 2449</a></p>
+        {% if site.telefono and site.telefono != "" %}<p><span class="ic ic-phone" aria-hidden="true"></span><a href="tel:{{ site.telefono | remove: ' ' }}">{{ site.telefono }}</a></p>{% endif %}
         {% if site.whatsapp and site.whatsapp != "" %}<p><span class="ic ic-smartphone" aria-hidden="true"></span><a href="https://wa.me/{{ site.whatsapp }}">WhatsApp</a></p>{% endif %}
-        <p><span class="ic ic-map-pin" aria-hidden="true"></span><span>Via della Muratella 1735<br>00054 Fiumicino (RM)</span></p>
         {% if site.portale_attivo %}<a class="hdr-account footer-account" href="{{ site.portale_account | relative_url }}"><span class="ic ic-circle-user-round" aria-hidden="true"></span><span class="acc-t"><small>{{ t.area_iscritti }}</small>{{ t.accedi }}</span></a>{% endif %}
       </div>
     </div>
     <div class="legal">
-      <span>© {{ site.time | date: '%Y' }} S.S.D. Tembaine Desert Rally · Fiumicino (RM)</span>
+      <span>© {{ site.time | date: '%Y' }} Tembaine Desert Rally · <a href="#" data-cookie-pref>{{ t.cookie_pref }}</a></span>
       <span class="legal-lang" aria-label="{{ t.lingua }}">
         <a href="{{ alt_it | relative_url }}" lang="it"{% if L == 'it' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/it.svg' | relative_url }}" alt="">IT</a>
         <a href="{{ alt_en | relative_url }}" lang="en"{% if L == 'en' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/en.svg' | relative_url }}" alt="">EN</a>

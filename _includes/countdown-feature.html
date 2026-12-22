@@ -28,7 +28,7 @@
       </div>
       <div class="actions">
         <a class="btn btn-sun cd-before" href="{{ t.guida_url | relative_url }}">{{ t.cd_feature_btn }}</a>
-        <a class="btn btn-sun cd-after" hidden href="{{ site.portale_iscrizione | relative_url }}">{{ t.prenota }}</a>
+        <a class="btn btn-sun cd-after" hidden href="{{ t.iscriviti_url | default: site.portale_iscrizione | relative_url }}">{{ t.prenota }}</a>
         <a class="btn btn-ghost" href="{{ t.categorie_url | relative_url }}">{{ t.categorie_quote }}</a>
       </div>
     </div>

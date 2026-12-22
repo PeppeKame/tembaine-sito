@@ -29,7 +29,7 @@
         <figcaption><b>{{ t.promo_t }}</b>{{ t.promo_p }}<a class="btn btn-sun" href="{{ t.guida_url | relative_url }}">{{ t.scarica_guida }}</a></figcaption>
       </figure>
       <div class="nav-mobile-actions">
-        <a class="btn btn-sun" href="{{ site.portale_iscrizione | relative_url }}">{{ t.iscriviti }}</a>
+        <a class="btn btn-sun" href="{{ t.iscriviti_url | default: site.portale_iscrizione | relative_url }}">{{ t.iscriviti }}</a>
         <div class="lang-row" aria-label="{{ t.lingua }}">
           <a href="{{ alt_it | relative_url }}" lang="it"{% if L == 'it' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/it.svg' | relative_url }}" alt="">Italiano</a>
           <a href="{{ alt_en | relative_url }}" lang="en"{% if L == 'en' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/en.svg' | relative_url }}" alt="">English</a>
@@ -39,7 +39,7 @@
     </nav>
     <div class="header-cta">
       <a class="btn hdr-guida" href="{{ t.guida_url | relative_url }}"><span class="ic ic-book-open" aria-hidden="true"></span><span class="t-long">{{ t.guida_gratuita }}</span><span class="t-short">{{ t.guida_breve }}</span></a>
-      <a class="btn hdr-iscriviti" href="{{ site.portale_iscrizione | relative_url }}">{{ t.iscriviti }}</a>
+      <a class="btn hdr-iscriviti" href="{{ t.iscriviti_url | default: site.portale_iscrizione | relative_url }}">{{ t.iscriviti }}</a>
     </div>
     <div class="lang-switch">
       <button type="button" class="lang-btn" aria-expanded="false" aria-label="{{ t.lingua_btn }}"><img src="{{ '/assets/img/flags/' | append: L | append: '.svg' | relative_url }}" alt="">{{ L | upcase }}<span class="ic ic-chevron-down" aria-hidden="true"></span></button>
