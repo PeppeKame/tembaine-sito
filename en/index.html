@@ -1,0 +1,94 @@
+---
+layout: default
+lang: en
+ref: home
+permalink: /en/
+title: E-bike rally in the Tunisian Sahara
+description: From 14 to 21 November 2027, a week by e-bike in the Tunisian Sahara, six rally stages and a caravan that becomes a group. You come home changed.
+---
+{% assign ev = site.data.evento %}
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/img/hero-poster.jpg' | relative_url }}" aria-hidden="true">
+    <source src="{{ '/assets/video/hero-hd.mp4' | relative_url }}" type="video/mp4" media="(min-width: 1100px)">
+    <source src="{{ '/assets/video/hero.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <div class="wrap">
+    <p class="kicker">{{ ev.date_en }} · Southern Tunisia</p>
+    <h1>Six stages in the Sahara. The finish line is only the beginning.</h1>
+    <p class="lead">A week by e-bike in southern Tunisia, through canyons, salt lakes and dunes. What stays with you is the track, the water and the people riding beside you.</p>
+    <div class="hero-actions">
+      <a class="btn btn-sun" href="{{ '/en/registration/' | relative_url }}">Register for the rally</a>
+      <a class="btn btn-ghost" href="{{ '/en/guide/' | relative_url }}">Download the guide</a>
+    </div>
+  </div>
+  <div class="hero-route">
+    <div class="wrap">
+      <p class="route-note"><span class="ic ic-calendar-clock" aria-hidden="true"></span>2026 edition stages · we will update everything after the 2027 reconnaissance</p>
+      <ol class="route-line" style="--n:{{ ev.percorso.size }}" aria-label="The stages of the 2026 edition">
+        {% for t in ev.percorso %}<li><b>{{ t.km }} km</b><span>{{ t.nome_en | default: t.nome }}</span></li>{% endfor %}
+      </ol>
+      <div class="hero-facts">
+        <div><span class="ic ic-flag" aria-hidden="true"></span><div><b>{{ ev.tappe }} stages</b>in southern Tunisia</div></div>
+        <div><span class="ic ic-timer" aria-hidden="true"></span><div><b>Race or Experience</b>with or without the clock</div></div>
+        <div><span class="ic ic-users" aria-hidden="true"></span><div><b>{{ ev.posti }} places</b>strictly limited</div></div>
+        <a class="cta-fact" href="#programma"><span class="ic ic-calendar" aria-hidden="true"></span><div><b>The programme</b>day by day</div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include settimana.html %}
+
+<section class="section journey" aria-labelledby="journey-h">
+  <div class="wrap journey-grid">
+    <div class="journey-head">
+      <h2 id="journey-h">Where certainties end, the adventure begins</h2>
+      <p>You set off for a rally and come back with something more. It happens in three moments, and almost everyone who has been tells them in the same order.</p>
+      <a class="btn btn-dark" href="{{ '/en/the-rally/' | relative_url }}">How the rally works</a>
+    </div>
+    <ol class="journey-list">
+      <li>
+        <figure><img src="{{ '/assets/img/home-sfida.jpg' | relative_url }}" alt="A rider who has fallen in soft sand while others push their bikes up the dune" loading="lazy"></figure>
+        <div><span class="journey-when">During the stages</span><h3>The challenge</h3><p>Sand, roadbook, stages you manage with your head as well as your legs. You reach the end and find you can do more than you thought, even if you had only been on an e-bike a few times.</p></div>
+      </li>
+      <li>
+        <figure><img src="{{ '/assets/img/home-carovana.jpg' | relative_url }}" alt="The group of riders moving together along a track of stones and dust" loading="lazy"></figure>
+        <div><span class="journey-when">Day after day</span><h3>The caravan</h3><p>You start as strangers and arrive as a group. You wait for each other, you help each other when the sand gets tough, and in the evening you tell the story of the stage at the camp.</p></div>
+      </li>
+      <li>
+        <figure><img src="{{ '/assets/img/home-ritorno.jpg' | relative_url }}" alt="A smiling rider passing under the finish arch of the Tembaine Desert Rally" loading="lazy"></figure>
+        <div><span class="journey-when">At home</span><h3>The return</h3><p>You come home with a new sense of effort, of time and of people. The rally lasts a week; what it leaves you with stays.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+{% include countdown-feature.html foto="/assets/img/panning.jpg" %}
+
+<figure class="photo-band">
+  <img src="{{ '/assets/img/home-libero.jpg' | relative_url }}" alt="A lone rider crossing the vast expanse of the chott" loading="lazy" style="object-position:center 72%">
+  <figcaption class="wrap">Let the desert set you free</figcaption>
+</figure>
+
+{% include testimonianze.html max="4" %}
+<section class="section section-alt">
+  <div class="wrap">
+    <h2>Choose how to live the desert</h2>
+    <p>The same desert, the same caravan, two different ways to experience it.</p>
+    {% include categorie-cards.html compatte="si" %}
+    <p style="margin-top:22px"><a href="{{ '/en/categories/' | relative_url }}">Compare categories and fees</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>One account, everything in one place</h2>
+    <ol class="steps">
+      <li><b>1. Create your account</b>One account for the rally, Road to Tembaine and future editions. You can create it before you register.<a class="step-link" href="{{ site.portale_account | relative_url }}{% if site.portale_attivo %}#crea{% endif %}">Click here to create your account</a></li>
+      <li><b>2. Choose and book</b>Category, your own bike or a <a href="{{ '/en/rental-and-companions/' | relative_url }}#noleggio">rental</a>, a <a href="{{ '/en/rental-and-companions/' | relative_url }}#accompagnatori">companion</a> if someone is coming with you, a deposit of {{ ev.quote.acconto }}.</li>
+      <li><b>3. Upload your documents</b>Sports medical certificate and passport, just once.</li>
+      <li><b>4. Get ready</b>Until departure you follow everything in your rider area. In Tunisia your reference is the free Ride with GPS app, even with no signal. <a href="{{ '/en/app/' | relative_url }}">How it works</a></li>
+    </ol>
+  </div>
+</section>
+{% include cta-iscrizione.html %}
