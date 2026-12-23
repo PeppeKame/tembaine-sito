@@ -1,0 +1,149 @@
+---
+layout: rich
+lang: en
+ref: noleggio
+title: Rental and companions
+intro: "Coming without your e-bike? You'll find one ready in Tunisia. Want to bring someone who doesn't ride? They follow the caravan by jeep and live the rally with you."
+description: E-bike rental prepared for the desert and the companion package for those who follow the Tembaine Desert Rally without riding. What's included, how to book, fees.
+hero_img: /assets/img/noleggio-hero.jpg
+hero_pos: 62% 30%
+---
+{% assign ev = site.data.evento %}
+<section class="section nol-intro">
+  <div class="wrap">
+    <div class="nol-pick">
+      <a class="nol-card" href="#noleggio">
+        <span class="ic ic-bike" aria-hidden="true"></span>
+        <p class="nol-tag">For riders</p>
+        <h2>E-bike rental</h2>
+        <p>A full-suspension e-MTB prepared for sand, ready at the start. No bike to ship.</p>
+        <p class="nol-price">{% if ev.quote.noleggio != "" %}<b>{{ ev.quote.noleggio }}</b> on top of the rally fee{% else %}<b>2027 fee coming soon</b>{% endif %}</p>
+        <span class="nol-go">Find out about rental <span class="ic ic-arrow-down" aria-hidden="true"></span></span>
+      </a>
+      <a class="nol-card nol-card-dark" href="#accompagnatori">
+        <span class="ic ic-car-front" aria-hidden="true"></span>
+        <p class="nol-tag">For non-riders</p>
+        <h2>Companions</h2>
+        <p>Your partner, a relative, a friend: they follow the caravan by jeep with local guides and live the rally from the inside.</p>
+        <p class="nol-price">{% if ev.quote.accompagnatori != "" %}<b>{{ ev.quote.accompagnatori }}</b> per person{% else %}<b>2027 fee coming soon</b>{% endif %}</p>
+        <span class="nol-go">Find out about the package <span class="ic ic-arrow-down" aria-hidden="true"></span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="noleggio">
+  <div class="wrap">
+    <div class="nol-head">
+      <p class="kicker">E-bike rental</p>
+      <h2>Your bike is waiting in Tunisia, ready for the sand</h2>
+      <p class="lead">Shipping your own e-bike to the desert isn't for everyone: packing, transport, the risk of damage. With rental, you find at the start an e-MTB chosen, checked and prepared by the organisers for the kilometres and the sand of Tembaine.</p>
+    </div>
+
+    <h3 class="nol-sub">The bike</h3>
+    <ul class="spec-grid">
+      <li><span class="ic ic-bike" aria-hidden="true"></span><b>Full suspension</b>Dual suspension, to handle sandy ground and stony tracks.</li>
+      <li><span class="ic ic-battery-full" aria-hidden="true"></span><b>Battery of at least 750 Wh</b>Special stages are designed around exactly this capacity: you finish the longest stages without worry.</li>
+      <li><span class="ic ic-zap" aria-hidden="true"></span><b>250 W motor</b>Assistance up to 25 km/h, compliant with EN 15194.</li>
+      <li><span class="ic ic-ruler" aria-hidden="true"></span><b>Set up for you</b>Size and set-up based on the height and weight you give us when you register.</li>
+    </ul>
+
+    <div class="nol-two">
+      <div>
+        <h3 class="nol-sub">What's included</h3>
+        <ul class="tick-list">
+          <li>The bike handed over checked, charged and set up before the prologue</li>
+          <li>Mechanical support at the finish of every stage, as for all competitors</li>
+          <li>Battery charging at the camp, every evening</li>
+          <li>Small adjustments on site with the technical team</li>
+          <li>No bike to pack and ship: in the crate you only put your own kit</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="nol-sub">What's left to you</h3>
+        <ul class="tick-list tick-no">
+          <li>Your own pedals, saddle and grips, if you prefer what you're used to</li>
+          <li>Helmet, hydration pack and your personal repair kit</li>
+          <li><strong>Any damage to the bike</strong>: is paid by the renter</li>
+          <li>The security deposit, returned when you hand the bike back</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="nol-sub">How to book</h3>
+    <ol class="nol-steps">
+      <li><b>01</b><strong>When you register</strong>In the portal, choose "rental e-bike" when you register for the rally.</li>
+      <li><b>02</b><strong>Size and set-up</strong>You give us your height and weight: we need them to assign you the right size.</li>
+      <li><b>03</b><strong>Collection</strong>You find it ready in Tunisia before the prologue, with the technical team for the final adjustments.</li>
+      <li><b>04</b><strong>Return</strong>You leave it at the finish of the last stage. You travel home light.</li>
+    </ol>
+    <div class="nol-notes">
+      <p class="nol-note"><span class="ic ic-triangle-alert" aria-hidden="true"></span> <span><strong>The number of bikes available is limited</strong> and they are assigned in order of registration: if you need one, book it straight away together with your place.</span></p>
+      <p class="nol-note nol-note-strong"><span class="ic ic-shield-alert" aria-hidden="true"></span> <span><strong>Any damage to the bike is paid by the renter.</strong> At handover we check the bike together with you; at return, damage other than normal wear is deducted from the deposit or paid separately.</span></p>
+    </div>
+
+    <div class="faq-group nol-faq">
+      <details><summary>Can I choose the make and model?</summary><div><p>No: the bikes are from the rally fleet, chosen for reliability and range in the desert. We assign you the right model and size.</p></div></details>
+      <details><summary>Is the rental bike good enough for the Race?</summary><div><p>Yes. It meets the requirements of the <a href="{{ '/regolamento/' | relative_url }}">rules</a> and gets the same technical support as the competitors' bikes.</p></div></details>
+      <details><summary>Can I try it before the rally?</summary><div><p>We're working on bringing the fleet to the <a href="{{ '/en/road-to-tembaine/' | relative_url }}">Road to Tembaine</a> days in spring, so you can try it in Italy.</p></div></details>
+      <details><summary>What if the bike gets damaged?</summary><div><p>Damage is paid by the renter. Normal wear (brake pads, tyres worn by the sand) is covered; breakages due to falls or misuse are charged according to the damage price list you receive at handover. Our technical team will still help you get going again straight away.</p></div></details>
+      <details><summary>What if I change my mind?</summary><div><p>The conditions for cancelling or changing your rental are set out in the <a href="{{ '/rimborsi/' | relative_url }}">refund rules</a> (in Italian for now).</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="accompagnatori">
+  <div class="wrap">
+    <div class="acc-grid">
+      <figure class="acc-photo"><img src="{{ '/assets/img/accompagnatori.jpg' | relative_url }}" alt="A rider and a companion hugging at the finish" loading="lazy"></figure>
+      <div>
+        <p class="kicker">Companions</p>
+        <h2>Live the rally from the inside, without getting on a bike</h2>
+        <p class="acc-flag"><span class="ic ic-car-front" aria-hidden="true"></span> Companions don't ride: they follow the caravan in the organisers' jeeps.</p>
+        <p>Tembaine is a journey even before it is a race. Riders can bring someone who wants to experience the desert up close: a partner, a relative, a friend, their trusted mechanic. No sporting experience is needed.</p>
+        <p>Every day companions travel in jeeps driven by experienced local guides, along the same routes as the race. And in the evening they are not spectators: they are part of the caravan, between camps, hotels and evenings with the riders and the staff.</p>
+      </div>
+    </div>
+
+    <h3 class="nol-sub">A companion's day</h3>
+    <ol class="acc-day">
+      <li><span class="ic ic-flag" aria-hidden="true"></span><strong>The start</strong>At the start with the riders, in the morning.</li>
+      <li><span class="ic ic-coffee" aria-hidden="true"></span><strong>The refreshment point</strong>Halfway through the special stage, in the heart of the desert.</li>
+      <li><span class="ic ic-trophy" aria-hidden="true"></span><strong>The finish</strong>At the finish line, waiting for your rider.</li>
+      <li><span class="ic ic-sunset" aria-hidden="true"></span><strong>The evening</strong>At the camp or the hotel, with the whole caravan.</li>
+    </ol>
+
+    <div class="nol-two acc-incl">
+      <div>
+        <h3 class="nol-sub">The fee includes</h3>
+        <ul class="tick-list">
+          <li>Return flight from Rome Fiumicino to Tunisia</li>
+          <li>All transfers in the programme and a seat in the organisers' jeeps</li>
+          <li>Overnight stays with the group, desert entry fee</li>
+          <li>Breakfast, a lunchtime snack and dinner</li>
+          <li>Luggage transport from stage to stage</li>
+          <li>Basic medical support</li>
+          <li>Tunisian SIM, welcome pack and taking part in every moment of the rally</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="nol-sub">Not included</h3>
+        <ul class="tick-list tick-no">
+          <li>Riding in the rally, timing and classifications</li>
+          <li>Dedicated mechanical support and sports memberships</li>
+          <li>Travel to and from Rome</li>
+          <li>Extra drinks, tips and personal expenses</li>
+        </ul>
+        <div class="acc-price"><small>Companion fee</small><b>{% if ev.quote.accompagnatori != "" %}{{ ev.quote.accompagnatori }}{% else %}Coming soon{% endif %}</b><span>Lower than a rider's fee: it doesn't include race costs.</span></div>
+      </div>
+    </div>
+
+    <h3 class="nol-sub">How to add a companion</h3>
+    <ol class="nol-steps">
+      <li><b>01</b><strong>From your registration</strong>On the portal registration page, add "companion" together with your place.</li>
+      <li><b>02</b><strong>Their details</strong>Name, contact details and travel document: we need them for flights, accommodation and jeeps.</li>
+      <li><b>03</b><strong>Payment</strong>The fee is added to yours and follows the same deadlines.</li>
+      <li><b>04</b><strong>You leave together</strong>Same flight, same camps, same caravan.</li>
+    </ol>
+  </div>
+</section>
