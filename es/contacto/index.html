@@ -1,0 +1,71 @@
+---
+layout: rich
+lang: es
+ref: contatti
+title: Contacto
+intro: "Inscripciones, categorías, logística, colaboraciones o prensa: escríbenos y te responde una persona del staff."
+description: Contacta con el Tembaine Desert Rally para información sobre inscripciones, categorías, logística, colaboraciones, patrocinio y prensa.
+hero_img: /assets/img/contatti-hero.jpg
+hero_pos: center 48%
+hero_class: hero-compact
+---
+<section class="section contatti">
+  <div class="wrap">
+    <div class="contatti-grid">
+      <div class="contatti-main">
+        <p class="kicker">Escríbenos</p>
+        <h2>¿Una pregunta sobre el rally?</h2>
+        <p>Normalmente respondemos en dos días laborables. Si ya estás inscrito, escríbenos desde el mismo email de la inscripción: encontramos tus datos enseguida.</p>
+        <ul class="contatti-list">
+          <li><span class="ic ic-mail" aria-hidden="true"></span><div><small>Email</small><a href="mailto:{{ site.email }}">{{ site.email }}</a></div></li>
+          {% if site.telefono and site.telefono != "" %}<li><span class="ic ic-phone" aria-hidden="true"></span><div><small>Teléfono</small><a href="tel:{{ site.telefono | remove: ' ' }}">{{ site.telefono }}</a></div></li>{% endif %}
+          {% if site.whatsapp and site.whatsapp != "" %}<li><span class="ic ic-smartphone" aria-hidden="true"></span><div><small>WhatsApp</small><a href="https://wa.me/{{ site.whatsapp }}">Escríbenos por WhatsApp</a></div></li>{% endif %}
+          <li><span class="ic ic-at-sign" aria-hidden="true"></span><div><small>Social</small><a href="{{ site.instagram }}">Instagram</a> · <a href="{{ site.facebook }}">Facebook</a></div></li>
+        </ul>
+      </div>
+      <aside class="contatti-prima">
+        <p class="kicker">Antes de escribirnos</p>
+        <a class="cprima" href="{{ '/es/preguntas-frecuentes/' | relative_url }}"><span class="ic ic-circle-help" aria-hidden="true"></span><div><b>Preguntas frecuentes</b>Nivel, batería, navegación, viaje, cuotas y reembolsos.</div><span class="ic ic-arrow-right" aria-hidden="true"></span></a>
+        <a class="cprima" href="{{ '/es/guia/' | relative_url }}"><span class="ic ic-book-open" aria-hidden="true"></span><div><b>Guía gratuita</b>Todo el Tembaine en un PDF, en español, italiano e inglés.</div><span class="ic ic-arrow-right" aria-hidden="true"></span></a>
+        {% if site.portale_attivo %}<a class="cprima" href="{{ site.portale_account | relative_url }}"><span class="ic ic-circle-user-round" aria-hidden="true"></span><div><b>¿Ya estás inscrito?</b>Programa, documentos y pagos están en tu área de inscrito.</div><span class="ic ic-arrow-right" aria-hidden="true"></span></a>{% endif %}
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt pkit" id="partner">
+  <div class="wrap">
+    <div class="pkit-head">
+      <p class="kicker">Empresas, partners y prensa</p>
+      <h2>Trabajemos juntos en el Tembaine</h2>
+      <p>Un evento seguido por la televisión nacional italiana, contado por fotógrafos y videomakers durante toda la semana, con 150 personas que viven el desierto en primera persona. Aquí encuentras los materiales para conocernos.</p>
+    </div>
+    <div class="pkit-grid">
+      <article class="pkit-card">
+        <span class="ic ic-handshake" aria-hidden="true"></span>
+        <h3>Patrocinadores</h3>
+        <p>Para las marcas que quieren vincularse a la aventura en el Sáhara: visibilidad en el recorrido y en los contenidos, productos probados sobre el terreno, experiencias para clientes y empleados.</p>
+        <ul><li>Público y cifras de las ediciones</li><li>Cobertura mediática y contenidos producidos</li><li>Fórmulas de patrocinio</li></ul>
+        <details class="pkit-form">
+          <summary class="btn btn-dark"><span class="ic ic-presentation" aria-hidden="true"></span>Descarga la presentación</summary>
+          {% include form-sponsor.html %}
+        </details>
+      </article>
+      <article class="pkit-card">
+        <span class="ic ic-building-2" aria-hidden="true"></span>
+        <h3>Partners técnicos y locales</h3>
+        <p>Para empresas de bicis, componentes y ropa, touroperadores y empresas tunecinas que quieren colaborar con la organización o traer a sus propios clientes.</p>
+        <ul><li>Cómo funciona la colaboración</li><li>Servicios y suministros que buscamos</li><li>Condiciones para grupos y agencias</li></ul>
+        <a class="btn btn-dark" href="mailto:{{ site.email }}?subject=Partnership%20Tembaine%202027"><span class="ic ic-presentation" aria-hidden="true"></span>Solicita la presentación</a>
+      </article>
+      <article class="pkit-card" id="stampa">
+        <span class="ic ic-newspaper" aria-hidden="true"></span>
+        <h3>Prensa y medios</h3>
+        <p>Para periodistas, medios y creadores: todo lo necesario para contar el rally, con fotos en alta resolución libres para uso editorial.</p>
+        <ul><li>Nota de prensa 2027</li><li>Fotos y vídeos de las ediciones</li><li>Logos, cifras y contacto de prensa</li></ul>
+        <a class="btn btn-sun" href="{{ '/es/prensa/' | relative_url }}"><span class="ic ic-newspaper" aria-hidden="true"></span>Ir al área de prensa</a>
+      </article>
+    </div>
+    <a class="link-arrow" href="{{ '/es/ediciones-y-medios/' | relative_url }}">Lo que han escrito sobre nosotros: ediciones y medios <span class="ic ic-arrow-right" aria-hidden="true"></span></a>
+  </div>
+</section>
