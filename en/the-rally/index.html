@@ -1,0 +1,126 @@
+---
+layout: rich
+lang: en
+ref: il-rally
+no_cta: true
+hero_img: /assets/img/rally-hero.jpg
+hero_pos: center 55%
+title: The rally
+kicker: The format
+intro: "A Dakar-inspired e-bike stage race: six days in southern Tunisia, with transfers, special stages and roadbook navigation."
+description: How the Tembaine Desert Rally works - stages, special stages, roadbook, Sand Factor and a typical day in the desert.
+---
+{% assign ev = site.data.evento %}
+<section class="rich-intro">
+  <div class="wrap">
+    {% include edizione-2027.html %}
+    <p class="lead">People come to Tembaine for a rally and go home with something more. A week in the desert changes your pace: days are measured in kilometres, water and sunsets, the people beside you become travel companions, and you take home a different idea of what matters.</p>
+    <div class="stat-row">
+      <div class="stat"><span class="ic ic-flag" aria-hidden="true"></span><div><b>{{ ev.tappe }}</b><span>stages in southern Tunisia</span></div></div>
+      <div class="stat"><span class="ic ic-signpost" aria-hidden="true"></span><div><b>2</b><span>categories: Race and Experience</span></div></div>
+      <div class="stat"><span class="ic ic-users" aria-hidden="true"></span><div><b>{{ ev.posti }}</b><span>places, strictly limited</span></div></div>
+      <div class="stat"><span class="ic ic-caravan" aria-hidden="true"></span><div><b>1</b><span>caravan, from the first day to the last</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="media-split split-head">
+      <div>
+        <h2>One stage a day</h2>
+        <p>Tembaine brings the format of the African rallies to the pedal-assisted bicycle. You leave from a hotel or a camp, ride to the start of the special stage, navigate between the waypoints and arrive at the evening camp, where mechanics, charging and dinner are waiting for you.</p>
+      </div>
+      <figure><img src="{{ '/assets/img/rally-tappa.jpg' | relative_url }}" alt="A rider alone on rippled sand, with dunes in the background" loading="lazy"></figure>
+    </div>
+    <div class="feat-grid">
+      <article class="feat"><span class="ic ic-route" aria-hidden="true"></span><h3>Transfers</h3><p>Linking sections at an easy pace, on road or track, with a track to follow. They take you to the start of the special stage and do not count towards the classification.</p></article>
+      <article class="feat"><span class="ic ic-timer" aria-hidden="true"></span><h3>Special stages</h3><p>The heart of the race. In the Race the route between the waypoints is free, and they must be reached in order: the winner is whoever navigates best, not only whoever is fastest.</p></article>
+      <article class="feat"><span class="ic ic-map-pin" aria-hidden="true"></span><h3>Waypoints</h3><p>The compulsory points of each special stage, written in the roadbook. You reach them by reading notes, distances and features of the terrain.</p></article>
+      <article class="feat"><span class="ic ic-compass" aria-hidden="true"></span><h3>Roadbook</h3><p>Digital, in an app with an electronic compass and GPS trip meter. In the Race you use only the roadbook; in Experience you also have the GPX track.</p></article>
+      <article class="feat"><span class="ic ic-gauge" aria-hidden="true"></span><h3>Sand Factor</h3><p>Every evening at the briefing, a 1 to 5 rating of the sand on the next stage. More sand means more battery use.</p></article>
+      <article class="feat"><span class="ic ic-tent" aria-hidden="true"></span><h3>Camp</h3><p>At the finish, in a hotel or at the camp: mechanics, charging area, massages, dinner and the story of the day.</p></article>
+    </div>
+  </div>
+</section>
+
+<figure class="photo-band">
+  <img src="{{ '/assets/img/mare-dune.jpg' | relative_url }}" alt="A lone rider in a sea of dunes" loading="lazy" style="object-position:center 0%">
+  <figcaption class="wrap">Six days. One caravan. The desert ahead.</figcaption>
+</figure>
+
+<section class="section section-alt">
+  <div class="wrap media-split">
+    <figure><img src="{{ '/assets/img/campioni.jpg' | relative_url }}" alt="Three riders on e-bikes descending in single file among the dunes, the first in the foreground" loading="lazy"></figure>
+    <div>
+      <h2>You don't need to be a champion</h2>
+      <p>In 2026 some riders were racing for the classification, and some had been on an e-bike only a couple of times before leaving.</p>
+      <ul class="icon-list">
+        <li><span class="ic ic-activity" aria-hidden="true"></span><div><strong>Good base fitness</strong>Several days in a row in the saddle: consistency counts, and so does your head.</div></li>
+        <li><span class="ic ic-compass" aria-hidden="true"></span><div><strong>Curiosity about navigation</strong>The roadbook can be learned: before you leave you have the guide and Road to Tembaine.</div></li>
+        <li><span class="ic ic-users" aria-hidden="true"></span><div><strong>Team spirit</strong>In the desert people help each other, and the group forms on the very first evening.</div></li>
+      </ul>
+      <p><a href="{{ '/en/categories/' | relative_url }}">Race or Experience: choose how to live the desert</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap media-split rev">
+    <figure><img src="{{ '/assets/img/pettorale.jpg' | relative_url }}" alt="A rider fixing the number plate and the navigator on the handlebars before the start" loading="lazy"></figure>
+    <div>
+      <h2>The roadbook and the Sand Factor</h2>
+      <p>The most loved stage of 2026 was the spiderweb route around the Tembaine camp: pure navigation through the dunes, with a fixed point to come back to.</p>
+      <ul class="icon-list">
+        <li><span class="ic ic-compass" aria-hidden="true"></span><div><strong>Digital roadbook</strong>In the app, with compass and GPS trip meter.</div></li>
+        <li><span class="ic ic-navigation" aria-hidden="true"></span><div><strong>Ride with GPS</strong>Programme, routes and notices for every day, even with no signal. <a href="{{ '/en/app/' | relative_url }}">How it works</a></div></li>
+        <li><span class="ic ic-graduation-cap" aria-hidden="true"></span><div><strong>You learn it before you leave</strong>With <a href="{{ '/en/road-to-tembaine/' | relative_url }}">Road to Tembaine</a> and a dedicated chapter in the <a href="{{ '/en/guide/' | relative_url }}">guide</a>.</div></li>
+      </ul>
+      <p><strong>Sand Factor</strong>: how much sand is waiting for you tomorrow.</p>
+      <div class="scale" aria-label="Sand Factor scale from 1 to 5">
+        <span style="background:#F3E3B5">1</span><span style="background:#F5CF73">2</span><span style="background:#FFCE00">3</span><span style="background:#F7A13A">4</span><span style="background:#F77F03">5</span>
+      </div>
+      <div class="scale-legend"><span>Hard-packed tracks</span><span>Dunes and soft sand</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <h2>Six stages from the Djerid oases to the Grand Erg</h2>
+    <div class="stage-cards">
+      {% for t in ev.percorso %}
+      <article class="stage-card">
+        <span class="n">Stage {{ forloop.index }} </span>
+        <h3>{{ t.nome_en | default: t.nome }}</h3>
+        <span class="km">{{ t.km }} <small>km</small></span>
+        <p>{{ t.descrizione_en | default: t.note_en }}</p>
+      </article>
+      {% endfor %}
+    </div>
+    <p style="margin-top:24px">In 2026 the route took in the canyons of Tamerza, the long descent to the salt lake of Chott el Gharsa, the village of Mos Espa, the tracks around Douz, the gateway to the Sahara, and the Tembaine desert in Jebil National Park.</p>
+  </div>
+</section>
+
+<section class="section day" aria-labelledby="day-h">
+  <div class="wrap">
+    <div class="day-head">
+      <div>
+        <h2 id="day-h">From breakfast to dinner</h2>
+        <p>A typical day at Tembaine, from waking up to the evening stories.</p>
+      </div>
+      <div class="day-nav" aria-hidden="true"><button type="button" class="day-prev" tabindex="-1"><span class="ic ic-arrow-left"></span></button><button type="button" class="day-next" tabindex="-1"><span class="ic ic-arrow-right"></span></button></div>
+    </div>
+  </div>
+  <ol class="day-strip" tabindex="0" aria-label="A typical day, to scroll through">
+    <li><figure><img src="{{ '/assets/img/cassa.jpg' | relative_url }}" alt="Participants carrying their crates to the organisers' vehicles"><span class="day-n">01</span></figure><small>Morning</small><h3>Breakfast and crate to the staff</h3><p>Your crate travels on the organisers' vehicles and you find it at the finish.</p></li>
+    <li><figure><img src="{{ '/assets/img/gt-partenza.jpg' | relative_url }}" alt="A group of riders coming out of a rock canyon"><span class="day-n">02</span></figure><small>Start</small><h3>Off we go</h3><p>At the time announced the evening before, with water and food at the start.</p></li>
+    <li><figure><img src="{{ '/assets/img/gt-trasferimento.jpg' | relative_url }}" alt="A rider following the track at the foot of an eroded hill"><span class="day-n">03</span></figure><small>Transfer</small><h3>To the start of the special stage</h3><p>At an easy pace, following the track, all together.</p></li>
+    <li><figure><img src="{{ '/assets/img/gt-prova.jpg' | relative_url }}" alt="A rider in a full-face helmet tackling the dunes"><span class="day-n">04</span></figure><small>Special stage</small><h3>Navigation and refreshment points</h3><p>The heart of the day, with refreshment points shown on the stage sheet.</p></li>
+    <li><figure><img src="{{ '/assets/img/gt-arrivo.jpg' | relative_url }}" alt="A rider carving a turn in the sand in front of the camp tents"><span class="day-n">05</span></figure><small>Finish</small><h3>Camp or hotel</h3><p>Mechanics, charging area, massages, a shower.</p></li>
+    <li><figure><img src="{{ '/assets/img/intervista.jpg' | relative_url }}" alt="A microphone interview in the desert, at the Bar Tembaine"><span class="day-n">06</span></figure><small>18:00 · Evening</small><h3>Bar Tembaine and briefing</h3><p>At 18:00 the story of the day with the protagonists and guests; at 18:30 the briefing on tomorrow's stage, with the Sand Factor and the stage sheet.</p></li>
+    <li><figure><img src="{{ '/assets/img/voce-sera.jpg' | relative_url }}" alt="A rider sitting quietly at the camp in the evening"><span class="day-n">07</span></figure><small>19:30 · Dinner</small><h3>Everyone at the table</h3><p>Dinner with the caravan, then the camp or the hotel and a night in the desert.</p></li>
+  </ol>
+</section>
+
+{% include countdown-feature.html foto="/assets/img/v-rider77.jpg" %}
