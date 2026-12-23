@@ -8,7 +8,7 @@
 {% if page.noindex or site.sito_di_prova %}<meta name="robots" content="noindex">
 {% endif %}<link rel="canonical" href="{{ page.url | absolute_url }}">
 {% assign og_lang = page.lang | default: site.lang %}{% case og_lang %}{% when 'en' %}{% assign og_locale = 'en_GB' %}{% when 'es' %}{% assign og_locale = 'es_ES' %}{% else %}{% assign og_locale = 'it_IT' %}{% endcase %}
-{% if page.og_image %}{% assign og_img = page.og_image %}{% elsif page.hero_img %}{% assign og_img = page.hero_img | replace: '/assets/img/', '/assets/img/og/' %}{% else %}{% assign og_img = '/assets/img/og-tembaine.jpg' %}{% endif %}
+{% comment %} Anteprima per WhatsApp/social (regola di Peppe, 23/12/2026): la prima foto che si vede aprendo la pagina. Pagine con hero_img → versione 1200x630 in /assets/img/og/; le landing senza hero_img dichiarano og_image; la home tiene og-tembaine.jpg perché in apertura ha il video. {% endcomment %}{% if page.og_image %}{% assign og_img = page.og_image %}{% elsif page.hero_img %}{% assign og_img = page.hero_img | replace: '/assets/img/', '/assets/img/og/' %}{% else %}{% assign og_img = '/assets/img/og-tembaine.jpg' %}{% endif %}
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}">
 <meta property="og:description" content="{{ page.description | default: site.description }}">
