@@ -59,7 +59,7 @@ bozza: true
 
 5.1 **Race.** Gara cronometrata con classifica generale. Si naviga solo con il roadbook, senza traccia GPX.
 
-5.2 **Experience.** Formula non agonistica, senza classifica generale. Stesse tappe e stesso percorso della Race, senza cronometro. Quando le condizioni lo permettono, chi vuole accorciare la tappa può salire su un mezzo dell'organizzazione fino all'arrivo, come indicato al briefing. Oltre al roadbook, la traccia GPX viene data alla guida del gruppo prima di ogni tappa. Chi è iscritto all'Experience condivide con la Race logistica, assistenza, sicurezza e vita di campo.
+5.2 **Experience.** Formula non agonistica, senza classifica generale. Stesse tappe della Race, con un chilometraggio ridotto del 35% circa e senza cronometro. Si pedala in gruppo, accompagnati da una guida, con pick-up e jeep dell'organizzazione in appoggio. Oltre al roadbook, la traccia GPX viene data alla guida del gruppo prima di ogni tappa. Chi è iscritto all'Experience condivide con la Race logistica, assistenza, sicurezza e vita di campo.
 
 5.3 Chi è iscritto all'Experience può correre una o più tappe con il cronometro, comunicandolo come indicato al briefing. In quel caso entra solo nella classifica di quella tappa.
 

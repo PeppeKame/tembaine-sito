@@ -21,7 +21,8 @@ description: Dal 14 al 21 novembre 2027, una settimana in e-bike nel Sahara tuni
   </div>
   <div class="hero-route">
     <div class="wrap">
-      <ol class="route-line" style="--n:{{ ev.percorso.size }}" aria-label="Le tappe">
+      <p class="route-note"><span class="ic ic-calendar-clock" aria-hidden="true"></span>Tappe edizione 2026 · aggiorniamo tutto dopo la ricognizione 2027</p>
+      <ol class="route-line" style="--n:{{ ev.percorso.size }}" aria-label="Le tappe dell'edizione 2026">
         {% for t in ev.percorso %}<li><b>{{ t.km }} km</b><span>{{ t.nome }}</span></li>{% endfor %}
       </ol>
       <div class="hero-facts">
