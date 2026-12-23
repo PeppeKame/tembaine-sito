@@ -1,0 +1,149 @@
+---
+layout: rich
+lang: es
+ref: noleggio
+title: Alquiler y acompañantes
+intro: "¿Vienes sin tu e-bike? La encuentras lista en Túnez. ¿Quieres traer a alguien que no pedalea? Sigue a la caravana en jeep y vive el rally contigo."
+description: Alquiler de e-bikes preparadas para el desierto y fórmula de acompañantes para quien sigue el Tembaine Desert Rally sin pedalear. Qué incluyen, cómo se reservan, cuotas.
+hero_img: /assets/img/noleggio-hero.jpg
+hero_pos: 62% 30%
+---
+{% assign ev = site.data.evento %}
+<section class="section nol-intro">
+  <div class="wrap">
+    <div class="nol-pick">
+      <a class="nol-card" href="#noleggio">
+        <span class="ic ic-bike" aria-hidden="true"></span>
+        <p class="nol-tag">Para quien pedalea</p>
+        <h2>Alquiler de e-bike</h2>
+        <p>Una e-MTB de doble suspensión preparada para la arena, lista en la salida. Sin bici que enviar.</p>
+        <p class="nol-price">{% if ev.quote.noleggio != "" %}<b>{{ ev.quote.noleggio }}</b> además de la cuota del rally{% else %}<b>Cuota 2027 próximamente</b>{% endif %}</p>
+        <span class="nol-go">Descubre el alquiler <span class="ic ic-arrow-down" aria-hidden="true"></span></span>
+      </a>
+      <a class="nol-card nol-card-dark" href="#accompagnatori">
+        <span class="ic ic-car-front" aria-hidden="true"></span>
+        <p class="nol-tag">Para quien no pedalea</p>
+        <h2>Acompañantes</h2>
+        <p>Tu pareja, un familiar, un amigo: sigue a la caravana en jeep con los guías locales y vive el rally desde dentro.</p>
+        <p class="nol-price">{% if ev.quote.accompagnatori != "" %}<b>{{ ev.quote.accompagnatori }}</b> por persona{% else %}<b>Cuota 2027 próximamente</b>{% endif %}</p>
+        <span class="nol-go">Descubre la fórmula <span class="ic ic-arrow-down" aria-hidden="true"></span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="noleggio">
+  <div class="wrap">
+    <div class="nol-head">
+      <p class="kicker">Alquiler de e-bike</p>
+      <h2>La bici la encuentras en Túnez, lista para la arena</h2>
+      <p class="lead">Enviar tu propia e-bike al desierto no es para todos: embalaje, transporte, el riesgo de daños. Con el alquiler encuentras en la salida una e-MTB elegida, revisada y preparada por la organización para los kilómetros y la arena del Tembaine.</p>
+    </div>
+
+    <h3 class="nol-sub">La bici</h3>
+    <ul class="spec-grid">
+      <li><span class="ic ic-bike" aria-hidden="true"></span><b>Full suspension</b>De doble suspensión, para afrontar terrenos arenosos y pistas pedregosas.</li>
+      <li><span class="ic ic-battery-full" aria-hidden="true"></span><b>Batería de al menos 750 Wh</b>Las especiales están dimensionadas justo para esta capacidad: terminas las etapas más largas sin agobios.</li>
+      <li><span class="ic ic-zap" aria-hidden="true"></span><b>Motor de 250 W</b>Asistencia hasta 25 km/h, conforme a la norma EN 15194.</li>
+      <li><span class="ic ic-ruler" aria-hidden="true"></span><b>Ajustada para ti</b>Talla y ajustes según la altura y el peso que nos indicas al inscribirte.</li>
+    </ul>
+
+    <div class="nol-two">
+      <div>
+        <h3 class="nol-sub">Qué incluye</h3>
+        <ul class="tick-list">
+          <li>La bici entregada revisada, cargada y ajustada antes del prólogo</li>
+          <li>La asistencia mecánica a la llegada de cada etapa, como para todos los participantes</li>
+          <li>La carga de las baterías en el campamento, cada noche</li>
+          <li>Los pequeños ajustes sobre el terreno con el equipo técnico</li>
+          <li>Ninguna bici que embalar y enviar: en la caja metes solo tu equipo</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="nol-sub">Lo que corre de tu cuenta</h3>
+        <ul class="tick-list tick-no">
+          <li>Tus pedales, sillín y puños, si prefieres lo de siempre</li>
+          <li>Casco, mochila de hidratación y tu kit de reparación personal</li>
+          <li><strong>Los posibles daños a la bici</strong>: corren a cargo de quien la alquila</li>
+          <li>El depósito de garantía, que se devuelve al entregar la bici</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="nol-sub">Cómo se reserva</h3>
+    <ol class="nol-steps">
+      <li><b>01</b><strong>Al inscribirte</strong>En el portal eliges "e-bike de alquiler" cuando te inscribes en el rally.</li>
+      <li><b>02</b><strong>Talla y ajustes</strong>Indicas altura y peso: los necesitamos para asignarte la talla correcta.</li>
+      <li><b>03</b><strong>La recogida</strong>La encuentras lista en Túnez antes del prólogo, con el equipo técnico para los últimos ajustes.</li>
+      <li><b>04</b><strong>La devolución</strong>La dejas a la llegada de la última etapa. Vuelves ligero.</li>
+    </ol>
+    <div class="nol-notes">
+      <p class="nol-note"><span class="ic ic-triangle-alert" aria-hidden="true"></span> <span><strong>Las bicicletas disponibles son limitadas</strong> y se asignan por orden de inscripción: si la necesitas, resérvala enseguida junto con tu plaza.</span></p>
+      <p class="nol-note nol-note-strong"><span class="ic ic-shield-alert" aria-hidden="true"></span> <span><strong>Los posibles daños a la bici corren a cargo de quien la alquila.</strong> En la entrega revisamos la bici contigo; en la devolución, los daños, excluido el desgaste normal, se descuentan del depósito o se pagan aparte.</span></p>
+    </div>
+
+    <div class="faq-group nol-faq">
+      <details><summary>¿Puedo elegir marca y modelo?</summary><div><p>No: las bicis son las de la flota del rally, elegidas por fiabilidad y autonomía en el desierto. Te asignamos el modelo y la talla adecuados para ti.</p></div></details>
+      <details><summary>¿La bici de alquiler sirve para la Race?</summary><div><p>Sí. Tiene las mismas características que exige el <a href="{{ '/regolamento/' | relative_url }}">reglamento</a> y la asistencia técnica es la misma que la de las bicis de los participantes.</p></div></details>
+      <details><summary>¿Puedo probarla antes del rally?</summary><div><p>Estamos trabajando para llevar la flota también a las jornadas de la <a href="{{ '/es/road-to-tembaine/' | relative_url }}">Road to Tembaine</a> en primavera, para que puedas probarla en Italia.</p></div></details>
+      <details><summary>¿Y si la bici se daña?</summary><div><p>Los daños corren a cargo de quien alquila. El desgaste normal (pastillas, cubiertas gastadas por la arena) está cubierto; las roturas por caídas o por un uso incorrecto se pagan según la lista de daños que recibes en la entrega. En cualquier caso, nuestro equipo técnico te ayuda a seguir enseguida.</p></div></details>
+      <details><summary>¿Y si cambio de idea?</summary><div><p>Las condiciones para renunciar o modificar el alquiler están en las <a href="{{ '/rimborsi/' | relative_url }}">normas de reembolso</a> (por ahora en italiano).</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="accompagnatori">
+  <div class="wrap">
+    <div class="acc-grid">
+      <figure class="acc-photo"><img src="{{ '/assets/img/accompagnatori.jpg' | relative_url }}" alt="Una rider y un acompañante abrazados en la meta" loading="lazy"></figure>
+      <div>
+        <p class="kicker">Acompañantes</p>
+        <h2>Vive el rally desde dentro, sin subir a la bici</h2>
+        <p class="acc-flag"><span class="ic ic-car-front" aria-hidden="true"></span> El acompañante no pedalea: sigue a la caravana en los jeeps de la organización.</p>
+        <p>El Tembaine es un viaje antes incluso que una carrera. Quien sale como rider puede traer a una persona que quiere vivir el desierto de cerca: su pareja, un familiar, un amigo, su mecánico de confianza. No hace falta ninguna experiencia deportiva.</p>
+        <p>Cada día los acompañantes viajan en jeeps conducidos por guías locales expertos, por los mismos itinerarios de la carrera. Y por la noche no son espectadores: forman parte de la caravana, entre campamentos, hoteles y veladas con los riders y el staff.</p>
+      </div>
+    </div>
+
+    <h3 class="nol-sub">El día del acompañante</h3>
+    <ol class="acc-day">
+      <li><span class="ic ic-flag" aria-hidden="true"></span><strong>La salida</strong>En la salida con los riders, por la mañana.</li>
+      <li><span class="ic ic-coffee" aria-hidden="true"></span><strong>El avituallamiento</strong>A mitad de la especial, en el corazón del desierto.</li>
+      <li><span class="ic ic-trophy" aria-hidden="true"></span><strong>La llegada</strong>En la meta esperando a tu rider.</li>
+      <li><span class="ic ic-sunset" aria-hidden="true"></span><strong>La noche</strong>En el campamento o en el hotel, con toda la caravana.</li>
+    </ol>
+
+    <div class="nol-two acc-incl">
+      <div>
+        <h3 class="nol-sub">La cuota incluye</h3>
+        <ul class="tick-list">
+          <li>Vuelo de ida y vuelta de Roma Fiumicino a Túnez</li>
+          <li>Todos los traslados del programa y la plaza en los jeeps de la organización</li>
+          <li>Alojamiento con el grupo, tasa de entrada al desierto</li>
+          <li>Desayuno, tentempié a mediodía y cena</li>
+          <li>Transporte del equipaje de etapa en etapa</li>
+          <li>Asistencia sanitaria básica</li>
+          <li>SIM tunecina, welcome pack y la participación en todos los momentos del rally</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="nol-sub">No incluye</h3>
+        <ul class="tick-list tick-no">
+          <li>La participación en bici, cronometraje y clasificaciones</li>
+          <li>Asistencia mecánica dedicada y licencias deportivas</li>
+          <li>El viaje para llegar a Roma y volver</li>
+          <li>Bebidas extra, propinas y gastos personales</li>
+        </ul>
+        <div class="acc-price"><small>Cuota de acompañante</small><b>{% if ev.quote.accompagnatori != "" %}{{ ev.quote.accompagnatori }}{% else %}Próximamente{% endif %}</b><span>Más baja que la de un participante: no incluye los costes de la carrera.</span></div>
+      </div>
+    </div>
+
+    <h3 class="nol-sub">Cómo se añade un acompañante</h3>
+    <ol class="nol-steps">
+      <li><b>01</b><strong>Desde tu inscripción</strong>En la página de inscripción del portal añades "acompañante" junto con tu plaza.</li>
+      <li><b>02</b><strong>Sus datos</strong>Nombre, contactos y documento de viaje: los necesitamos para vuelos, alojamientos y jeeps.</li>
+      <li><b>03</b><strong>El pago</strong>La cuota se suma a la tuya y sigue los mismos plazos.</li>
+      <li><b>04</b><strong>Se sale juntos</strong>Mismo vuelo, mismos campamentos, misma caravana.</li>
+    </ol>
+  </div>
+</section>
