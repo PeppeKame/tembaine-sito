@@ -70,7 +70,7 @@ bozza: true
 
 6.1 Sono ammesse e-MTB a pedalata assistita conformi alla norma UNI EN 15194: l'assistenza si interrompe quando si smette di pedalare e al raggiungimento dei 25 km/h, con una tolleranza del 5%. Ogni partecipante presenta il certificato di conformità della propria bici.
 
-6.2 Batteria: in gara si usa solo la batteria montata sulla bici, ed è vietato portarne una di scorta. Nella Race la capacità massima è di [860] Wh, compreso un eventuale extender fissato al telaio. Nell'Experience la capacità minima è di [620] Wh.
+6.2 Batteria: in gara si usa solo la batteria montata sulla bici. È vietato portare batterie di scorta nello zaino e sostituire la batteria durante la prova speciale. Nella Race c'è un'unica categoria, senza suddivisioni per capacità: la capacità massima è di 900 Wh, compreso un eventuale range extender omologato e fissato al telaio. Non c'è una capacità minima obbligatoria, ma si consigliano almeno 750 Wh. Nell'Experience la capacità minima è di 620 Wh, senza limite massimo. Le e-bike a noleggio dell'organizzazione hanno una batteria da almeno 750 Wh e le prove speciali sono dimensionate su questa capacità.
 
 6.3 Sono vietate le modifiche al motore, alla batteria o al software che aumentano potenza o velocità, anche solo temporaneamente. Il sensore di velocità deve essere fissato saldamente alla ruota.
 

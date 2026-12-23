@@ -41,7 +41,7 @@ hero_pos: 62% 30%
     <h3 class="nol-sub">La bici</h3>
     <ul class="spec-grid">
       <li><span class="ic ic-bike" aria-hidden="true"></span><b>Full suspension</b>Biammortizzata, per affrontare terreni sabbiosi e piste pietrose.</li>
-      <li><span class="ic ic-battery-full" aria-hidden="true"></span><b>Batteria da almeno 750 Wh</b>L'autonomia per finire le tappe più lunghe senza ansia.</li>
+      <li><span class="ic ic-battery-full" aria-hidden="true"></span><b>Batteria da almeno 750 Wh</b>Le prove speciali sono dimensionate proprio su questa capacità: finisci le tappe più lunghe senza ansia.</li>
       <li><span class="ic ic-zap" aria-hidden="true"></span><b>Motore da 250 W</b>Assistenza fino a 25 km/h, a norma EN 15194.</li>
       <li><span class="ic ic-ruler" aria-hidden="true"></span><b>Regolata su di te</b>Taglia e set-up in base ad altezza e peso che ci indichi all'iscrizione.</li>
     </ul>
