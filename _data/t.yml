@@ -68,10 +68,10 @@ it:
   # Fascia guida
   banda_h: Tutto il Tembaine in una guida da scaricare
   banda_p: Tappe, giornata tipo, navigazione, bici, documenti e come prepararsi. In italiano, inglese e spagnolo.
-  # Edizione 2027 in definizione
+  # Edizione 2027: date confermate (23/12/2026), tappe ancora in definizione
   ed_small: Edizione 2027
-  ed_stato: 14-21 novembre 2027
-  ed_p: "Le date sono confermate: da domenica 14 a domenica 21 novembre 2027, con partenza e rientro in Italia. Tappe e formato sono in conferma con l'organizzazione e li pubblichiamo a breve. Qui sotto trovi com'è andata nel 2026: lascia la tua email e ti avvisiamo appena è tutto confermato."
+  ed_stato: 14–21 novembre
+  ed_p: "Le date sono confermate: si parte domenica 14 novembre 2027 e si rientra domenica 21. Tappe e percorso 2027 li pubblichiamo a breve: qui sotto trovi com'è andata nel 2026. Lascia la tua email e ti avvisiamo appena escono."
   avvisami: Avvisami
   # Piè di pagina
   footer_p: Il rally in e-bike nel Sahara tunisino. Sei tappe, una carovana, una settimana che resta.
@@ -169,8 +169,8 @@ en:
   banda_h: The whole Tembaine in one free guide
   banda_p: Stages, a typical day, navigation, bikes, documents and how to prepare. In English, Italian and Spanish.
   ed_small: 2027 edition
-  ed_stato: 14-21 November 2027
-  ed_p: "The dates are confirmed: from Sunday 14 to Sunday 21 November 2027, departing from and returning to Italy. Stages and format are being confirmed with the organisers and will be published soon. Below you can see how 2026 went: leave your email and we'll let you know as soon as everything is confirmed."
+  ed_stato: 14–21 November
+  ed_p: "The dates are confirmed: we set off on Sunday 14 November 2027 and fly home on Sunday 21. The 2027 stages and route will be published soon: below you can see how 2026 went. Leave your email and we'll let you know as soon as they are out."
   avvisami: Keep me posted
   footer_p: The e-bike rally in the Tunisian Sahara. Six stages, one caravan, a week that stays with you.
   organizzazione: Organisation
@@ -265,8 +265,8 @@ es:
   banda_h: Todo el Tembaine en una guía gratuita
   banda_p: Etapas, un día tipo, navegación, bicis, documentos y cómo prepararse. En español, italiano e inglés.
   ed_small: Edición 2027
-  ed_stato: 14-21 de noviembre de 2027
-  ed_p: "Las fechas están confirmadas: del domingo 14 al domingo 21 de noviembre de 2027, con salida y regreso desde Italia. Etapas y formato se están confirmando con la organización y los publicaremos pronto. Aquí abajo ves cómo fue 2026: déjanos tu email y te avisamos en cuanto todo esté confirmado."
+  ed_stato: 14–21 de noviembre
+  ed_p: "Las fechas están confirmadas: salimos el domingo 14 de noviembre de 2027 y volvemos el domingo 21. Las etapas y el recorrido de 2027 los publicaremos pronto: aquí abajo ves cómo fue 2026. Déjanos tu email y te avisamos en cuanto salgan."
   avvisami: Avísame
   footer_p: El rally en e-bike por el Sáhara tunecino. Seis etapas, una caravana, una semana que se queda contigo.
   organizzazione: Organización
