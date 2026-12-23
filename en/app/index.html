@@ -1,0 +1,94 @@
+---
+layout: rich
+lang: en
+ref: app
+permalink: /en/app/
+title: Participant area and app
+intro: "Until departure you follow everything from your participant area. In Tunisia your reference is Ride with GPS, the free app that works offline too."
+description: How the participant area works before departure and the Ride with GPS app during the Tembaine Desert Rally - documents, payments, programme, how to download the app and activate your category code.
+hero_img: /assets/img/app-hero.jpg
+hero_pos: center 98%
+---
+{% assign rwgps_ios = "https://apps.apple.com/app/ride-with-gps-bike-navigation/id893687399" %}
+{% assign rwgps_android = "https://play.google.com/store/apps/details?id=com.ridewithgps.mobile" %}
+<section class="section app-pre">
+  <div class="wrap">
+    <div class="app-head">
+      <div>
+        <p class="kicker">Before you leave</p>
+        <h2>Your participant area</h2>
+        <p class="lead">When you register you create an account. From there you follow everything you need to arrive ready, all in one place.</p>
+        {% if site.portale_attivo %}<a class="btn btn-dark app-cta" href="{{ site.portale_account | relative_url }}"><span class="ic ic-circle-user-round" aria-hidden="true"></span>Go to the participant area</a>{% endif %}
+      </div>
+      <div class="app-mock" aria-hidden="true">
+        <p class="app-mock-title">Your documents</p>
+        <div class="app-mock-row"><span class="ic ic-file-check"></span><div><b>Medical certificate</b><small>Competitive cycling · expires 30/06/2028</small></div><em class="st-ok">Approved</em></div>
+        <div class="app-mock-row"><span class="ic ic-id-card"></span><div><b>Passport</b><small>No. AB•••••12 · expires 12/03/2031</small></div><em class="st-wait">Being checked</em></div>
+        <div class="app-mock-row"><span class="ic ic-wallet"></span><div><b>Second instalment</b><small>By 15 September</small></div><em class="st-todo">To pay</em></div>
+      </div>
+    </div>
+    <ul class="app-feats">
+      <li><span class="ic ic-user-round-cog" aria-hidden="true"></span><b>Your registration</b>Category, your own bike or a <a href="{{ '/en/rental-and-companions/' | relative_url }}#noleggio">rental</a>, <a href="{{ '/en/rental-and-companions/' | relative_url }}#accompagnatori">companion</a>, sizes and emergency contact, editable until the deadline.</li>
+      <li><span class="ic ic-wallet" aria-hidden="true"></span><b>Payments</b>Deposit paid, instalments and deadlines, always under control.</li>
+      <li><span class="ic ic-file-check" aria-hidden="true"></span><b>Documents</b>Medical certificate and passport: you upload a photo, the number and the expiry date, and see the status of the staff check.</li>
+      <li><span class="ic ic-list-checks" aria-hidden="true"></span><b>Steps to tick off</b>Waiver signed online, shipping your bike and crate, eSIM.</li>
+      <li><span class="ic ic-calendar-check" aria-hidden="true"></span><b>The programme</b>Day by day, with information from the organisers.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-dark app-rwgps">
+  <div class="wrap media-split">
+    <figure><img src="{{ '/assets/img/app-navigazione.jpg' | relative_url }}" alt="A rider passing an old hand-painted sign in the desert, with dunes behind" loading="lazy"></figure>
+    <div>
+      <p class="kicker">During the rally</p>
+      <h2>In Tunisia, Ride with GPS is your reference</h2>
+      <p>In the desert the participant area takes a back seat. All the rally information is in the <a href="https://ridewithgps.com/" target="_blank" rel="noopener">Ride with GPS</a> app.</p>
+      <ul class="app-points">
+        <li><span class="ic ic-calendar-days" aria-hidden="true"></span><div><strong>The programme</strong>Every day, with times and meeting points.</div></li>
+        <li><span class="ic ic-map-pinned" aria-hidden="true"></span><div><strong>Routes and maps</strong>With water points, refreshment points and finishes.</div></li>
+        <li><span class="ic ic-bell" aria-hidden="true"></span><div><strong>Notices</strong>Programme changes, always kept up to date by the staff.</div></li>
+      </ul>
+      <p class="app-offline"><span class="ic ic-wifi-off" aria-hidden="true"></span><span><strong>It works offline too.</strong> Once downloaded, everything stays on your phone, even in flight mode: that's what you need in the desert.</span></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="app-code"><span class="ic ic-qr-code" aria-hidden="true"></span><span>Each category has its own <strong>code</strong>, one for the Race and one for the Experience. You'll find it in your participant area a few weeks before departure, together with a QR code to scan.</span></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="app-dl-head">
+      <div>
+        <p class="kicker">How to download it</p>
+        <h2>Ready in five minutes</h2>
+        <p>Ride with GPS is free: you don't need the paid subscription. You need a phone with iOS 16 or Android 9, or later.</p>
+      </div>
+      <div class="app-stores">
+        <a class="store-btn" href="{{ rwgps_ios }}" target="_blank" rel="noopener"><span class="ic ic-apple" aria-hidden="true"></span><span><small>Download on the</small>App Store</span></a>
+        <a class="store-btn" href="{{ rwgps_android }}" target="_blank" rel="noopener"><span class="ic ic-play" aria-hidden="true"></span><span><small>Get it on</small>Google Play</span></a>
+        <a class="store-btn store-btn-light" href="https://ridewithgps.com/" target="_blank" rel="noopener"><span class="ic ic-globe" aria-hidden="true"></span><span><small>Website</small>ridewithgps.com</span></a>
+      </div>
+    </div>
+    <ol class="nol-steps app-steps">
+      <li><b>01</b><strong>Download the app</strong>From the App Store or Google Play, with the buttons above.</li>
+      <li><b>02</b><strong>Open the shortcut</strong>Tap More, then Open Shortcut. If you already have an account, there's no need to log out.</li>
+      <li><b>03</b><strong>Enter the code</strong>The one for your category, or scan the QR code.</li>
+      <li><b>04</b><strong>Download everything at home</strong>Tap Download on Wi-Fi: routes, maps and guide stay on your phone.</li>
+      <li><b>05</b><strong>Every evening</strong>With a connection at the hotel or camp, open the app for the latest updates.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap media-split rev app-garmin">
+    <figure><img src="{{ '/assets/img/app-briefing.jpg' | relative_url }}" alt="E-bikes lying on the sand while the riders listen to the briefing before the start" loading="lazy"></figure>
+    <div>
+      <p class="kicker">Handlebar GPS</p>
+      <h2>Using a Garmin or a Wahoo?</h2>
+      <p>You can load the routes onto your GPS unit too. In the app, open the day's route, tap the three dots and choose <strong>Export GPX</strong>, then open it with Garmin Connect or the Wahoo app and sync the device. With a Garmin you can also use the <a href="https://apps.garmin.com/apps/773bf1d8-9f65-4e50-8517-e13ffd064d54" target="_blank" rel="noopener">Ride with GPS app for Connect IQ</a>, which downloads routes without cables.</p>
+      <p class="app-offline app-offline-light"><span class="ic ic-battery-charging" aria-hidden="true"></span><span><strong>Your phone remains the reference</strong> for notices and programme changes: keep it charged, with a power bank in your backpack.</span></p>
+    </div>
+  </div>
+</section>
