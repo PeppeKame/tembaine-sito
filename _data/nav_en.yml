@@ -1,48 +1,50 @@
-# English menu. Pages not yet translated link to the Italian page (marked "in Italian").
+# English menu. Legal pages and the rules are still in Italian (marked "in Italian").
 gruppi:
   - titolo: The rally
     voci:
       - titolo: How it works
-        url: /il-rally/
-        testo: Stages, roadbook and a typical day (in Italian for now)
+        url: /en/the-rally/
+        testo: Stages, roadbook and a typical day in the desert
       - titolo: Safety
-        url: /sicurezza/
-        testo: Doctor, tracking, recovery and workshop (in Italian for now)
+        url: /en/safety/
+        testo: Doctor, tracking, recovery and workshop
       - titolo: Road to Tembaine
         url: /en/road-to-tembaine/
         testo: Warm-up days in Italy
       - titolo: Editions and media
-        url: /edizioni-e-media/
-        testo: 2024, 2025, 2026 and the press (in Italian for now)
+        url: /en/editions-and-media/
+        testo: 2024, 2025, 2026 and what the press wrote
   - titolo: Take part
     voci:
       - titolo: Categories and fees
         url: /en/categories/
         testo: Race or Experience, prices and payments
       - titolo: What's included
-        url: /cosa-e-incluso/
-        testo: Flights, hotels, meals, support and bikes (in Italian for now)
+        url: /en/whats-included/
+        testo: Flights, hotels, meals, support and bikes
       - titolo: Rental and companions
-        url: /noleggio-e-accompagnatori/
-        testo: E-bike rental and non-riding companions (in Italian for now)
+        url: /en/rental-and-companions/
+        testo: E-bike rental and non-riding companions
       - titolo: Rules
         url: /regolamento/
         testo: From e-bikes to penalties (in Italian for now)
       - titolo: FAQ
-        url: /faq/
-        testo: Level, battery, navigation, travel (in Italian for now)
+        url: /en/faq/
+        testo: Level, battery, navigation, travel
   - titolo: About us
-    url: /chi-siamo/
+    url: /en/about-us/
 org:
   - titolo: About us
-    url: /chi-siamo/
+    url: /en/about-us/
   - titolo: Contact
-    url: /contatti/
+    url: /en/contact/
+  - titolo: Participant area and app
+    url: /en/app/
   - titolo: Press area
     url: /en/press/
-  - titolo: Terms of sale
+  - titolo: Terms of sale (in Italian)
     url: /condizioni-di-vendita/
-  - titolo: Refunds and cancellations
+  - titolo: Refunds and cancellations (in Italian)
     url: /rimborsi/
-  - titolo: Privacy and cookies
+  - titolo: Privacy and cookies (in Italian)
     url: /privacy/

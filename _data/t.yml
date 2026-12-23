@@ -121,7 +121,7 @@ en:
   area_iscritti: Rider area
   accedi: Log in
   guida_url: /en/guide/
-  iscriviti_url: /en/guide/#scarica
+  iscriviti_url: /en/registration/
   categorie_url: /en/categories/
   privacy_url: /privacy/
   cookie_titolo: "Cookies"
@@ -217,7 +217,7 @@ es:
   area_iscritti: Área de inscritos
   accedi: Acceder
   guida_url: /es/guia/
-  iscriviti_url: /es/guia/#scarica
+  iscriviti_url: /es/inscripcion/
   categorie_url: /es/categorias/
   privacy_url: /privacy/
   cookie_titolo: "Cookies"

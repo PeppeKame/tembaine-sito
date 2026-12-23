@@ -1,48 +1,50 @@
-# Menú en español. Las páginas aún sin traducir enlazan a la página italiana (marcadas "en italiano").
+# Menú en español. Las páginas legales y el reglamento siguen en italiano (marcadas "en italiano").
 gruppi:
   - titolo: El rally
     voci:
       - titolo: Cómo funciona
-        url: /il-rally/
-        testo: Etapas, roadbook y un día tipo (por ahora en italiano)
+        url: /es/el-rally/
+        testo: Etapas, roadbook y un día tipo en el desierto
       - titolo: Seguridad
-        url: /sicurezza/
-        testo: Médico, tracking, rescate y taller (por ahora en italiano)
+        url: /es/seguridad/
+        testo: Médico, tracking, rescate y taller
       - titolo: Road to Tembaine
         url: /es/road-to-tembaine/
         testo: Jornadas de preparación en Italia
       - titolo: Ediciones y medios
-        url: /edizioni-e-media/
-        testo: 2024, 2025, 2026 y la prensa (por ahora en italiano)
+        url: /es/ediciones-y-medios/
+        testo: 2024, 2025, 2026 y lo que ha escrito la prensa
   - titolo: Participa
     voci:
       - titolo: Categorías y cuotas
         url: /es/categorias/
         testo: Race o Experience, precios y pagos
       - titolo: Qué incluye
-        url: /cosa-e-incluso/
-        testo: Vuelos, hoteles, comidas, asistencia y bicis (por ahora en italiano)
+        url: /es/que-incluye/
+        testo: Vuelos, hoteles, comidas, asistencia y bicis
       - titolo: Alquiler y acompañantes
-        url: /noleggio-e-accompagnatori/
-        testo: E-bike de alquiler y quien viene sin pedalear (por ahora en italiano)
+        url: /es/alquiler-y-acompanantes/
+        testo: E-bike de alquiler y quien viene sin pedalear
       - titolo: Reglamento
         url: /regolamento/
         testo: De las e-bikes a las penalizaciones (por ahora en italiano)
       - titolo: Preguntas frecuentes
-        url: /faq/
-        testo: Nivel, batería, navegación, viaje (por ahora en italiano)
+        url: /es/preguntas-frecuentes/
+        testo: Nivel, batería, navegación, viaje
   - titolo: Quiénes somos
-    url: /chi-siamo/
+    url: /es/quienes-somos/
 org:
   - titolo: Quiénes somos
-    url: /chi-siamo/
+    url: /es/quienes-somos/
   - titolo: Contacto
-    url: /contatti/
+    url: /es/contacto/
+  - titolo: Área de inscrito y app
+    url: /es/app/
   - titolo: Área de prensa
     url: /es/prensa/
-  - titolo: Condiciones de venta
+  - titolo: Condiciones de venta (en italiano)
     url: /condizioni-di-vendita/
-  - titolo: Reembolsos y cancelaciones
+  - titolo: Reembolsos y cancelaciones (en italiano)
     url: /rimborsi/
-  - titolo: Privacidad y cookies
+  - titolo: Privacidad y cookies (en italiano)
     url: /privacy/
