@@ -90,7 +90,7 @@ description: Dal 14 al 21 novembre 2027, una settimana in e-bike nel Sahara tuni
   <div class="wrap">
     <h2>Un account, tutto in un posto</h2>
     <ol class="steps">
-      <li><b>1. Crea l'account</b>Un solo account per il rally, la Road to Tembaine e le prossime edizioni. Puoi farlo anche prima di iscriverti.<a class="step-link" href="{{ site.portale_account | relative_url }}">Clicca qui per creare l'account</a></li>
+      <li><b>1. Crea l'account</b>Un solo account per il rally, la Road to Tembaine e le prossime edizioni. Puoi farlo anche prima di iscriverti.<a class="step-link" href="{{ site.portale_account | relative_url }}{% if site.portale_attivo %}#crea{% endif %}">Clicca qui per creare l'account</a></li>
       <li><b>2. Scegli e prenota</b>Categoria, bici propria o <a href="{{ '/noleggio-e-accompagnatori/' | relative_url }}#noleggio">a noleggio</a>, <a href="{{ '/noleggio-e-accompagnatori/' | relative_url }}#accompagnatori">accompagnatore</a> se viene qualcuno con te, acconto di {{ ev.quote.acconto }}.</li>
       <li><b>3. Carica i documenti</b>Certificato medico agonistico e passaporto, una volta sola.</li>
       <li><b>4. Preparati</b>Fino alla partenza segui tutto nella tua area iscritti. In Tunisia il riferimento è l'app gratuita Ride with GPS, anche senza rete. <a href="{{ '/app/' | relative_url }}">Come funziona</a></li>

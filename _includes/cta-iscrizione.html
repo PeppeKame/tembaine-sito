@@ -18,7 +18,7 @@
       <li><small>{{ t.acconto }}</small><b>{{ ev.quote.acconto }}</b><span>{{ t.resto_rate }}</span></li>
     </ul>
     <div class="cta-actions">
-      {% if site.portale_attivo %}<a class="btn btn-dark cd-before" href="{{ site.portale_account | relative_url }}">{{ t.crea_account }}</a>{% endif %}
+      {% if site.portale_attivo %}<a class="btn btn-dark cd-before" href="{{ site.portale_account | relative_url }}#crea">{{ t.crea_account }}</a>{% endif %}
       <a class="btn btn-ghost-dark cd-before" href="{{ t.guida_url | relative_url }}">{{ t.scarica_guida }}</a>
       <a class="btn btn-dark cd-after" hidden href="{{ t.iscriviti_url | default: site.portale_iscrizione | relative_url }}">{{ t.prenota }}</a>
       <a class="btn btn-ghost-dark cd-after" hidden href="{{ t.categorie_url | relative_url }}">{{ t.categorie_quote }}</a>

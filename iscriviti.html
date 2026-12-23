@@ -38,7 +38,7 @@ sitemap: false
           <li><b>Completa i tuoi dati.</b> Anagrafica e residenza, nel tuo profilo. Il giorno dell'apertura ti restano solo le scelte e il pagamento.</li>
           <li><b>{{ ev.apertura_it | capitalize }}, ore 12:00.</b> Scegli categoria, bici e cassa e paghi l'acconto. Il posto è tuo.</li>
         </ol>
-        {% if site.portale_attivo %}<p><a class="btn btn-dark" href="{{ site.portale_account | relative_url }}">Crea il tuo account</a></p>{% endif %}
+        {% if site.portale_attivo %}<p><a class="btn btn-dark" href="{{ site.portale_account | relative_url }}{% if site.portale_attivo %}#crea{% endif %}">Crea il tuo account</a></p>{% endif %}
       </div>
       <form class="form-guida js-modulo" data-form="avviso" data-lingua="it" method="post" action="{{ site.form_endpoint }}" novalidate>
         <h3>Avvisami all'apertura</h3>
