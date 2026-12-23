@@ -1,28 +1,72 @@
-{% comment %} La tua settimana, giorno per giorno. Tappe da _data/evento.yml (base 2026), arrivo e rientro qui sotto. {% endcomment %}
-{% assign ev = site.data.evento %}
+{% comment %} La tua settimana, giorno per giorno (IT/EN/ES dalla lingua della pagina). Tappe da _data/evento.yml (base 2026, campi nome_en, breve_es ecc.), arrivo e rientro qui sotto. {% endcomment %}
+{% assign ev = site.data.evento %}{% assign L = page.lang | default: 'it' %}
 {% assign foto = "w-arrivo,w-tappa1,w-tappa2,w-tappa3,w-tappa4,w-tappa5,w-tappa6,raduno" | split: "," %}
+{% if L == 'en' %}
+{% capture s_h %}Your week, day by day{% endcapture %}
+{% capture s_intro %}Eight days from leaving Italy to flying home: six stages in southern Tunisia, a camp or a hotel every night, the caravan always with you. In 2027 we set off on Sunday 14 November and fly home on Sunday 21.{% endcapture %}
+{% capture s_flag %}The stages and distances below are from the 2026 edition: we will update everything after the 2027 reconnaissance.{% endcapture %}
+{% capture s_prima %}Before the rally{% endcapture %}{% capture s_arrivo %}Arrival{% endcapture %}{% capture s_rally %}The rally{% endcapture %}{% capture s_tappe %}stages{% endcapture %}{% capture s_tappa %}Stage{% endcapture %}{% capture s_di %}of{% endcapture %}
+{% capture s_ritorno %}Going home{% endcapture %}{% capture s_rientro %}Return{% endcapture %}
+{% capture s_d1 %}Sunday 14 November{% endcapture %}{% capture s_d2 %}Sunday 21 November{% endcapture %}
+{% capture s_a_alt %}A rider on an e-bike seen through the window of a support 4x4{% endcapture %}
+{% capture s_a_h %}Welcome to Tunisia{% endcapture %}
+{% capture s_a_p %}Flight from Rome, transfer to the start hotel and the first evening with the caravan: bib collection, your bike coming out of its box, the first Bar Tembaine and the first briefing.{% endcapture %}
+{% capture s_t1_alt %}The group sets off for the first stage while a local man gives a thumbs up{% endcapture %}{% capture s_t_alt %}Riders on e-bikes in the Tunisian desert during a stage{% endcapture %}
+{% capture s_r_alt %}The caravan lined up among the dunes on the last day{% endcapture %}
+{% capture s_r_h %}Home again, changed{% endcapture %}
+{% capture s_r_p %}Prize-giving, the bike back in its box and the flight to Italy. Tired legs, a phone full of sand and photos, and a group that never quite breaks up.{% endcapture %}
+{% elsif L == 'es' %}
+{% capture s_h %}Tu semana, día a día{% endcapture %}
+{% capture s_intro %}Ocho días desde la salida de Italia hasta la vuelta: seis etapas en el sur de Túnez, cada noche un campamento o un hotel, la caravana siempre contigo. En 2027 salimos el domingo 14 de noviembre y volvemos el domingo 21.{% endcapture %}
+{% capture s_flag %}Las etapas y los kilómetros de abajo son los de la edición 2026: lo actualizaremos todo después del reconocimiento de 2027.{% endcapture %}
+{% capture s_prima %}Antes del rally{% endcapture %}{% capture s_arrivo %}Llegada{% endcapture %}{% capture s_rally %}El rally{% endcapture %}{% capture s_tappe %}etapas{% endcapture %}{% capture s_tappa %}Etapa{% endcapture %}{% capture s_di %}de{% endcapture %}
+{% capture s_ritorno %}La vuelta{% endcapture %}{% capture s_rientro %}Regreso{% endcapture %}
+{% capture s_d1 %}domingo 14 de noviembre{% endcapture %}{% capture s_d2 %}domingo 21 de noviembre{% endcapture %}
+{% capture s_a_alt %}Una rider en e-bike vista desde la ventanilla de un todoterreno de asistencia{% endcapture %}
+{% capture s_a_h %}Bienvenido a Túnez{% endcapture %}
+{% capture s_a_p %}Vuelo desde Roma, traslado al hotel de salida y la primera noche con la caravana: recogida del dorsal, la bici que sale de su caja, el primer Bar Tembaine y el primer briefing.{% endcapture %}
+{% capture s_t1_alt %}El grupo sale hacia la primera etapa mientras un hombre del lugar levanta el pulgar{% endcapture %}{% capture s_t_alt %}Riders en e-bike en el desierto tunecino durante una etapa{% endcapture %}
+{% capture s_r_alt %}La caravana alineada entre las dunas el último día{% endcapture %}
+{% capture s_r_h %}Se vuelve a casa, distintos{% endcapture %}
+{% capture s_r_p %}Entrega de premios, la bici otra vez en su caja y el vuelo a Italia. Con las piernas cansadas, el móvil lleno de arena y de fotos, y un grupo que ya no se separa.{% endcapture %}
+{% else %}
+{% capture s_h %}La tua settimana, giorno per giorno{% endcapture %}
+{% capture s_intro %}Otto giorni dalla partenza dall'Italia al rientro: sei tappe nel sud della Tunisia, ogni sera un bivacco o un hotel, la carovana sempre con te. Nel 2027 si parte domenica 14 novembre e si rientra domenica 21.{% endcapture %}
+{% capture s_flag %}Tappe e chilometri qui sotto sono quelli dell'edizione 2026: aggiorniamo tutto dopo la ricognizione 2027.{% endcapture %}
+{% capture s_prima %}Prima del rally{% endcapture %}{% capture s_arrivo %}Arrivo{% endcapture %}{% capture s_rally %}Il rally{% endcapture %}{% capture s_tappe %}tappe{% endcapture %}{% capture s_tappa %}Tappa{% endcapture %}{% capture s_di %}di{% endcapture %}
+{% capture s_ritorno %}Il ritorno{% endcapture %}{% capture s_rientro %}Rientro{% endcapture %}
+{% capture s_d1 %}domenica 14 novembre{% endcapture %}{% capture s_d2 %}domenica 21 novembre{% endcapture %}
+{% capture s_a_alt %}Una rider in e-bike vista dal finestrino di un fuoristrada dell'assistenza{% endcapture %}
+{% capture s_a_h %}Benvenuto in Tunisia{% endcapture %}
+{% capture s_a_p %}Volo da Roma, transfer all'hotel della partenza e prima sera con la carovana: ritiro del pettorale, la bici che esce dal suo cartone, il primo Bar Tembaine e il primo briefing.{% endcapture %}
+{% capture s_t1_alt %}Il gruppo parte per la prima tappa, un uomo del posto alza il pollice{% endcapture %}{% capture s_t_alt %}Rider in e-bike nel deserto tunisino durante una tappa{% endcapture %}
+{% capture s_r_alt %}La carovana schierata tra le dune l'ultimo giorno{% endcapture %}
+{% capture s_r_h %}Si torna a casa, diversi{% endcapture %}
+{% capture s_r_p %}Premiazione, la bici di nuovo nel suo cartone e il volo verso l'Italia. Con le gambe stanche, il telefono pieno di sabbia e di foto, e un gruppo che non si scioglie più.{% endcapture %}
+{% endif %}
+{% capture k_nome %}nome_{{ L }}{% endcapture %}{% capture k_breve %}breve_{{ L }}{% endcapture %}{% capture k_note %}note_{{ L }}{% endcapture %}
 <section class="week" id="programma" aria-labelledby="week-h">
   <div class="wrap">
-    <h2 id="week-h">La tua settimana, giorno per giorno</h2>
-    <p class="week-intro">Otto giorni dalla partenza dall'Italia al rientro: sei tappe nel sud della Tunisia, ogni sera un bivacco o un hotel, la carovana sempre con te. Nel 2027 si parte domenica 14 novembre e si rientra domenica 21.</p>
-    <p class="ed-flag"><span class="ic ic-calendar-clock" aria-hidden="true"></span>Tappe e chilometri qui sotto sono quelli dell'edizione 2026: aggiorniamo tutto dopo la ricognizione 2027.</p>
+    <h2 id="week-h">{{ s_h }}</h2>
+    <p class="week-intro">{{ s_intro }}</p>
+    <p class="ed-flag"><span class="ic ic-calendar-clock" aria-hidden="true"></span>{{ s_flag }}</p>
     <ul class="week-tabs" role="tablist" style="--n:{{ ev.percorso.size | plus: 2 }}">
-      <li><small>Prima del rally</small><button role="tab" id="wt-0" aria-controls="wp-0" aria-selected="true">01</button><span class="day">Arrivo</span></li>
-      {% for t in ev.percorso %}<li class="gara"><small>{% if forloop.first %}Il rally · {{ ev.percorso.size }} tappe{% endif %}</small><button role="tab" id="wt-{{ forloop.index }}" aria-controls="wp-{{ forloop.index }}" aria-selected="false" tabindex="-1">0{{ forloop.index | plus: 1 }}</button><span class="day">Tappa {{ forloop.index }}</span></li>
-      {% endfor %}<li><small>Il ritorno</small><button role="tab" id="wt-{{ ev.percorso.size | plus: 1 }}" aria-controls="wp-{{ ev.percorso.size | plus: 1 }}" aria-selected="false" tabindex="-1">0{{ ev.percorso.size | plus: 2 }}</button><span class="day">Rientro</span></li>
+      <li><small>{{ s_prima }}</small><button role="tab" id="wt-0" aria-controls="wp-0" aria-selected="true">01</button><span class="day">{{ s_arrivo }}</span></li>
+      {% for t in ev.percorso %}<li class="gara"><small>{% if forloop.first %}{{ s_rally }} · {{ ev.percorso.size }} {{ s_tappe }}{% endif %}</small><button role="tab" id="wt-{{ forloop.index }}" aria-controls="wp-{{ forloop.index }}" aria-selected="false" tabindex="-1">0{{ forloop.index | plus: 1 }}</button><span class="day">{{ s_tappa }} {{ forloop.index }}</span></li>
+      {% endfor %}<li><small>{{ s_ritorno }}</small><button role="tab" id="wt-{{ ev.percorso.size | plus: 1 }}" aria-controls="wp-{{ ev.percorso.size | plus: 1 }}" aria-selected="false" tabindex="-1">0{{ ev.percorso.size | plus: 2 }}</button><span class="day">{{ s_rientro }}</span></li>
     </ul>
     <div class="week-panel" id="wp-0" role="tabpanel" aria-labelledby="wt-0">
-      <figure><img src="{{ '/assets/img/' | append: foto[0] | append: '.jpg' | relative_url }}" alt="Una rider in e-bike vista dal finestrino di un fuoristrada dell'assistenza" loading="lazy"></figure>
-      <div><small>Prima del rally · domenica 14 novembre</small><h3>Benvenuto in Tunisia</h3><p>Volo da Roma, transfer all'hotel della partenza e prima sera con la carovana: ritiro del pettorale, la bici che esce dal suo cartone, il primo Bar Tembaine e il primo briefing.</p></div>
+      <figure><img src="{{ '/assets/img/' | append: foto[0] | append: '.jpg' | relative_url }}" alt="{{ s_a_alt }}" loading="lazy"></figure>
+      <div><small>{{ s_prima }} · {{ s_d1 }}</small><h3>{{ s_a_h }}</h3><p>{{ s_a_p }}</p></div>
     </div>
     {% for t in ev.percorso %}{% assign f = foto[forloop.index] %}
     <div class="week-panel" id="wp-{{ forloop.index }}" role="tabpanel" aria-labelledby="wt-{{ forloop.index }}" hidden>
-      <figure><img src="{{ '/assets/img/' | append: f | append: '.jpg' | relative_url }}" alt="{% if forloop.first %}Il gruppo parte per la prima tappa, un uomo del posto alza il pollice{% else %}Rider in e-bike nel deserto tunisino durante una tappa{% endif %}" loading="lazy"></figure>
-      <div><small>Tappa {{ forloop.index }} di {{ ev.percorso.size }}</small><h3>{{ t.nome }}</h3><p>{{ t.breve | default: t.note }}</p><p class="km"><span><span class="ic ic-route" aria-hidden="true"></span>{{ t.km }} km</span></p></div>
+      <figure><img src="{{ '/assets/img/' | append: f | append: '.jpg' | relative_url }}" alt="{% if forloop.first %}{{ s_t1_alt }}{% else %}{{ s_t_alt }}{% endif %}" loading="lazy"></figure>
+      <div><small>{{ s_tappa }} {{ forloop.index }} {{ s_di }} {{ ev.percorso.size }}</small><h3>{{ t[k_nome] | default: t.nome }}</h3><p>{{ t[k_breve] | default: t.breve | default: t[k_note] | default: t.note }}</p><p class="km"><span><span class="ic ic-route" aria-hidden="true"></span>{{ t.km }} km</span></p></div>
     </div>{% endfor %}
     <div class="week-panel" id="wp-{{ ev.percorso.size | plus: 1 }}" role="tabpanel" aria-labelledby="wt-{{ ev.percorso.size | plus: 1 }}" hidden>
-      <figure><img src="{{ '/assets/img/' | append: foto[7] | append: '.jpg' | relative_url }}" alt="La carovana schierata tra le dune l'ultimo giorno" loading="lazy"></figure>
-      <div><small>Il ritorno · domenica 21 novembre</small><h3>Si torna a casa, diversi</h3><p>Premiazione, la bici di nuovo nel suo cartone e il volo verso l'Italia. Con le gambe stanche, il telefono pieno di sabbia e di foto, e un gruppo che non si scioglie più.</p></div>
+      <figure><img src="{{ '/assets/img/' | append: foto[7] | append: '.jpg' | relative_url }}" alt="{{ s_r_alt }}" loading="lazy"></figure>
+      <div><small>{{ s_ritorno }} · {{ s_d2 }}</small><h3>{{ s_r_h }}</h3><p>{{ s_r_p }}</p></div>
     </div>
   </div>
 </section>

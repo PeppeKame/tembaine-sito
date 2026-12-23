@@ -1,18 +1,19 @@
 {% comment %}
   Frasi dei partecipanti da _data/testimonianze.yml. Parametro "max": quante mostrarne.
 {% endcomment %}
-{% assign tmax = include.max | default: 4 %}
+{% assign tmax = include.max | default: 4 %}{% assign L = page.lang | default: 'it' %}
+{% if L == 'it' %}{% assign tlist = site.data.testimonianze %}{% else %}{% assign tkey = 'testimonianze_' | append: L %}{% assign tlist = site.data[tkey] %}{% endif %}
 <section class="section{% if include.alt %} section-alt{% endif %}">
   <div class="wrap">
-    <h2>Si arriva per la sfida, si torna cambiati</h2>
+    <h2>{% if L == 'en' %}You come for the challenge, you leave changed{% elsif L == 'es' %}Se viene por el reto, se vuelve cambiado{% else %}Si arriva per la sfida, si torna cambiati{% endif %}</h2>
     <div class="quotes">
-      {% for t in site.data.testimonianze limit: tmax %}
+      {% for t in tlist limit: tmax %}
       <figure class="quote">
         <blockquote>"{{ t.testo }}"</blockquote>
         <figcaption>{{ t.firma }}</figcaption>
       </figure>
       {% endfor %}
     </div>
-    <p class="quote-stat">Nel questionario di fine edizione 2026, più di metà di chi ha risposto l'ha definita "una delle esperienze più belle della mia vita".</p>
+    <p class="quote-stat">{% if L == 'en' %}In the 2026 end-of-edition survey, more than half of those who replied called it "one of the best experiences of my life".{% elsif L == 'es' %}En el cuestionario de fin de edición 2026, más de la mitad de quienes respondieron la definió como "una de las mejores experiencias de mi vida".{% else %}Nel questionario di fine edizione 2026, più di metà di chi ha risposto l'ha definita "una delle esperienze più belle della mia vita".{% endif %}</p>
   </div>
 </section>

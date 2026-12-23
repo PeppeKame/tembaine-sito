@@ -3,14 +3,17 @@
   e poi apre il PDF nella lingua della pagina. Se il ponte non restituisce ancora l'indirizzo del PDF, usa data-pdf.
 {% endcomment %}
 {% assign L = page.lang | default: 'it' %}{% assign t = site.data.t[L] %}
+{% if L == 'en' %}{% assign sp_cognome = 'Surname' %}{% assign sp_azienda = 'Company' %}{% assign sp_ruolo = 'Role' %}{% assign sp_email = 'Work email' %}{% assign sp_consenso = 'I agree to be contacted by the Tembaine Desert Rally with a partnership proposal.' %}{% assign sp_btn = 'Download the presentation' %}{% assign sp_err = 'Tick the consent box to download the presentation.' %}
+{% elsif L == 'es' %}{% assign sp_cognome = 'Apellidos' %}{% assign sp_azienda = 'Empresa' %}{% assign sp_ruolo = 'Cargo' %}{% assign sp_email = 'Email de empresa' %}{% assign sp_consenso = 'Acepto que el Tembaine Desert Rally me contacte con una propuesta de colaboración.' %}{% assign sp_btn = 'Descarga la presentación' %}{% assign sp_err = 'Marca el consentimiento para descargar la presentación.' %}
+{% else %}{% assign sp_cognome = 'Cognome' %}{% assign sp_azienda = 'Azienda' %}{% assign sp_ruolo = 'Ruolo' %}{% assign sp_email = 'Email aziendale' %}{% assign sp_consenso = 'Acconsento a essere ricontattato dal Tembaine Desert Rally per una proposta di partnership.' %}{% assign sp_btn = 'Scarica la presentazione' %}{% assign sp_err = 'Spunta il consenso per scaricare la presentazione.' %}{% endif %}
 <form class="form-guida form-sponsor js-modulo" data-form="sponsor" data-lingua="{{ L }}" data-pdf="{{ '/assets/pdf/tembaine-2027-sponsor-' | append: L | append: '.pdf' | relative_url }}" method="post" action="{{ site.form_endpoint }}" novalidate>
   <div class="field"><label for="sp-nome">{{ t.f_nome }}</label><input id="sp-nome" name="nome" type="text" autocomplete="given-name" required></div>
-  <div class="field"><label for="sp-cognome">Cognome</label><input id="sp-cognome" name="cognome" type="text" autocomplete="family-name" required></div>
-  <div class="field"><label for="sp-azienda">Azienda</label><input id="sp-azienda" name="azienda" type="text" autocomplete="organization" required></div>
-  <div class="field"><label for="sp-ruolo">Ruolo</label><input id="sp-ruolo" name="ruolo" type="text" autocomplete="organization-title"></div>
-  <div class="field"><label for="sp-email">Email aziendale</label><input id="sp-email" name="email" type="email" autocomplete="email" required></div>
+  <div class="field"><label for="sp-cognome">{{ sp_cognome }}</label><input id="sp-cognome" name="cognome" type="text" autocomplete="family-name" required></div>
+  <div class="field"><label for="sp-azienda">{{ sp_azienda }}</label><input id="sp-azienda" name="azienda" type="text" autocomplete="organization" required></div>
+  <div class="field"><label for="sp-ruolo">{{ sp_ruolo }}</label><input id="sp-ruolo" name="ruolo" type="text" autocomplete="organization-title"></div>
+  <div class="field"><label for="sp-email">{{ sp_email }}</label><input id="sp-email" name="email" type="email" autocomplete="email" required></div>
   <div class="hp" aria-hidden="true"><label for="sp-website">Website</label><input id="sp-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
-  <label class="check"><input type="checkbox" name="consenso" value="1" required> Acconsento a essere ricontattato dal Tembaine Desert Rally per una proposta di partnership. <a href="{{ t.privacy_url | relative_url }}">{{ t.f_privacy }}</a></label>
-  <button class="btn btn-dark" type="submit" data-attendi="{{ t.f_attendi }}"><span class="ic ic-download" aria-hidden="true"></span>Scarica la presentazione</button>
-  <p class="form-msg" role="alert" hidden data-errore="{{ t.f_errore }}" data-errore-email="{{ t.f_errore_email }}" data-errore-consenso="Spunta il consenso per scaricare la presentazione."></p>
+  <label class="check"><input type="checkbox" name="consenso" value="1" required> {{ sp_consenso }} <a href="{{ t.privacy_url | relative_url }}">{{ t.f_privacy }}</a></label>
+  <button class="btn btn-dark" type="submit" data-attendi="{{ t.f_attendi }}"><span class="ic ic-download" aria-hidden="true"></span>{{ sp_btn }}</button>
+  <p class="form-msg" role="alert" hidden data-errore="{{ t.f_errore }}" data-errore-email="{{ t.f_errore_email }}" data-errore-consenso="{{ sp_err }}"></p>
 </form>

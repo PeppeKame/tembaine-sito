@@ -19,7 +19,7 @@
   "organizer": { "@type": "SportsOrganization", "name": "Tembaine Desert Rally", "url": "{{ '/' | absolute_url }}" },
   "offers": {
     "@type": "Offer",
-    "url": "{{ '/iscriviti/' | absolute_url }}",
+    "url": "{{ site.data.t[page.lang].iscriviti_url | default: '/iscriviti/' | absolute_url }}",
     "price": "2950",
     "priceCurrency": "EUR",
     "availability": "https://schema.org/PreOrder",
