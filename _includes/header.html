@@ -38,7 +38,7 @@
       </div>
     </nav>
     <div class="header-cta">
-      <a class="btn hdr-guida" href="{{ t.guida_url | relative_url }}"><span class="ic ic-book-open" aria-hidden="true"></span><span class="t-long">{{ t.guida_gratuita }}</span><span class="t-short">{{ t.guida_breve }}</span></a>
+      {% if page.tipo == 'guida' %}{% assign hdr_guida = '/assets/pdf/tembaine-2027-guida-' | append: L | append: '.pdf' %}{% else %}{% assign hdr_guida = t.guida_url %}{% endif %}<a class="btn hdr-guida" href="{{ hdr_guida | relative_url }}"{% if page.tipo == 'guida' %} target="_blank" rel="noopener"{% endif %}><span class="ic ic-book-open" aria-hidden="true"></span><span class="t-long">{{ t.guida_gratuita }}</span><span class="t-short">{{ t.guida_breve }}</span></a>
       <a class="btn hdr-iscriviti" href="{{ t.iscriviti_url | default: site.portale_iscrizione | relative_url }}">{{ t.iscriviti }}</a>
     </div>
     <div class="lang-switch">
@@ -51,7 +51,7 @@
     </div>
     {% if site.portale_attivo %}<a class="hdr-account" href="{{ site.portale_account | relative_url }}"><span class="ic ic-circle-user-round" aria-hidden="true"></span><span class="acc-t"><small>{{ t.area_iscritti }}</small>{{ t.accedi }}</span></a>{% endif %}
     {% else %}
-    <a class="btn btn-sun" href="#scarica">{{ t.scarica_guida }}</a>
+    <a class="btn btn-sun" href="{{ page.cta_href | default: '#scarica' }}">{{ page.cta_testo | default: t.scarica_guida }}</a>
     {% endunless %}
   </div>
 </header>
