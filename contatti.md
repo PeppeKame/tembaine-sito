@@ -1,4 +1,5 @@
 ---
+ref: contatti
 layout: rich
 title: Contatti
 intro: "Iscrizioni, categorie, logistica, partnership o stampa: scrivici e ti risponde una persona dello staff."

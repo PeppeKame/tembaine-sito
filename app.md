@@ -1,4 +1,5 @@
 ---
+ref: app
 layout: rich
 title: Area iscritti e app
 intro: "Fino alla partenza segui tutto dalla tua area iscritti. In Tunisia il tuo riferimento è Ride with GPS, l'app gratuita che funziona anche senza rete."

@@ -1,4 +1,5 @@
 ---
+ref: noleggio
 layout: rich
 title: Noleggio e accompagnatori
 intro: "Vieni senza la tua e-bike? La trovi pronta in Tunisia. Vuoi portare qualcuno che non pedala? Segue la carovana in jeep e vive il rally con te."

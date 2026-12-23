@@ -1,4 +1,5 @@
 ---
+ref: edizioni
 layout: rich
 title: Edizioni e media
 intro: "Da cinquanta pionieri a una carovana di centocinquanta persone: tre edizioni nel sud della Tunisia, raccontate dai rider e dalla TV nazionale."
