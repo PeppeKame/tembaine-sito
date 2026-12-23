@@ -12,9 +12,9 @@ it:
   exp_alt: Un gruppo di rider pedala insieme davanti alle dune
   exp_sub: Il rally senza cronometro
   exp:
-    - Stesso percorso della Race, senza cronometro
-    - Roadbook più traccia GPX
-    - Quando è possibile, un passaggio fino all'arrivo per accorciare la tappa
+    - Chilometraggio ridotto del 35% circa rispetto alla Race
+    - "Roadbook più traccia GPX: si pedala in gruppo, con una guida e senza cronometro"
+    - Pick-up e jeep in appoggio
     - Se una tappa ti ispira, la corri in modalità Race
     - Assistenza meccanica a fine tappa
 en:
@@ -30,9 +30,9 @@ en:
   exp_alt: A group of riders pedalling together in front of the dunes
   exp_sub: The rally without the clock
   exp:
-    - Same route as the Race, without the clock
-    - Roadbook plus GPX track
-    - When possible, a lift to the finish to shorten the stage
+    - About 35% fewer kilometres than the Race
+    - "Roadbook plus GPX track: you ride in a group, with a guide and no clock"
+    - Pick-up trucks and jeeps in support
     - If a stage inspires you, ride it in Race mode
     - Mechanical support at the end of each stage
 es:
@@ -48,8 +48,8 @@ es:
   exp_alt: Un grupo de riders pedalea junto frente a las dunas
   exp_sub: El rally sin cronómetro
   exp:
-    - El mismo recorrido de la Race, sin cronómetro
-    - Roadbook más track GPX
-    - Cuando es posible, un vehículo hasta la llegada para acortar la etapa
+    - Kilometraje reducido en torno a un 35% respecto a la Race
+    - "Roadbook más track GPX: se pedalea en grupo, con un guía y sin cronómetro"
+    - Pick-up y jeeps de apoyo
     - Si una etapa te inspira, la corres en modo Race
     - Asistencia mecánica al final de cada etapa

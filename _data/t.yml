@@ -71,7 +71,7 @@ it:
   # Edizione 2027: date confermate (23/12/2026), tappe ancora in definizione
   ed_small: Edizione 2027
   ed_stato: 14–21 novembre
-  ed_p: "Le date sono confermate: si parte domenica 14 novembre 2027 e si rientra domenica 21. Tappe e percorso 2027 li pubblichiamo a breve: qui sotto trovi com'è andata nel 2026. Lascia la tua email e ti avvisiamo appena escono."
+  ed_p: "Date confermate: da domenica 14 a domenica 21 novembre 2027. <strong>Tappe, chilometri e programma che trovi qui sono quelli dell'edizione 2026: aggiorniamo tutto dopo la ricognizione 2027.</strong> Lascia la tua email e ti avvisiamo appena escono."
   avvisami: Avvisami
   # Piè di pagina
   footer_p: Il rally in e-bike nel Sahara tunisino. Sei tappe, una carovana, una settimana che resta.
@@ -170,7 +170,7 @@ en:
   banda_p: Stages, a typical day, navigation, bikes, documents and how to prepare. In English, Italian and Spanish.
   ed_small: 2027 edition
   ed_stato: 14–21 November
-  ed_p: "The dates are confirmed: we set off on Sunday 14 November 2027 and fly home on Sunday 21. The 2027 stages and route will be published soon: below you can see how 2026 went. Leave your email and we'll let you know as soon as they are out."
+  ed_p: "Dates confirmed: from Sunday 14 to Sunday 21 November 2027. <strong>The stages, distances and programme shown here are from the 2026 edition: we will update everything after the 2027 reconnaissance.</strong> Leave your email and we'll let you know as soon as they are out."
   avvisami: Keep me posted
   footer_p: The e-bike rally in the Tunisian Sahara. Six stages, one caravan, a week that stays with you.
   organizzazione: Organisation
@@ -266,7 +266,7 @@ es:
   banda_p: Etapas, un día tipo, navegación, bicis, documentos y cómo prepararse. En español, italiano e inglés.
   ed_small: Edición 2027
   ed_stato: 14–21 de noviembre
-  ed_p: "Las fechas están confirmadas: salimos el domingo 14 de noviembre de 2027 y volvemos el domingo 21. Las etapas y el recorrido de 2027 los publicaremos pronto: aquí abajo ves cómo fue 2026. Déjanos tu email y te avisamos en cuanto salgan."
+  ed_p: "Fechas confirmadas: del domingo 14 al domingo 21 de noviembre de 2027. <strong>Las etapas, los kilómetros y el programa que ves aquí son los de la edición 2026: lo actualizaremos todo después del reconocimiento de 2027.</strong> Déjanos tu email y te avisamos en cuanto salgan."
   avvisami: Avísame
   footer_p: El rally en e-bike por el Sáhara tunecino. Seis etapas, una caravana, una semana que se queda contigo.
   organizzazione: Organización
