@@ -17,7 +17,7 @@
       <nav aria-label="{{ gruppo.titolo }}">
         <h4>{{ gruppo.titolo }}</h4>
         {% for voce in gruppo.voci %}<a href="{{ voce.url | relative_url }}">{{ voce.titolo }}</a>{% endfor %}
-        {% if forloop.index == 2 %}<a href="{{ t.guida_url | relative_url }}">{{ t.guida_gratuita }}</a>{% if L == 'it' %}<a href="{{ '/app/' | relative_url }}">Area iscritti e app</a><a href="{{ '/ambassador/' | relative_url }}">Diventa ambassador</a>{% endif %}{% endif %}
+        {% if forloop.index == 2 %}<a href="{{ t.guida_url | relative_url }}">{{ t.guida_gratuita }}</a>{% if L == 'it' %}<a href="{{ '/app/' | relative_url }}">Area iscritti e app</a><a href="{{ '/ambassador/' | relative_url }}">Diventa ambassador</a>{% elsif L == 'en' %}<a href="{{ '/en/ambassador/' | relative_url }}">Become an ambassador</a>{% elsif L == 'es' %}<a href="{{ '/es/ambassador/' | relative_url }}">Hazte ambassador</a>{% endif %}{% endif %}
       </nav>
       {% endif %}{% endfor %}
       <nav aria-label="{{ t.organizzazione }}">

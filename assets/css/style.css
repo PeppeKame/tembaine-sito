@@ -1099,6 +1099,7 @@ html.nav-lock{overflow:hidden}
 .lm2-hero .form-guida{grid-template-columns:1fr 1fr;gap:14px 16px;padding:24px;color:var(--ink);max-width:620px;border:0}
 .lm2-hero .form-guida h2{font-size:26px;margin:0}
 .lm2-hero .form-guida .check,.lm2-hero .form-guida .btn{grid-column:1/-1}
+.lm2-hero .form-guida .field{min-width:0}.lm2-hero .form-guida .field input,.lm2-hero .form-guida .field select{width:100%;min-width:0;box-sizing:border-box}
 .lm2-hero-photo{margin:0;position:relative;overflow:hidden}
 .lm2-hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 40%}
 .lm2-count{background:var(--orange);color:var(--ink)}

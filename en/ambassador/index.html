@@ -1,0 +1,122 @@
+---
+ref: ambassador
+layout: landing
+landing: true
+lang: en
+permalink: /en/ambassador/
+cta_href: "#candidati"
+cta_testo: Apply
+title: Become a Tembaine Desert Rally ambassador
+description: "Bring your community to the Sahara: the Tembaine Desert Rally 2027 ambassador programme for riders, coaches, clubs and creators. Discounts for your friends and for you."
+---
+{% comment %}
+  Versione EN della pagina ambassador (23/12/2026). Stesso modulo e stesse liste dell'italiano (59 + 47), LINGUA = EN.
+  I valori di "profilo" restano in italiano: si traducono solo le etichette.
+{% endcomment %}
+{% assign ev = site.data.evento %}{% assign t = site.data.t.en %}
+<section class="lm2-hero">
+  <div class="lm2-hero-text">
+    <p class="kicker">Ambassador programme · Tembaine 2027</p>
+    <h1>Bring your community to the desert</h1>
+    <p class="lead">Do you ride, coach a group, run a club or share your cycling with people who follow you? Become a Tembaine ambassador: you get a kit to share and, once registration opens, a code that saves your friends money and brings your own fee down.</p>
+    <div id="candidati">
+      <form class="form-guida js-modulo" data-form="ambassador" data-lingua="en" data-pdf="{{ '/en/ambassador/thank-you/' | relative_url }}" method="post" action="{{ site.form_endpoint }}" novalidate>
+        <h2>Become an ambassador</h2>
+        <div class="field"><label for="am-nome">{{ t.f_nome }}</label><input id="am-nome" name="nome" type="text" autocomplete="given-name" required></div>
+        <div class="field"><label for="am-cognome">Last name</label><input id="am-cognome" name="cognome" type="text" autocomplete="family-name" required></div>
+        <div class="field"><label for="am-email">{{ t.f_email }}</label><input id="am-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="am-tel">Phone (WhatsApp)</label><input id="am-tel" name="telefono" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="am-profilo">Who you are</label>
+          <select id="am-profilo" name="profilo" required><option value="" disabled selected>{{ t.f_scegli }}</option><option value="Rider">Rider</option><option value="Allenatore">Coach or trainer</option><option value="Club">Club, association or group</option><option value="Negozio">Bike shop</option><option value="Creator">Creator or journalist</option></select></div>
+        <div class="field"><label for="am-social">Your social profile</label><input id="am-social" name="social" type="text" placeholder="@name on Instagram, Facebook or Strava"></div>
+        <div class="field"><label for="am-comm">Your community</label><input id="am-comm" name="community" type="text" placeholder="Club, city, number of people"></div>
+        <div class="field"><label for="am-brand">Your brand <small>(optional)</small></label><input id="am-brand" name="brand" type="text" placeholder="The brand you represent or work with"></div>
+        <div class="hp" aria-hidden="true"><label for="am-website">Website</label><input id="am-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <label class="check"><input type="checkbox" name="gia_partecipato" value="1"> I've already taken part in Tembaine</label>
+        <label class="check"><input type="checkbox" name="consenso" value="1" required> I agree to receive emails about the ambassador programme and Tembaine (required, unsubscribe any time). <a href="{{ t.privacy_url | relative_url }}">{{ t.f_privacy }}</a></label>
+        <button class="btn btn-dark" type="submit" data-attendi="{{ t.f_attendi }}"><span class="ic ic-megaphone" aria-hidden="true"></span>I want to be an ambassador</button>
+        <p class="form-msg" role="alert" hidden data-errore="{{ t.f_errore }}" data-errore-email="{{ t.f_errore_email }}" data-errore-consenso="Please tick the consent box to join the programme."></p>
+      </form>
+    </div>
+  </div>
+  <figure class="lm2-hero-photo"><img src="{{ '/assets/img/salita-ombra.jpg' | relative_url }}" alt="A rider climbs a dune, his shadow cast on the sand"></figure>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap">
+    <div class="lm2-head">
+      <p class="kicker">How it works</p>
+      <h2>Three steps, no contract</h2>
+    </div>
+    <div class="lm2-cards">
+      <article><span class="ic ic-package" aria-hidden="true"></span><b>01</b><h3>Get the kit</h3><p>As soon as you leave your details you can download the “Follow me to Tembaine” poster as a PDF. Send us a photo of you on your bike and we'll make a version with your face on it.</p></article>
+      <article><span class="ic ic-megaphone" aria-hidden="true"></span><b>02</b><h3>Share the guide</h3><p>Point your community to the free guide, with a link that tells us they came through an ambassador. Anyone who downloads it stays up to date and is ready when registration opens.</p></article>
+      <article><span class="ic ic-ticket" aria-hidden="true"></span><b>03</b><h3>Use your code</h3><p>From {{ ev.apertura_en }} you have a personal code. Anyone who registers with it gets €100 off, and you build up a discount on your own fee.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap amb-scala">
+    <div>
+      <p class="kicker">More friends, lower fee</p>
+      <h2>Your discount grows with the caravan</h2>
+      <p>For every friend who registers with your code and pays the deposit, you get a discount on your fee. Up to 3 friends it's €200 each, as for every participant. From the fourth friend the discount goes up and is recalculated for all of them: with four friends you get €250 for each of the four.</p>
+      <p class="amb-nota">The discount comes off the instalments still to pay, is personal and can't be converted into cash. You'll find how it works in the welcome email, as soon as you apply.</p>
+    </div>
+    <table class="amb-tab">
+      <thead><tr><th>Friends registered</th><th>Discount per friend</th><th>Your discount</th></tr></thead>
+      <tbody>
+        <tr><td>1-3</td><td>€200</td><td>€200–600</td></tr>
+        <tr><td>4</td><td>€250</td><td>€1,000</td></tr>
+        <tr><td>5-9</td><td>€300</td><td>€1,500–2,700</td></tr>
+        <tr class="amb-top"><td>10 or more</td><td>–</td><td>Free place</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap media-split">
+    <figure><img src="{{ '/assets/img/briefing-rider.jpg' | relative_url }}" alt="A group of riders listens to the briefing before the stage" loading="lazy"></figure>
+    <div>
+      <p class="kicker">For coaches and clubs</p>
+      <h2>The desert as your goal for the season</h2>
+      <p>If you coach a group, Tembaine can be what your team works towards. Build a training plan for the desert with your riders, and set off together.</p>
+      <ul class="lm2-points">
+        <li><span class="ic ic-route" aria-hidden="true"></span><div><strong>A clear goal</strong>Six stages in the Tunisian Sahara: a reason for all those months of long rides, sand and battery management.</div></li>
+        <li><span class="ic ic-compass" aria-hidden="true"></span><div><strong>The basics from our staff</strong>The stage profiles, how to read a roadbook and the training plan from the guide, to adapt to your group.</div></li>
+        <li><span class="ic ic-users-round" aria-hidden="true"></span><div><strong>A team in the caravan</strong>Everyone in your group gets €100 off with your code, and you build up your own discount for each person you bring.</div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap media-split rev amb-kit">
+    <div>
+      <p class="kicker">The kit</p>
+      <h2>Follow me to Tembaine</h2>
+      <p>A single page made for social media, the club's WhatsApp group or the shop window. It tells the people who follow you that you'll be there, and takes them to the free guide with a button and a QR code.</p>
+      <p>You get it as soon as you apply. We'll make the version with your photo for you.</p>
+      <a class="btn btn-dark" href="#candidati"><span class="ic ic-megaphone" aria-hidden="true"></span>Become an ambassador</a>
+    </div>
+    <figure><img src="{{ '/assets/img/ambassador/follow-me-to-tembaine-a4.jpg' | relative_url }}" alt="The Follow me to Tembaine poster: a rider on the dunes, the button to download the guide and the QR code" loading="lazy" width="909" height="1287"></figure>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap lm2-faq">
+    <div class="lm2-faq-head">
+      <p class="kicker">Questions</p>
+      <h2>Before you apply</h2>
+      <p>Got another question? <a href="{{ '/en/contact/' | relative_url }}">Write to us</a>.</p>
+    </div>
+    <div class="faq-group">
+      <details open><summary>Who can become an ambassador?</summary><div><p>Anyone with a community that rides: past participants, riders, coaches, clubs, shops and creators. You don't need thousands of followers: what counts is that the people who follow you trust you.</p></div></details>
+      <details><summary>Do I have to register for the rally?</summary><div><p>To get the discount on your fee, yes, because it comes off your instalments. If you're not riding but want to bring your group, write to us: there's a separate agreement for clubs, shops and agencies.</p></div></details>
+      <details><summary>When do I get my code?</summary><div><p>When registration opens, on {{ ev.apertura_en }}. Until then, share the free guide with the link in your kit: anyone who downloads it is told when registration opens.</p></div></details>
+      <details><summary>Can the discount be converted into cash?</summary><div><p>No. It's a personal discount on your registration and can't be transferred. It only reduces the instalments still to pay: what you've already paid isn't refunded.</p></div></details>
+    </div>
+  </div>
+</section>

@@ -34,12 +34,13 @@ layout: default
       </div>
     </div>
     {% elsif page.tipo == 'ambassador' %}
+    {% assign kit = '/assets/pdf/tembaine-2027-ambassador-kit-' | append: L | append: '.pdf' %}{% assign loc = 'seguimi-al-tembaine' %}{% if L == 'en' %}{% assign loc = 'follow-me-to-tembaine' %}{% elsif L == 'es' %}{% assign loc = 'sigueme-al-tembaine' %}{% endif %}
     <div class="ty-card">
-      <a class="ty-cover" href="{{ '/assets/pdf/tembaine-2027-ambassador-kit-it.pdf' | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/ambassador/seguimi-al-tembaine-a4.jpg' | relative_url }}" alt="{{ g.card_h }}" width="420" height="594"></a>
+      <a class="ty-cover" href="{{ kit | relative_url }}" target="_blank" rel="noopener"><img src="{{ '/assets/img/ambassador/' | append: loc | append: '-a4.jpg' | relative_url }}" alt="{{ g.card_h }}" width="420" height="594"></a>
       <div class="ty-card-text">
         <p class="kicker">{{ g.card_meta }}</p>
         <h2>{{ g.card_h }}</h2>
-        <a class="btn btn-sun ty-dl" href="{{ '/assets/pdf/tembaine-2027-ambassador-kit-it.pdf' | relative_url }}" target="_blank" rel="noopener"><span class="ic ic-download" aria-hidden="true"></span>{{ g.card_btn }}</a>
+        <a class="btn btn-sun ty-dl" href="{{ kit | relative_url }}" target="_blank" rel="noopener"><span class="ic ic-download" aria-hidden="true"></span>{{ g.card_btn }}</a>
         <p class="ty-note"><span class="ic ic-mail" aria-hidden="true"></span>{{ g.card_note }}</p>
       </div>
     </div>

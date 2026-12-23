@@ -111,6 +111,25 @@ en:
         p: "Stages, a typical day, roadbook, bikes and packing list: 23 free pages to decide knowing what lies ahead."
         link: guida
         link_t: Download the guide
+  ambassador:
+    title: You're on the team
+    kicker: Application received
+    intro: "Thank you. We've sent you a welcome email with the kit and how the programme works. You can also download it right here."
+    card_h: "Follow me to Tembaine"
+    card_meta: Your kit · PDF
+    card_btn: Download the poster (PDF)
+    card_note: "Can't see the email? Check your Promotions tab or spam folder and move the message to your main inbox: your personal code will land there too."
+    passi_h: What next
+    passi:
+      - icona: megaphone
+        h: Share the poster
+        p: "On social media, in the club group or in the shop. The button and QR code lead to the free guide, with a link that tells us people came through an ambassador."
+      - icona: user
+        h: Send us a photo
+        p: "Reply to the welcome email with a photo of you on your bike, upright and well lit: we'll make the poster with your face on it."
+      - icona: ticket
+        h: On 22 February, your code
+        p: "When registration opens you get your personal code: €100 off for your friends, and a growing discount on your own fee."
 es:
   guida:
     title: La guía ya es tuya
@@ -156,3 +175,22 @@ es:
         p: "Etapas, un día tipo, roadbook, bicis y lista de equipaje: 23 páginas gratuitas para decidir sabiendo lo que te espera."
         link: guida
         link_t: Descarga la guía
+  ambassador:
+    title: Ya eres del equipo
+    kicker: Solicitud recibida
+    intro: "Gracias. Te hemos enviado un email de bienvenida con el kit y cómo funciona el programa. También puedes descargarlo desde aquí."
+    card_h: "Sígueme al Tembaine"
+    card_meta: Tu kit · PDF
+    card_btn: Descarga el cartel (PDF)
+    card_note: "¿No ves el email? Mira en Promociones o en spam y mueve el mensaje a la bandeja principal: ahí llegará también tu código personal."
+    passi_h: Y ahora
+    passi:
+      - icona: megaphone
+        h: Comparte el cartel
+        p: "En las redes, en el grupo del club o en la tienda. El botón y el código QR llevan a la guía gratuita, con un enlace que nos dice que llegan a través de un ambassador."
+      - icona: user
+        h: Mándanos una foto tuya
+        p: "Responde al email de bienvenida con una foto en bici, en vertical y bien iluminada: preparamos nosotros el cartel con tu cara."
+      - icona: ticket
+        h: El 22 de febrero, tu código
+        p: "Con la apertura de las inscripciones recibes tu código personal: 100 € de descuento para tus amigos y un descuento que crece en tu cuota."
