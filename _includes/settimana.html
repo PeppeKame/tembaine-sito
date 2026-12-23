@@ -4,7 +4,8 @@
 <section class="week" id="programma" aria-labelledby="week-h">
   <div class="wrap">
     <h2 id="week-h">La tua settimana, giorno per giorno</h2>
-    <p class="week-intro">Otto giorni dalla partenza dall'Italia al rientro: sei tappe nel sud della Tunisia, ogni sera un bivacco o un hotel, la carovana sempre con te. Nel 2027 si parte domenica 14 novembre e si rientra domenica 21. Qui sotto trovi il programma dell'edizione 2026 come riferimento: le tappe 2027 sono in definizione.</p>
+    <p class="week-intro">Otto giorni dalla partenza dall'Italia al rientro: sei tappe nel sud della Tunisia, ogni sera un bivacco o un hotel, la carovana sempre con te. Nel 2027 si parte domenica 14 novembre e si rientra domenica 21.</p>
+    <p class="ed-flag"><span class="ic ic-calendar-clock" aria-hidden="true"></span>Tappe e chilometri qui sotto sono quelli dell'edizione 2026: aggiorniamo tutto dopo la ricognizione 2027.</p>
     <ul class="week-tabs" role="tablist" style="--n:{{ ev.percorso.size | plus: 2 }}">
       <li><small>Prima del rally</small><button role="tab" id="wt-0" aria-controls="wp-0" aria-selected="true">01</button><span class="day">Arrivo</span></li>
       {% for t in ev.percorso %}<li class="gara"><small>{% if forloop.first %}Il rally · {{ ev.percorso.size }} tappe{% endif %}</small><button role="tab" id="wt-{{ forloop.index }}" aria-controls="wp-{{ forloop.index }}" aria-selected="false" tabindex="-1">0{{ forloop.index | plus: 1 }}</button><span class="day">Tappa {{ forloop.index }}</span></li>
