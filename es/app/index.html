@@ -1,0 +1,94 @@
+---
+layout: rich
+lang: es
+ref: app
+permalink: /es/app/
+title: Área de inscrito y app
+intro: "Hasta la salida lo sigues todo desde tu área de inscrito. En Túnez tu referencia es Ride with GPS, la app gratuita que funciona también sin conexión."
+description: Cómo funcionan el área de inscrito antes de la salida y la app Ride with GPS durante el Tembaine Desert Rally - documentos, pagos, programa, cómo descargar la app y activar el código de tu categoría.
+hero_img: /assets/img/app-hero.jpg
+hero_pos: center 98%
+---
+{% assign rwgps_ios = "https://apps.apple.com/app/ride-with-gps-bike-navigation/id893687399" %}
+{% assign rwgps_android = "https://play.google.com/store/apps/details?id=com.ridewithgps.mobile" %}
+<section class="section app-pre">
+  <div class="wrap">
+    <div class="app-head">
+      <div>
+        <p class="kicker">Antes de salir</p>
+        <h2>Tu área de inscrito</h2>
+        <p class="lead">Con la inscripción creas una cuenta. Desde ahí sigues todo lo que necesitas para llegar listo, en un solo sitio.</p>
+        {% if site.portale_attivo %}<a class="btn btn-dark app-cta" href="{{ site.portale_account | relative_url }}"><span class="ic ic-circle-user-round" aria-hidden="true"></span>Entra en el área de inscrito</a>{% endif %}
+      </div>
+      <div class="app-mock" aria-hidden="true">
+        <p class="app-mock-title">Tus documentos</p>
+        <div class="app-mock-row"><span class="ic ic-file-check"></span><div><b>Certificado médico</b><small>Ciclismo de competición · caduca el 30/06/2028</small></div><em class="st-ok">Aprobado</em></div>
+        <div class="app-mock-row"><span class="ic ic-id-card"></span><div><b>Pasaporte</b><small>N.º AB•••••12 · caduca el 12/03/2031</small></div><em class="st-wait">En revisión</em></div>
+        <div class="app-mock-row"><span class="ic ic-wallet"></span><div><b>Segundo plazo</b><small>Antes del 15 de septiembre</small></div><em class="st-todo">Pendiente</em></div>
+      </div>
+    </div>
+    <ul class="app-feats">
+      <li><span class="ic ic-user-round-cog" aria-hidden="true"></span><b>Tu inscripción</b>Categoría, bici propia o <a href="{{ '/es/alquiler-y-acompanantes/' | relative_url }}#noleggio">de alquiler</a>, <a href="{{ '/es/alquiler-y-acompanantes/' | relative_url }}#accompagnatori">acompañante</a>, tallas y contacto de emergencia, modificables hasta la fecha límite.</li>
+      <li><span class="ic ic-wallet" aria-hidden="true"></span><b>Los pagos</b>Depósito pagado, plazos y vencimientos, siempre bajo control.</li>
+      <li><span class="ic ic-file-check" aria-hidden="true"></span><b>Los documentos</b>Certificado médico y pasaporte: subes foto, número y caducidad, y ves el estado de la revisión del staff.</li>
+      <li><span class="ic ic-list-checks" aria-hidden="true"></span><b>Los pasos que marcar</b>Exención de responsabilidad firmada online, envío de bici y caja, eSIM.</li>
+      <li><span class="ic ic-calendar-check" aria-hidden="true"></span><b>El programa</b>Día a día, con la información de la organización.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-dark app-rwgps">
+  <div class="wrap media-split">
+    <figure><img src="{{ '/assets/img/app-navigazione.jpg' | relative_url }}" alt="Un rider pasa junto a un viejo cartel pintado a mano en el desierto, con las dunas detrás" loading="lazy"></figure>
+    <div>
+      <p class="kicker">Durante el rally</p>
+      <h2>En Túnez la referencia es Ride with GPS</h2>
+      <p>En el desierto el área de inscrito pasa a un segundo plano. Toda la información del rally está en la app <a href="https://ridewithgps.com/" target="_blank" rel="noopener">Ride with GPS</a>.</p>
+      <ul class="app-points">
+        <li><span class="ic ic-calendar-days" aria-hidden="true"></span><div><strong>El programa</strong>Cada día, con horarios y puntos de encuentro.</div></li>
+        <li><span class="ic ic-map-pinned" aria-hidden="true"></span><div><strong>Recorridos y mapas</strong>Con puntos de agua, avituallamientos y llegadas.</div></li>
+        <li><span class="ic ic-bell" aria-hidden="true"></span><div><strong>Avisos</strong>Cambios de programa siempre actualizados por el staff.</div></li>
+      </ul>
+      <p class="app-offline"><span class="ic ic-wifi-off" aria-hidden="true"></span><span><strong>Funciona también sin conexión.</strong> Una vez descargado, todo se queda en el teléfono, incluso en modo avión: es lo que hace falta en el desierto.</span></p>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="app-code"><span class="ic ic-qr-code" aria-hidden="true"></span><span>Cada categoría tiene su <strong>código</strong>, uno para la Race y otro para la Experience. Lo encuentras en tu área de inscrito unas semanas antes de la salida, junto con un QR para escanear.</span></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="app-dl-head">
+      <div>
+        <p class="kicker">Cómo se descarga</p>
+        <h2>Listo en cinco minutos</h2>
+        <p>Ride with GPS es gratuita: no hace falta la suscripción de pago. Necesitas un teléfono con iOS 16 o Android 9, o posteriores.</p>
+      </div>
+      <div class="app-stores">
+        <a class="store-btn" href="{{ rwgps_ios }}" target="_blank" rel="noopener"><span class="ic ic-apple" aria-hidden="true"></span><span><small>Descárgala en</small>App Store</span></a>
+        <a class="store-btn" href="{{ rwgps_android }}" target="_blank" rel="noopener"><span class="ic ic-play" aria-hidden="true"></span><span><small>Disponible en</small>Google Play</span></a>
+        <a class="store-btn store-btn-light" href="https://ridewithgps.com/" target="_blank" rel="noopener"><span class="ic ic-globe" aria-hidden="true"></span><span><small>Sitio web</small>ridewithgps.com</span></a>
+      </div>
+    </div>
+    <ol class="nol-steps app-steps">
+      <li><b>01</b><strong>Descarga la app</strong>Desde App Store o Google Play, con los botones de arriba.</li>
+      <li><b>02</b><strong>Abre el atajo</strong>Toca Más (More) y luego Abrir atajo (Open Shortcut). Si ya tienes una cuenta no hace falta cerrar sesión.</li>
+      <li><b>03</b><strong>Introduce el código</strong>El de tu categoría, o escanea el QR.</li>
+      <li><b>04</b><strong>Descárgalo todo en casa</strong>Toca Descargar (Download) con Wi-Fi: recorridos, mapas y guía se quedan en el teléfono.</li>
+      <li><b>05</b><strong>Cada noche</strong>Con conexión en el hotel o en el campamento, abre la app para ver las últimas actualizaciones.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="wrap media-split rev app-garmin">
+    <figure><img src="{{ '/assets/img/app-briefing.jpg' | relative_url }}" alt="Las e-bikes en el suelo sobre la arena mientras los riders escuchan el briefing antes de la salida" loading="lazy"></figure>
+    <div>
+      <p class="kicker">GPS de manillar</p>
+      <h2>¿Usas un Garmin o un Wahoo?</h2>
+      <p>También puedes cargar los recorridos en tu GPS. En la app abre el recorrido del día, toca los tres puntos y elige <strong>Exportar GPX</strong>, luego ábrelo con Garmin Connect o con la app de Wahoo y sincroniza el dispositivo. Con un Garmin también puedes usar la app <a href="https://apps.garmin.com/apps/773bf1d8-9f65-4e50-8517-e13ffd064d54" target="_blank" rel="noopener">Ride with GPS para Connect IQ</a>, que descarga los recorridos sin cables.</p>
+      <p class="app-offline app-offline-light"><span class="ic ic-battery-charging" aria-hidden="true"></span><span><strong>El teléfono sigue siendo la referencia</strong> para avisos y cambios de programa: mantenlo cargado, con un power bank en la mochila.</span></p>
+    </div>
+  </div>
+</section>
