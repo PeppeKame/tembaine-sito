@@ -3,7 +3,7 @@ layout: rich
 lang: en
 title: Tembaine Desert Rally
 kicker: The e-bike rally in the Tunisian Sahara
-intro: "Six stages, one caravan, a week that stays with you. The English site is being built: start here."
+intro: "14-21 November 2027. Six stages, one caravan, a week that stays with you. The English site is being built: start here."
 hero_img: /assets/img/carovana-dune.jpg
 hero_pos: center 70%
 no_cta: true

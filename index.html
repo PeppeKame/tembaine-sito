@@ -4,13 +4,14 @@ title: Rally in e-bike nel Sahara tunisino
 description: Una settimana in e-bike nel Sahara tunisino, sei tappe di rally e una carovana che diventa un gruppo. Torni a casa diverso.
 ---
 {% assign ev = site.data.evento %}
+{% include evento-jsonld.html %}
 <section class="hero">
   <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/img/hero-poster.jpg' | relative_url }}" aria-hidden="true">
     <source src="{{ '/assets/video/hero.mp4' | relative_url }}" type="video/mp4">
   </video>
   <div class="wrap">
     <h1>Sei tappe nel Sahara. Il traguardo è solo l'inizio.</h1>
-    <p class="lead">Una settimana in e-bike nel sud della Tunisia, tra canyon, laghi salati e dune. Restano la traccia, l'acqua, chi pedala accanto a te.</p>
+    <p class="lead">Dal 14 al 21 novembre 2027, una settimana in e-bike nel sud della Tunisia, tra canyon, laghi salati e dune. Restano la traccia, l'acqua, chi pedala accanto a te.</p>
     <div class="hero-actions">
       <a class="btn btn-sun" href="{{ site.portale_iscrizione | relative_url }}">Iscriviti al rally</a>
       <a class="btn btn-ghost" href="{{ '/guida/' | relative_url }}">Scarica la guida</a>

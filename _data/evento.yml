@@ -1,7 +1,18 @@
 # Dati dell'edizione 2027 in un solo posto. Cambiali qui e si aggiornano su tutto il sito.
-# [DATE] e [PERCORSO]: da aggiornare quando si decide con Alessandro.
+# [PERCORSO]: da aggiornare quando si decide con Alessandro. Date confermate il 23/12/2026.
 edizione: 2027
-date: "[DATE 2027]"
+# Date dell'edizione 2027: da domenica 14 (partenza dall'Italia) a domenica 21 novembre 2027 (rientro)
+date: "14-21 novembre 2027"
+date_it: "14-21 novembre 2027"
+date_en: "14-21 November 2027"
+date_es: "14-21 de noviembre de 2027"
+date_lunghe_it: "da domenica 14 a domenica 21 novembre 2027"
+date_lunghe_en: "from Sunday 14 to Sunday 21 November 2027"
+date_lunghe_es: "del domingo 14 al domingo 21 de noviembre de 2027"
+inizio_iso: "2027-11-14"
+fine_iso: "2027-11-21"
+# Un giorno per ogni scheda del programma: arrivo, sei tappe, rientro
+giorni: ["dom 14 nov", "lun 15 nov", "mar 16 nov", "mer 17 nov", "gio 18 nov", "ven 19 nov", "sab 20 nov", "dom 21 nov"]
 apertura_iscrizioni: "22 febbraio 2027"
 # La stessa data nelle tre lingue (testi del countdown)
 apertura_it: "22 febbraio 2027"

@@ -1,0 +1,29 @@
+{% comment %} Dati strutturati dell'evento (schema.org Event) per Google: date, luogo, offerta. Date da _data/evento.yml {% endcomment %}{% assign ev = site.data.evento %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SportsEvent",
+  "name": "Tembaine Desert Rally {{ ev.edizione }}",
+  "description": "Rally a tappe in e-bike nel Sahara tunisino: sei tappe nel sud della Tunisia, categorie Race ed Experience, {{ ev.posti }} posti a numero chiuso.",
+  "startDate": "{{ ev.inizio_iso }}",
+  "endDate": "{{ ev.fine_iso }}",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "sport": "E-bike rally",
+  "image": ["{{ '/assets/img/hero-poster.jpg' | absolute_url }}"],
+  "location": {
+    "@type": "Place",
+    "name": "Sud della Tunisia: Tozeur, Douz, Grand Erg Orientale",
+    "address": { "@type": "PostalAddress", "addressRegion": "Tozeur e Kebili", "addressCountry": "TN" }
+  },
+  "organizer": { "@type": "SportsOrganization", "name": "Tembaine Desert Rally", "url": "{{ '/' | absolute_url }}" },
+  "offers": {
+    "@type": "Offer",
+    "url": "{{ '/iscriviti/' | absolute_url }}",
+    "price": "2950",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/PreOrder",
+    "validFrom": "{{ ev.apertura_iso }}"
+  }
+}
+</script>

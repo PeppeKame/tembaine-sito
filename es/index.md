@@ -3,7 +3,7 @@ layout: rich
 lang: es
 title: Tembaine Desert Rally
 kicker: El rally en e-bike por el Sáhara tunecino
-intro: "Seis etapas, una caravana, una semana que se queda contigo. La web en español se está construyendo: empieza aquí."
+intro: "Del 14 al 21 de noviembre de 2027. Seis etapas, una caravana, una semana que se queda contigo. La web en español se está construyendo: empieza aquí."
 hero_img: /assets/img/carovana-dune.jpg
 hero_pos: center 70%
 no_cta: true

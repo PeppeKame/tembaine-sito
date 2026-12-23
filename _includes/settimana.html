@@ -4,24 +4,24 @@
 <section class="week" id="programma" aria-labelledby="week-h">
   <div class="wrap">
     <h2 id="week-h">La tua settimana, giorno per giorno</h2>
-    <p class="week-intro">Otto giorni dalla partenza dall'Italia al rientro: sei tappe nel sud della Tunisia, ogni sera un bivacco o un hotel, la carovana sempre con te. Qui sotto trovi il programma dell'edizione 2026 come riferimento: date e tappe 2027 sono in definizione.</p>
+    <p class="week-intro">Otto giorni dalla partenza dall'Italia al rientro: sei tappe nel sud della Tunisia, ogni sera un bivacco o un hotel, la carovana sempre con te. Si parte domenica 14 novembre 2027 e si rientra domenica 21. Qui sotto trovi le tappe dell'edizione 2026 come riferimento: quelle 2027 sono in definizione.</p>
     <ul class="week-tabs" role="tablist" style="--n:{{ ev.percorso.size | plus: 2 }}">
-      <li><small>Prima del rally</small><button role="tab" id="wt-0" aria-controls="wp-0" aria-selected="true">01</button><span class="day">Arrivo</span></li>
-      {% for t in ev.percorso %}<li class="gara"><small>{% if forloop.first %}Il rally · {{ ev.percorso.size }} tappe{% endif %}</small><button role="tab" id="wt-{{ forloop.index }}" aria-controls="wp-{{ forloop.index }}" aria-selected="false" tabindex="-1">0{{ forloop.index | plus: 1 }}</button><span class="day">Tappa {{ forloop.index }}</span></li>
-      {% endfor %}<li><small>Il ritorno</small><button role="tab" id="wt-{{ ev.percorso.size | plus: 1 }}" aria-controls="wp-{{ ev.percorso.size | plus: 1 }}" aria-selected="false" tabindex="-1">0{{ ev.percorso.size | plus: 2 }}</button><span class="day">Rientro</span></li>
+      <li><small>Prima del rally</small><button role="tab" id="wt-0" aria-controls="wp-0" aria-selected="true">01</button><span class="day">Arrivo</span>{% if ev.giorni %}<span class="day-date">{{ ev.giorni[0] }}</span>{% endif %}</li>
+      {% for t in ev.percorso %}<li class="gara"><small>{% if forloop.first %}Il rally · {{ ev.percorso.size }} tappe{% endif %}</small><button role="tab" id="wt-{{ forloop.index }}" aria-controls="wp-{{ forloop.index }}" aria-selected="false" tabindex="-1">0{{ forloop.index | plus: 1 }}</button><span class="day">Tappa {{ forloop.index }}</span>{% if ev.giorni %}<span class="day-date">{{ ev.giorni[forloop.index] }}</span>{% endif %}</li>
+      {% endfor %}<li><small>Il ritorno</small><button role="tab" id="wt-{{ ev.percorso.size | plus: 1 }}" aria-controls="wp-{{ ev.percorso.size | plus: 1 }}" aria-selected="false" tabindex="-1">0{{ ev.percorso.size | plus: 2 }}</button><span class="day">Rientro</span>{% if ev.giorni %}<span class="day-date">{{ ev.giorni.last }}</span>{% endif %}</li>
     </ul>
     <div class="week-panel" id="wp-0" role="tabpanel" aria-labelledby="wt-0">
       <figure><img src="{{ '/assets/img/' | append: foto[0] | append: '.jpg' | relative_url }}" alt="Una rider in e-bike vista dal finestrino di un fuoristrada dell'assistenza" loading="lazy"></figure>
-      <div><small>Prima del rally</small><h3>Benvenuto in Tunisia</h3><p>Volo da Roma, transfer all'hotel della partenza e prima sera con la carovana: ritiro del pettorale, la bici che esce dal suo cartone, il primo Bar Tembaine e il primo briefing.</p></div>
+      <div><small>Prima del rally{% if ev.giorni %} · {{ ev.giorni[0] }}{% endif %}</small><h3>Benvenuto in Tunisia</h3><p>Volo da Roma, transfer all'hotel della partenza e prima sera con la carovana: ritiro del pettorale, la bici che esce dal suo cartone, il primo Bar Tembaine e il primo briefing.</p></div>
     </div>
     {% for t in ev.percorso %}{% assign f = foto[forloop.index] %}
     <div class="week-panel" id="wp-{{ forloop.index }}" role="tabpanel" aria-labelledby="wt-{{ forloop.index }}" hidden>
       <figure><img src="{{ '/assets/img/' | append: f | append: '.jpg' | relative_url }}" alt="{% if forloop.first %}Il gruppo parte per la prima tappa, un uomo del posto alza il pollice{% else %}Rider in e-bike nel deserto tunisino durante una tappa{% endif %}" loading="lazy"></figure>
-      <div><small>Tappa {{ forloop.index }} di {{ ev.percorso.size }}</small><h3>{{ t.nome }}</h3><p>{{ t.breve | default: t.note }}</p><p class="km"><span><span class="ic ic-route" aria-hidden="true"></span>{{ t.km }} km</span></p></div>
+      <div><small>Tappa {{ forloop.index }} di {{ ev.percorso.size }}{% if ev.giorni %} · {{ ev.giorni[forloop.index] }}{% endif %}</small><h3>{{ t.nome }}</h3><p>{{ t.breve | default: t.note }}</p><p class="km"><span><span class="ic ic-route" aria-hidden="true"></span>{{ t.km }} km</span></p></div>
     </div>{% endfor %}
     <div class="week-panel" id="wp-{{ ev.percorso.size | plus: 1 }}" role="tabpanel" aria-labelledby="wt-{{ ev.percorso.size | plus: 1 }}" hidden>
       <figure><img src="{{ '/assets/img/' | append: foto[7] | append: '.jpg' | relative_url }}" alt="La carovana schierata tra le dune l'ultimo giorno" loading="lazy"></figure>
-      <div><small>Il ritorno</small><h3>Si torna a casa, diversi</h3><p>Premiazione, la bici di nuovo nel suo cartone e il volo verso l'Italia. Con le gambe stanche, il telefono pieno di sabbia e di foto, e un gruppo che non si scioglie più.</p></div>
+      <div><small>Il ritorno{% if ev.giorni %} · {{ ev.giorni.last }}{% endif %}</small><h3>Si torna a casa, diversi</h3><p>Premiazione, la bici di nuovo nel suo cartone e il volo verso l'Italia. Con le gambe stanche, il telefono pieno di sabbia e di foto, e un gruppo che non si scioglie più.</p></div>
     </div>
   </div>
 </section>
