@@ -15,7 +15,7 @@ bozza: true
 
 1.1 Il Tembaine Desert Rally è una gara a tappe di resistenza e orientamento in e-MTB che si svolge nel sud della Tunisia.
 
-1.2 L'edizione 2027 si svolge dal [DATA] al [DATA] e comprende 6 giornate di gara: un prologo e 5 tappe. Ogni tappa misura in media 70-80 km tra trasferimenti e prove speciali.
+1.2 L'edizione 2027 si svolge dal 14 al 21 novembre 2027 e comprende 6 giornate di gara: un prologo e 5 tappe. Ogni tappa misura in media 70-80 km tra trasferimenti e prove speciali.
 
 1.3 Organizza la S.S.D. Tembaine Desert Rally, Via della Muratella 1735, 00054 Fiumicino (RM), di seguito "l'organizzazione". La gara è diretta dalla Direzione Gara.
 

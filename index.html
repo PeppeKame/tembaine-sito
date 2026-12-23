@@ -1,17 +1,17 @@
 ---
 layout: default
 title: Rally in e-bike nel Sahara tunisino
-description: Una settimana in e-bike nel Sahara tunisino, sei tappe di rally e una carovana che diventa un gruppo. Torni a casa diverso.
+description: Dal 14 al 21 novembre 2027, una settimana in e-bike nel Sahara tunisino, sei tappe di rally e una carovana che diventa un gruppo. Torni a casa diverso.
 ---
 {% assign ev = site.data.evento %}
-{% include evento-jsonld.html %}
 <section class="hero">
   <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/img/hero-poster.jpg' | relative_url }}" aria-hidden="true">
     <source src="{{ '/assets/video/hero.mp4' | relative_url }}" type="video/mp4">
   </video>
   <div class="wrap">
+    <p class="kicker">{{ ev.date_it }} · Sud della Tunisia</p>
     <h1>Sei tappe nel Sahara. Il traguardo è solo l'inizio.</h1>
-    <p class="lead">Dal 14 al 21 novembre 2027, una settimana in e-bike nel sud della Tunisia, tra canyon, laghi salati e dune. Restano la traccia, l'acqua, chi pedala accanto a te.</p>
+    <p class="lead">Una settimana in e-bike nel sud della Tunisia, tra canyon, laghi salati e dune. Restano la traccia, l'acqua, chi pedala accanto a te.</p>
     <div class="hero-actions">
       <a class="btn btn-sun" href="{{ site.portale_iscrizione | relative_url }}">Iscriviti al rally</a>
       <a class="btn btn-ghost" href="{{ '/guida/' | relative_url }}">Scarica la guida</a>
@@ -33,6 +33,17 @@ description: Una settimana in e-bike nel Sahara tunisino, sei tappe di rally e u
 </section>
 
 {% include settimana.html %}
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SportsEvent","name":"Tembaine Desert Rally 2027",
+"description":"Rally a tappe in e-bike nel Sahara tunisino: sei tappe tra canyon, laghi salati e dune, categorie Race ed Experience, 150 posti.",
+"startDate":"{{ ev.inizio_iso }}","endDate":"{{ ev.fine_iso }}","eventStatus":"https://schema.org/EventScheduled",
+"eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","sport":"E-MTB",
+"location":{"@type":"Place","name":"Sud della Tunisia","address":{"@type":"PostalAddress","addressCountry":"TN"}},
+"image":["{{ '/assets/img/hero-poster.jpg' | absolute_url }}"],
+"organizer":{"@type":"Organization","name":"Tembaine Desert Rally","url":"{{ '/' | absolute_url }}"},
+"offers":{"@type":"Offer","url":"{{ '/iscriviti/' | absolute_url }}","price":"2950","priceCurrency":"EUR","validFrom":"{{ ev.apertura_iso }}","availability":"https://schema.org/PreOrder"}}
+</script>
 
 <section class="section journey" aria-labelledby="journey-h">
   <div class="wrap journey-grid">
