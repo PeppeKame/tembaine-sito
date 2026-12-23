@@ -1,4 +1,5 @@
 ---
+og_image: /assets/img/og/guida-hero.jpg
 ref: guida
 layout: landing
 landing: true
