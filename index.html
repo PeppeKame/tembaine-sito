@@ -6,6 +6,8 @@ description: Dal 14 al 21 novembre 2027, una settimana in e-bike nel Sahara tuni
 {% assign ev = site.data.evento %}
 <section class="hero">
   <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/img/hero-poster.jpg' | relative_url }}" aria-hidden="true">
+    {% comment %} Schermi grandi: Full HD leggero (8,9 MB). Telefoni e tablet: 1280x720 (3,4 MB). Se manca il file HD, il browser passa al secondo. {% endcomment %}
+    <source src="{{ '/assets/video/hero-hd.mp4' | relative_url }}" type="video/mp4" media="(min-width: 1100px)">
     <source src="{{ '/assets/video/hero.mp4' | relative_url }}" type="video/mp4">
   </video>
   <div class="wrap">
