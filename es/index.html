@@ -1,0 +1,94 @@
+---
+layout: default
+lang: es
+ref: home
+permalink: /es/
+title: Rally en e-bike por el Sáhara tunecino
+description: Del 14 al 21 de noviembre de 2027, una semana en e-bike por el Sáhara tunecino, seis etapas de rally y una caravana que se convierte en grupo. Vuelves a casa distinto.
+---
+{% assign ev = site.data.evento %}
+<section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/img/hero-poster.jpg' | relative_url }}" aria-hidden="true">
+    <source src="{{ '/assets/video/hero-hd.mp4' | relative_url }}" type="video/mp4" media="(min-width: 1100px)">
+    <source src="{{ '/assets/video/hero.mp4' | relative_url }}" type="video/mp4">
+  </video>
+  <div class="wrap">
+    <p class="kicker">{{ ev.date_es }} · Sur de Túnez</p>
+    <h1>Seis etapas en el Sáhara. La meta es solo el principio.</h1>
+    <p class="lead">Una semana en e-bike por el sur de Túnez, entre cañones, lagos salados y dunas. Quedan el track, el agua y quien pedalea a tu lado.</p>
+    <div class="hero-actions">
+      <a class="btn btn-sun" href="{{ '/es/inscripcion/' | relative_url }}">Inscríbete en el rally</a>
+      <a class="btn btn-ghost" href="{{ '/es/guia/' | relative_url }}">Descarga la guía</a>
+    </div>
+  </div>
+  <div class="hero-route">
+    <div class="wrap">
+      <p class="route-note"><span class="ic ic-calendar-clock" aria-hidden="true"></span>Etapas de la edición 2026 · lo actualizaremos todo después del reconocimiento de 2027</p>
+      <ol class="route-line" style="--n:{{ ev.percorso.size }}" aria-label="Las etapas de la edición 2026">
+        {% for t in ev.percorso %}<li><b>{{ t.km }} km</b><span>{{ t.nome_es | default: t.nome }}</span></li>{% endfor %}
+      </ol>
+      <div class="hero-facts">
+        <div><span class="ic ic-flag" aria-hidden="true"></span><div><b>{{ ev.tappe }} etapas</b>en el sur de Túnez</div></div>
+        <div><span class="ic ic-timer" aria-hidden="true"></span><div><b>Race o Experience</b>con o sin cronómetro</div></div>
+        <div><span class="ic ic-users" aria-hidden="true"></span><div><b>{{ ev.posti }} plazas</b>número cerrado</div></div>
+        <a class="cta-fact" href="#programma"><span class="ic ic-calendar" aria-hidden="true"></span><div><b>El programa</b>día a día</div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% include settimana.html %}
+
+<section class="section journey" aria-labelledby="journey-h">
+  <div class="wrap journey-grid">
+    <div class="journey-head">
+      <h2 id="journey-h">Donde acaban las certezas, empieza la aventura</h2>
+      <p>Se sale para un rally y se vuelve con algo más. Pasa en tres momentos, y casi todos los que han estado los cuentan en el mismo orden.</p>
+      <a class="btn btn-dark" href="{{ '/es/el-rally/' | relative_url }}">Cómo funciona el rally</a>
+    </div>
+    <ol class="journey-list">
+      <li>
+        <figure><img src="{{ '/assets/img/home-sfida.jpg' | relative_url }}" alt="Un rider caído en la arena blanda mientras otros empujan las bicis por la duna" loading="lazy"></figure>
+        <div><span class="journey-when">Durante las etapas</span><h3>El reto</h3><p>Arena, roadbook, etapas que se gestionan con la cabeza además de con las piernas. Llegas al final y descubres que puedes hacer más de lo que pensabas, aunque te hubieras subido a una e-bike pocas veces.</p></div>
+      </li>
+      <li>
+        <figure><img src="{{ '/assets/img/home-carovana.jpg' | relative_url }}" alt="El grupo de riders avanza junto por una pista de piedras y polvo" loading="lazy"></figure>
+        <div><span class="journey-when">Día tras día</span><h3>La caravana</h3><p>Se sale como desconocidos y se llega como grupo. Nos esperamos, nos ayudamos cuando la arena se pone dura y por la noche contamos la etapa en el campamento.</p></div>
+      </li>
+      <li>
+        <figure><img src="{{ '/assets/img/home-ritorno.jpg' | relative_url }}" alt="Un rider sonriente pasa bajo el arco de llegada del Tembaine Desert Rally" loading="lazy"></figure>
+        <div><span class="journey-when">En casa</span><h3>La vuelta</h3><p>Vuelves a casa con otra medida del esfuerzo, del tiempo y de las personas. El rally dura una semana; lo que te deja, se queda.</p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+{% include countdown-feature.html foto="/assets/img/panning.jpg" %}
+
+<figure class="photo-band">
+  <img src="{{ '/assets/img/home-libero.jpg' | relative_url }}" alt="Un rider solo cruza la inmensa extensión del chott" loading="lazy" style="object-position:center 72%">
+  <figcaption class="wrap">Let the desert set you free</figcaption>
+</figure>
+
+{% include testimonianze.html max="4" %}
+<section class="section section-alt">
+  <div class="wrap">
+    <h2>Elige cómo vivir el desierto</h2>
+    <p>El mismo desierto, la misma caravana, dos formas distintas de vivirlo.</p>
+    {% include categorie-cards.html compatte="si" %}
+    <p style="margin-top:22px"><a href="{{ '/es/categorias/' | relative_url }}">Compara las categorías y las cuotas</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Una cuenta, todo en un sitio</h2>
+    <ol class="steps">
+      <li><b>1. Crea tu cuenta</b>Una sola cuenta para el rally, la Road to Tembaine y las próximas ediciones. Puedes crearla antes de inscribirte.<a class="step-link" href="{{ site.portale_account | relative_url }}{% if site.portale_attivo %}#crea{% endif %}">Haz clic aquí para crear tu cuenta</a></li>
+      <li><b>2. Elige y reserva</b>Categoría, tu bici o una <a href="{{ '/es/alquiler-y-acompanantes/' | relative_url }}#noleggio">de alquiler</a>, un <a href="{{ '/es/alquiler-y-acompanantes/' | relative_url }}#accompagnatori">acompañante</a> si alguien viene contigo, señal de {{ ev.quote.acconto }}.</li>
+      <li><b>3. Sube los documentos</b>Certificado médico deportivo y pasaporte, una sola vez.</li>
+      <li><b>4. Prepárate</b>Hasta la salida lo sigues todo en tu área de inscritos. En Túnez la referencia es la app gratuita Ride with GPS, también sin cobertura. <a href="{{ '/es/app/' | relative_url }}">Cómo funciona</a></li>
+    </ol>
+  </div>
+</section>
+{% include cta-iscrizione.html %}
