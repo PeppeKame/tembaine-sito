@@ -1,0 +1,102 @@
+---
+layout: rich
+lang: en
+ref: faq
+permalink: /en/faq/
+hero_img: /assets/img/faq-hero.jpg
+hero_pos: center 30%
+title: Frequently asked questions
+kicker: FAQ
+intro: "Answers to the most common questions, grouped by topic. All the details are in the free guide."
+description: Frequently asked questions about the Tembaine Desert Rally - level, e-bike and battery, navigation, racing, travel, luggage, accommodation, safety, fees and refunds.
+---
+{% assign ev = site.data.evento %}
+<section class="section" style="padding-top:56px">
+  <div class="wrap narrow" style="max-width:960px">
+    <label class="faq-label" for="faq-q">Search for a question</label>
+    <input class="faq-search" id="faq-q" type="search" placeholder="For example: battery, luggage, refund" autocomplete="off">
+    <nav class="faq-tools" aria-label="Topics">
+      <a class="chip" href="#partecipare">Taking part</a>
+      <a class="chip" href="#ebike">E-bike and battery</a>
+      <a class="chip" href="#gara">Racing and navigation</a>
+      <a class="chip" href="#viaggio">Travel and luggage</a>
+      <a class="chip" href="#alloggi">Accommodation, food and water</a>
+      <a class="chip" href="#sicurezza">Safety</a>
+      <a class="chip" href="#iscrizione">Registration and payments</a>
+    </nav>
+    <p class="faq-empty" hidden>No questions found. Write to us: we answer everything.</p>
+
+    <div class="faq-group" id="partecipare">
+      <h2><span class="ic ic-heart-pulse" aria-hidden="true"></span>Taking part</h2>
+      <details><summary>Do I need to be an athlete to take part?</summary><div><p>No. You need a good base level of fitness and the will to spend several days in a row in the saddle. If you don't want the clock, there's the <a href="{{ '/en/categories/' | relative_url }}">Experience</a>: about 35% fewer kilometres than the Race, you ride as a group with a guide, with roadbook and GPX track, and pick-ups and jeeps in support.</p></div></details>
+      <details><summary>I'm not a cyclist: can I do it?</summary><div><p>Yes, with a good base level of fitness. In 2026 some riders had been on an e-bike only a couple of times before leaving, and they say they won an important personal challenge. People coming from other endurance sports, like triathlon and running, feel at home: here your head counts a lot.</p></div></details>
+      <details><summary>When is the 2027 edition?</summary><div><p>From Sunday 14 to Sunday 21 November 2027: on Sunday 14 you arrive in Tunisia, then six days of stages, and on Sunday 21 you travel home. Registration opens on 22 February 2027 at 12:00 (Italian time). We'll publish the 2027 stages and route soon: if you want to be the first to know, <a href="{{ '/en/guide/' | relative_url }}">download the guide</a> and we'll let you know.</p></div></details>
+      <details><summary>Can I come with someone who doesn't ride?</summary><div><p>Yes, with the <a href="{{ '/en/rental-and-companions/' | relative_url }}#accompagnatori">companion package</a>: they follow the caravan in the organisers' vehicles and share camp life with you.</p></div></details>
+      <details><summary>Do I need a support team?</summary><div><p>No. The organisers take care of logistics, and at the finish of every stage there are mechanics and massage therapists, included in the fee.</p></div></details>
+      <details><summary>Do we stay in the same place all week?</summary><div><p>No, the rally moves: the whole caravan travels across the desert and every evening meets where the stage ends.</p></div></details>
+    </div>
+
+    <div class="faq-group" id="ebike">
+      <h2><span class="ic ic-bike" aria-hidden="true"></span>E-bike and battery</h2>
+      <details><summary>What e-bike do I need?</summary><div><p>An e-MTB approved under the EN 15194 standard, with no changes to the motor or speed, and with original wheels and frame. Ideally full suspension, with tyres suited to sand. The full requirements are in the <a href="{{ '/regolamento/' | relative_url }}">rules</a> (in Italian for now).</p></div></details>
+      <details><summary>What battery do I need?</summary><div><p>In the Race the maximum is 900 Wh, including any approved range extender fixed to the frame; there is no compulsory minimum, but we recommend at least 750 Wh. In the Experience you need at least 620 Wh, with no maximum. Special stages are designed for a 750 Wh battery, the same as on the rental bikes. Then it's about managing it: motor off or on minimum on the flat, full assistance on sand and dunes. The Sand Factor announced every evening helps you plan.</p></div></details>
+      <details><summary>Can I bring a spare battery?</summary><div><p>No: you can't carry spare batteries in your backpack or change the battery during the special stage. What counts is how you manage the one on the bike.</p></div></details>
+      <details><summary>Can I change bike during the rally?</summary><div><p>No, you use one bike for the whole rally. You can repair it or replace parts to keep it in good shape.</p></div></details>
+      <details><summary>What if I don't want to bring my own bike?</summary><div><p>You can <a href="{{ '/en/rental-and-companions/' | relative_url }}#noleggio">rent</a> an e-MTB prepared for the desert, to be booked when you register. Numbers are limited.</p></div></details>
+      <details><summary>Where do I charge the battery?</summary><div><p>Every day, at the finish: from the mains in hotels, and in the camps from storage batteries fed by solar panels, with a generator for emergencies. Charging bikes and devices is included in the fee.</p></div></details>
+      <details><summary>Are there mechanics and spare parts along the stages?</summary><div><p>Not on the route: if you have a problem during the stage you sort it out yourself or with help from another rider, so bring essential tools and spares. At the finish you'll find the workshop with the mechanics.</p></div></details>
+    </div>
+
+    <div class="faq-group" id="gara">
+      <h2><span class="ic ic-route" aria-hidden="true"></span>Racing and navigation</h2>
+      <details><summary>How long are the stages?</summary><div><p>In 2026 they ranged from the 12 km prologue in Tamerza to the 80 km of the longest stage: you'll find each day's kilometres in the week's programme. We'll publish the 2027 distances after the reconnaissance. In the Experience the distance is about 35% shorter than in the Race.</p></div></details>
+      <details><summary>Is the route marked?</summary><div><p>No. In the Race navigation is part of the competition: you use the official digital roadbook, which guides you on the link sections and in the special stages, and you must pass through all the compulsory waypoints. In the Experience you also have the GPX track.</p></div></details>
+      <details><summary>How are the waypoints placed?</summary><div><p>They are chosen according to the features of each stage and written in the roadbook: you reach them by following the navigation notes. In the Race the GPS coordinates of the waypoints are not given.</p></div></details>
+      <details><summary>When do I find out the route?</summary><div><p>We announce the areas you'll cross before departure; the position of waypoints and refreshment points is given the evening before each stage, at the briefing.</p></div></details>
+      <details><summary>What is the Sand Factor?</summary><div><p>A 1 to 5 index of how much sand there is on the next stage, announced every evening at the briefing. More sand means more battery use.</p></div></details>
+      <details><summary>What if my battery runs out before the special stage?</summary><div><p>That's very unlikely: the link sections to the start of the special stage are on flat ground, at touring pace, almost always with the motor off. You use your range in the special stages.</p></div></details>
+      <details><summary>What time do stages start?</summary><div><p>Each start time is announced the evening before, at the briefing.</p></div></details>
+      <details><summary>Where do I find results and the next day's start time?</summary><div><p>At the end of the stage you get a notification from the timekeepers with your results and the next day's start time. Classifications are also posted at Race Control.</p></div></details>
+      <details><summary>What happens if I retire from a stage or finish outside the time limit?</summary><div><p>You are given the time of the last finisher plus a penalty, and you can start again the next day. The details are in the <a href="{{ '/regolamento/' | relative_url }}">rules</a> (in Italian for now).</p></div></details>
+      <details><summary>What if I retire from the rally?</summary><div><p>You keep travelling with the caravan in the organisers' vehicles and sharing group life, in hotels and camps. The bike is handed over to the staff. If you prefer to stay in a hotel until the end or go home, the costs are yours.</p></div></details>
+      <details><summary>Can another participant take my place?</summary><div><p>Not during the rally: anyone who can't continue cannot be replaced.</p></div></details>
+    </div>
+
+    <div class="faq-group" id="viaggio">
+      <h2><span class="ic ic-plane" aria-hidden="true"></span>Travel and luggage</h2>
+      <details><summary>How do I get to Tunisia?</summary><div><p>On the organisers' flight from Rome Fiumicino, included in the fee. You'll find the flight details in your participant area.</p></div></details>
+      <details><summary>How does my bike get to Tunisia?</summary><div><p>You pack it in a box and it leaves Italy together with your crate, before departure. You find it again in Tunisia, and on the way back it travels home with the crate.</p></div></details>
+      <details><summary>How much luggage can I bring?</summary><div><p>One crate and a small backpack. The crate is your suitcase: the organisers send it to you (if you've taken part before, you use your own) and it travels to Tunisia together with the bike. On the plane you only carry a small backpack with documents, medicines, phone and chargers: no other suitcases are allowed. Put your name on the crate, the backpack and every bag. <a href="{{ '/en/whats-included/' | relative_url }}">What's included</a></p></div></details>
+      <details><summary>How is luggage moved during the rally?</summary><div><p>In the organisers' vehicles, from stage to stage. Every morning you close your crate and hand it to the staff by the time announced: you find it at the finish.</p></div></details>
+      <details><summary>What documents do I need?</summary><div><p>A passport valid for at least 6 months after the end of the rally and a competitive-sport medical certificate for cycling valid until the last day. You upload them once in your account.</p></div></details>
+      <details><summary>Does my phone work? Can I stay in touch with home?</summary><div><p>There is coverage on most of the route, but not everywhere: for emergencies the staff carry satellite phones. We recommend a Tunisian eSIM to activate before you leave, with instructions in the participant area. Family and friends follow you live on the tracking app.</p></div></details>
+      <details><summary>Where do I find information during the rally?</summary><div><p>Until departure, in your participant area. In Tunisia, on the free Ride with GPS app: programme, routes, water points and notices, even offline. <a href="{{ '/en/app/' | relative_url }}">How it works</a></p></div></details>
+    </div>
+
+    <div class="faq-group" id="alloggi">
+      <h2><span class="ic ic-bed-double" aria-hidden="true"></span>Accommodation, food and water</h2>
+      <details><summary>What is the accommodation like?</summary><div><p>Hotels in the stage towns and desert camps, with a restaurant, toilets, showers and beds. The desert camps are the most evocative.</p></div></details>
+      <details><summary>Do I need to bring a tent?</summary><div><p>No, in the desert camps the organisers provide Berber-style tents.</p></div></details>
+      <details><summary>How many refreshment points are there in the special stages?</summary><div><p>Enough that nobody runs out of water or food, often at the waypoints. Their position is in the stage sheet.</p></div></details>
+      <details><summary>Do I need to bring my own food for the stages?</summary><div><p>If you have bars and gels you're used to, pack them in the crate (vacuum-packed and non-perishable). You'll find water and food at the start of every stage and at the refreshment points.</p></div></details>
+      <details><summary>Can I do laundry?</summary><div><p>Yes, in the hotels. Not in the desert camps.</p></div></details>
+    </div>
+
+    <div class="faq-group" id="sicurezza">
+      <h2><span class="ic ic-users" aria-hidden="true"></span>Safety</h2>
+      <details><summary>Who looks after me during the stages?</summary><div><p>Every rider has a satellite tracker, a doctor is present during and after every stage, and the organisers' cars and motorbikes follow the caravan, keeping an eye on anyone in difficulty. <a href="{{ '/en/safety/' | relative_url }}">Safety and support</a></p></div></details>
+      <details><summary>What happens in a sandstorm?</summary><div><p>There is a procedure with vehicles ready for recovery: in 2026 it was needed, and it worked.</p></div></details>
+      <details><summary>Do I need insurance?</summary><div><p>We recommend cancellation insurance and travel health insurance.</p></div></details>
+    </div>
+
+    <div class="faq-group" id="iscrizione">
+      <h2><span class="ic ic-bed-double" aria-hidden="true"></span>Registration and payments</h2>
+      <details><summary>What does the fee include?</summary><div><p>Flight from Rome, transfers, accommodation, breakfast and dinner, refreshment points, medical and mechanical support, charging, transport of the crate and bike, official jersey. The full list is in <a href="{{ '/en/whats-included/' | relative_url }}">What's included</a>.</p></div></details>
+      <details><summary>When does registration open?</summary><div><p>On 22 February 2027 at 12:00 (Italian time), and it stays open until {{ ev.chiusura_en }}. There are {{ ev.posti }} places: if they run out earlier, a waiting list opens.</p></div></details>
+      <details><summary>How do I pay?</summary><div><p>With a €500 deposit when you register, then 50% by 15 April and the balance by 15 September. You pay by credit or debit card through Stripe (Apple Pay and Google Pay too), directly in the portal.</p></div></details>
+      <details><summary>Can I bring friends?</summary><div><p>Yes. When you pay the deposit, you'll find a personal code in your participant area. Every friend who registers with your code gets €100 off, and you get €200 off your fee once they've paid their deposit, up to a maximum of 3 friends. The discount comes off the instalments still to pay and can't be converted into cash. If you want to bring more, <a href="{{ '/ambassador/' | relative_url }}">become an ambassador</a> (in Italian for now).</p></div></details>
+      <details><summary>What if I can no longer go?</summary><div><p>The deposit paid at registration is non-refundable, because it covers the bookings we make for you straight away. For the rest of the fee, the rules on the <a href="{{ '/rimborsi/' | relative_url }}">Refunds and cancellations</a> page apply (in Italian for now): the earlier you cancel, the more you get back, and you can also transfer your place. We recommend travel cancellation insurance.</p></div></details>
+    </div>
+    <p style="margin-top:40px">Didn't find the answer? <a href="{{ '/en/contact/' | relative_url }}">Write to us</a>.</p>
+  </div>
+</section>
