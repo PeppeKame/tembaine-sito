@@ -944,7 +944,7 @@ html.nav-lock{overflow:hidden}
   .site-header .main-nav .nav-group{margin-bottom:8px}
   .site-header .main-nav .nav-top:not(a){pointer-events:none;padding:16px 0 10px;border-radius:0;font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--orange)}
   .site-header .main-nav .nav-top:not(a) .ic{display:none}
-  .site-header .main-nav .nav-drop{position:static;width:auto;opacity:1;visibility:visible;transform:none;background:none;box-shadow:none;padding:0;border-radius:0}
+  .site-header .main-nav .nav-drop{position:static;width:auto;opacity:1;visibility:inherit;transform:none;background:none;box-shadow:none;padding:0;border-radius:0}
   .urgency{font-size:13px}.urgency-row{padding-top:6px;padding-bottom:6px}.urgency .urgency-link{display:none}
   .site-header .main-nav .nav-drop a{color:var(--sand);padding:12px 0;border-radius:0;border-top:1px solid rgba(243,235,221,.1)}
   .site-header .main-nav .nav-drop a:hover{background:none;color:var(--sun)}
