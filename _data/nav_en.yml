@@ -1,4 +1,4 @@
-# English menu. Legal pages and the rules are still in Italian (marked "in Italian").
+# English menu.
 gruppi:
   - titolo: The rally
     voci:
@@ -26,8 +26,8 @@ gruppi:
         url: /en/rental-and-companions/
         testo: E-bike rental and non-riding companions
       - titolo: Rules
-        url: /regolamento/
-        testo: From e-bikes to penalties (in Italian for now)
+        url: /en/rules/
+        testo: From e-bikes to penalties
       - titolo: FAQ
         url: /en/faq/
         testo: Level, battery, navigation, travel
@@ -42,9 +42,9 @@ org:
     url: /en/app/
   - titolo: Press area
     url: /en/press/
-  - titolo: Terms of sale (in Italian)
-    url: /condizioni-di-vendita/
-  - titolo: Refunds and cancellations (in Italian)
-    url: /rimborsi/
-  - titolo: Privacy and cookies (in Italian)
-    url: /privacy/
+  - titolo: Terms of sale
+    url: /en/terms-of-sale/
+  - titolo: Refunds and cancellations
+    url: /en/refunds/
+  - titolo: Privacy and cookies
+    url: /en/privacy/

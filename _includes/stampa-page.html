@@ -3,7 +3,7 @@
   PDF del comunicato e ZIP del press kit si rigenerano con tools/press_kit.py.
 {% endcomment %}
 {% assign L = page.lang | default: 'it' %}{% assign s = site.data.stampa[L] %}
-<section class="section pk-top">
+<section class="section pk-top" id="press-kit">
   <div class="wrap pk-top-grid">
     <div class="pk-dl">
       <p class="kicker">{{ s.zip_meta }}</p>

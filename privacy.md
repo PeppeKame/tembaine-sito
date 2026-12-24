@@ -1,4 +1,5 @@
 ---
+ref: privacy
 title: Privacy
 kicker: Note legali
 intro: "Informativa sul trattamento dei dati personali."

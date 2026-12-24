@@ -1,4 +1,4 @@
-# Menú en español. Las páginas legales y el reglamento siguen en italiano (marcadas "en italiano").
+# Menú en español.
 gruppi:
   - titolo: El rally
     voci:
@@ -26,8 +26,8 @@ gruppi:
         url: /es/alquiler-y-acompanantes/
         testo: E-bike de alquiler y quien viene sin pedalear
       - titolo: Reglamento
-        url: /regolamento/
-        testo: De las e-bikes a las penalizaciones (por ahora en italiano)
+        url: /es/reglamento/
+        testo: De las e-bikes a las penalizaciones
       - titolo: Preguntas frecuentes
         url: /es/preguntas-frecuentes/
         testo: Nivel, batería, navegación, viaje
@@ -42,9 +42,9 @@ org:
     url: /es/app/
   - titolo: Área de prensa
     url: /es/prensa/
-  - titolo: Condiciones de venta (en italiano)
-    url: /condizioni-di-vendita/
-  - titolo: Reembolsos y cancelaciones (en italiano)
-    url: /rimborsi/
-  - titolo: Privacidad y cookies (en italiano)
-    url: /privacy/
+  - titolo: Condiciones de venta
+    url: /es/condiciones-de-venta/
+  - titolo: Reembolsos y cancelaciones
+    url: /es/reembolsos/
+  - titolo: Privacidad y cookies
+    url: /es/privacidad/

@@ -1,4 +1,5 @@
 ---
+ref: condizioni
 title: Condizioni di vendita
 kicker: Note legali
 intro: "Le condizioni generali che valgono quando ti iscrivi al Tembaine Desert Rally e acquisti i servizi collegati."

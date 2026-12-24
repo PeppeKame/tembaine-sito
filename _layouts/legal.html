@@ -1,25 +1,25 @@
 ---
 layout: default
 ---
-<section class="page-hero legal-hero{% if page.hero_img %} has-img hero-compact{% endif %}"{% if page.hero_img %} style="background-image:url('{{ page.hero_img | relative_url }}'){% if page.hero_pos %};background-position:{{ page.hero_pos }}{% endif %}"{% endif %}>
+{% assign lg = page.lang | default: 'it' %}{% assign t = site.data.t[lg] %}<section class="page-hero legal-hero{% if page.hero_img %} has-img hero-compact{% endif %}"{% if page.hero_img %} style="background-image:url('{{ page.hero_img | relative_url }}'){% if page.hero_pos %};background-position:{{ page.hero_pos }}{% endif %}"{% endif %}>
   <div class="wrap">
     {% if page.kicker %}<p class="kicker">{{ page.kicker }}</p>{% endif %}
     <h1>{{ page.title }}</h1>
     {% if page.intro %}<p class="lead">{{ page.intro }}</p>{% endif %}
     {% assign in_bozza = false %}{% if page.bozza and site.mostra_bozze != true %}{% assign in_bozza = true %}{% endif %}
-    {% unless in_bozza %}{% if page.aggiornato %}<p class="legal-meta"><span class="ic ic-calendar" aria-hidden="true"></span> Ultimo aggiornamento: {{ page.aggiornato }}</p>{% endif %}{% endunless %}
+    {% unless in_bozza %}{% if page.aggiornato %}<p class="legal-meta"><span class="ic ic-calendar" aria-hidden="true"></span> {{ t.legal_agg }}: {{ page.aggiornato }}</p>{% endif %}{% endunless %}
   </div>
 </section>
 <div class="wrap legal-wrap">
   <aside class="legal-side">
-    <nav class="legal-toc" aria-label="In questa pagina"><p>In questa pagina</p><ol></ol></nav>
-    <div class="legal-help"><b>Hai un dubbio?</b>Scrivici a <a href="mailto:{{ site.email }}">{{ site.email }}</a>, ti rispondiamo noi.</div>
+    <nav class="legal-toc" aria-label="{{ t.legal_toc }}"><p>{{ t.legal_toc }}</p><ol></ol></nav>
+    <div class="legal-help"><b>{{ t.legal_dubbio }}</b>{{ t.legal_scrivi }} <a href="mailto:{{ site.email }}">{{ site.email }}</a>, {{ t.legal_rispondiamo }}</div>
   </aside>
   <article class="prose legal-doc">
 {% if in_bozza %}{% assign ev = site.data.evento %}
-    <h2>In pubblicazione</h2>
-    <p>{{ page.bozza_msg | default: "Stiamo completando la versione 2027 di questa pagina. La pubblichiamo prima dell'apertura delle iscrizioni" }}{% unless page.bozza_msg %}, il {{ ev.apertura_it }}.{% endunless %}</p>
-    <p>Per qualsiasi domanda scrivici a <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+    <h2>{{ t.legal_pub_h }}</h2>
+    <p>{% assign ev_ap = 'apertura_' | append: lg %}{% if page.bozza_msg %}{{ page.bozza_msg }}{% else %}{{ t.legal_pub_p }} {{ ev[ev_ap] }}.{% endif %}</p>
+    <p>{{ t.legal_domande }} <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
 {% else %}
 {{ content }}
 {% endif %}

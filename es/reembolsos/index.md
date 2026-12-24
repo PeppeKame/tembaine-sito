@@ -1,0 +1,83 @@
+---
+lang: es
+ref: rimborsi
+title: Reembolsos y cancelaciones
+kicker: Avisos legales
+intro: "Qué pasa si ya no puedes ir, si cedes la plaza o si el rally cambia. Reglas claras, antes de pagar."
+description: Política de reembolso y cancelación del Tembaine Desert Rally 2027 - renuncia, cesión de la plaza, abandono, cancelación y aplazamiento del evento.
+layout: legal
+aggiornato: "[DATA] · borrador"
+no_cta: true
+bozza: true
+---
+
+<div class="rf-brief">
+  <p class="rf-brief-title">En resumen</p>
+  <ul>
+    <li><span class="ic ic-lock" aria-hidden="true"></span><div><b>El depósito no es reembolsable.</b>Con los 500 € que pagas al inscribirte empezamos enseguida a reservar hoteles, campamentos, vehículos y servicios en Túnez.</div></li>
+    <li><span class="ic ic-calendar-x" aria-hidden="true"></span><div><b>Cuanto antes renuncies, más recuperas.</b>Del resto de la cuota, hasta el [30 de septiembre] te devolvemos el [80]%, hasta el [31 de octubre] el [50]%. Después, ningún reembolso.</div></li>
+    <li><span class="ic ic-repeat" aria-hidden="true"></span><div><b>Puedes ceder la plaza.</b>Hasta el [31 de julio] puedes pasar la inscripción a otra persona, con [COSTO] € de gastos de gestión.</div></li>
+    <li><span class="ic ic-shield-check" aria-hidden="true"></span><div><b>Asegúrate.</b>Un seguro de cancelación de viaje cubre los imprevistos que estas reglas no cubren.</div></li>
+  </ul>
+</div>
+
+## Si renuncias tú
+
+Para renunciar escribe a [{{ site.email }}](mailto:{{ site.email }}) desde el mismo email de la inscripción, o usa la solicitud de tu área de inscrito. Cuenta la fecha en que recibimos tu solicitud.
+
+<div class="rf-deposit"><span class="ic ic-lock" aria-hidden="true"></span><div><b>El depósito de 500 € no es reembolsable</b><p>El Tembaine se organiza con meses de antelación: desde el momento en que recibes la confirmación de la inscripción empezamos a reservar para ti hoteles, campamentos, jeeps, traslados, vuelos de grupo y servicios en Túnez, y muchos de estos compromisos no se pueden cancelar. Por eso el depósito cubre los costes ya asumidos y no se devuelve en caso de renuncia. Sigue siendo válido si <a href="#sez-2">cedes la plaza</a> a otra persona.</p></div></div>
+
+<ol class="rf-timeline">
+  <li class="rf-high"><span class="rf-when">Hasta el [30 de septiembre]</span><b>[80]%</b><span>de la cuota de inscripción</span></li>
+  <li class="rf-mid"><span class="rf-when">Hasta el [31 de octubre]</span><b>[50]%</b><span>de la cuota de inscripción</span></li>
+  <li class="rf-none"><span class="rf-when">Después del [31 de octubre]</span><b>0%</b><span>ningún reembolso</span></li>
+</ol>
+
+Los porcentajes se calculan sobre lo que has pagado **además del depósito**. Valen también para la cuota de los **acompañantes**, que tienen el mismo depósito no reembolsable.
+
+El **alquiler de la e-bike** se reembolsa [íntegramente hasta el DATA / con los mismos porcentajes de la cuota].
+
+
+## Si cedes la plaza
+
+Hasta el [31 de julio] puedes pasar tu inscripción a otra persona. Nos escribes quién te sustituye; la nueva persona debe cumplir todos los requisitos del [reglamento]({{ '/es/reglamento/' | relative_url }}), crea su cuenta y sube sus propios documentos al área de inscrito. Los pagos ya realizados, depósito incluido, siguen siendo válidos para ella. Por la cesión cobramos [COSTO] € de gastos de gestión. Después del [31 de julio] la cesión ya no es posible: a partir de ese momento actualizamos los nombres de vuelos, hoteles y servicios.
+
+
+## Si no puedes tomar la salida o abandonas durante el rally
+
+- Si el **certificado médico** o los documentos no son válidos dentro del plazo, no puedes tomar la salida y cuenta como una renuncia después del último vencimiento: ningún reembolso (punto 3.3 del reglamento).
+- Si **abandonas durante el rally**, por cualquier motivo, no reembolsamos los días no disfrutados. De todos modos puedes quedarte con la caravana y usar los servicios logísticos.
+- Si quedas **excluido** por infringir el reglamento, no tienes derecho a reembolsos.
+
+## Si el rally cambia
+
+El recorrido, las etapas, los horarios y las sedes pueden cambiar por seguridad, meteorología o permisos, también durante el evento. Estos cambios forman parte de un rally en el desierto y no dan derecho a reembolsos.
+
+## Si el rally se cancela o se aplaza
+
+**Cancelación por decisión de la organización.** Si cancelamos el rally por motivos que dependen de nosotros, te reembolsamos todo lo que has pagado, en un plazo de 30 días.
+
+**Cancelación por fuerza mayor.** Si el rally no se puede celebrar por causas que no dependen de nosotros (por ejemplo guerras, pandemias, disposiciones de las autoridades, riesgos graves para la seguridad en Túnez), [la cuota pagada sigue siendo válida para la edición siguiente, descontando solo los costes ya asumidos y no recuperables, como los vuelos].
+
+**Aplazamiento.** Por los mismos motivos podemos trasladar el rally a otras fechas del mismo año. Tu inscripción sigue siendo válida para las nuevas fechas, sin costes adicionales. Si no puedes participar en las nuevas fechas, [tienes derecho a / puedes solicitar] [reembolso o crédito].
+
+
+
+## Qué no reembolsamos
+
+- El viaje de ida y vuelta a Roma (trenes, vuelos, aparcamientos)
+- La licencia deportiva, una vez emitida
+- Los gastos de gestión de la cesión
+- Gastos personales, extras y servicios ya utilizados
+
+## Cómo se solicitan y se pagan los reembolsos
+
+<ol class="nol-steps rf-steps">
+  <li><b>01</b><strong>Nos escribes</strong>Desde el email de la inscripción o desde el área de inscrito, indicando nombre y categoría.</li>
+  <li><b>02</b><strong>Confirmamos</strong>Te respondemos con el importe calculado según la fecha en que recibimos la solicitud.</li>
+  <li><b>03</b><strong>Reembolsamos</strong>En la misma tarjeta con la que pagaste, a través de Stripe, en los 30 días siguientes a la solicitud. En el extracto lo ves unos días laborables después.</li>
+</ol>
+
+## Seguro de cancelación
+
+Te recomendamos contratar, al inscribirte, un **seguro de cancelación de viaje**: cubre enfermedades, lesiones e imprevistos que te impidan viajar, que estas reglas no pueden cubrir. Valora también un **seguro médico de viaje** con repatriación, válido en Túnez.

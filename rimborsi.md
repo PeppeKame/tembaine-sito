@@ -1,4 +1,5 @@
 ---
+ref: rimborsi
 title: Rimborsi e cancellazioni
 kicker: Note legali
 intro: "Cosa succede se non puoi più partire, se cedi il posto o se il rally cambia. Regole chiare, prima di pagare."

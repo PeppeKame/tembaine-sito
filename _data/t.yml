@@ -103,6 +103,15 @@ it:
   f_errore: "Qualcosa non ha funzionato. Riprova tra poco, oppure scrivici a info@tembainedesertrally.com."
   f_errore_email: Controlla l'indirizzo email.
   f_errore_consenso: Spunta il consenso per ricevere la guida.
+  # Pagine legali (layout legal.html)
+  legal_agg: "Ultimo aggiornamento"
+  legal_toc: "In questa pagina"
+  legal_dubbio: "Hai un dubbio?"
+  legal_scrivi: "Scrivici a"
+  legal_rispondiamo: "ti rispondiamo noi."
+  legal_pub_h: "In pubblicazione"
+  legal_pub_p: "Stiamo completando la versione 2027 di questa pagina. La pubblichiamo prima dell'apertura delle iscrizioni, il"
+  legal_domande: "Per qualsiasi domanda scrivici a"
 
 en:
   home: /en/
@@ -123,7 +132,7 @@ en:
   guida_url: /en/guide/
   iscriviti_url: /en/registration/
   categorie_url: /en/categories/
-  privacy_url: /privacy/
+  privacy_url: /en/privacy/
   cookie_titolo: "Cookies"
   cookie_testo: "We use technical cookies and, only if you accept, analytics and marketing cookies (Meta, Google, Microsoft Clarity) to measure visits and our campaigns. You can change your choice at any time from «Cookie preferences» at the bottom of the page."
   cookie_info: Privacy and cookies
@@ -199,6 +208,15 @@ en:
   f_errore: "Something went wrong. Please try again shortly, or write to info@tembainedesertrally.com."
   f_errore_email: Please check your email address.
   f_errore_consenso: Please tick the consent box to receive the guide.
+  # Pagine legali (layout legal.html)
+  legal_agg: "Last updated"
+  legal_toc: "On this page"
+  legal_dubbio: "Any questions?"
+  legal_scrivi: "Write to us at"
+  legal_rispondiamo: "we will get back to you."
+  legal_pub_h: "Coming soon"
+  legal_pub_p: "We are completing the 2027 version of this page. We will publish it before registration opens, on"
+  legal_domande: "If you have any questions, write to us at"
 
 es:
   home: /es/
@@ -219,7 +237,7 @@ es:
   guida_url: /es/guia/
   iscriviti_url: /es/inscripcion/
   categorie_url: /es/categorias/
-  privacy_url: /privacy/
+  privacy_url: /es/privacidad/
   cookie_titolo: "Cookies"
   cookie_testo: "Usamos cookies técnicas y, solo si aceptas, cookies de estadística y marketing (Meta, Google, Microsoft Clarity) para medir las visitas y nuestras campañas. Puedes cambiar tu elección cuando quieras desde «Preferencias de cookies» al final de la página."
   cookie_info: Privacidad y cookies
@@ -295,3 +313,12 @@ es:
   f_errore: "Algo no ha funcionado. Inténtalo de nuevo en un rato o escríbenos a info@tembainedesertrally.com."
   f_errore_email: Revisa tu dirección de email.
   f_errore_consenso: Marca la casilla de consentimiento para recibir la guía.
+  # Pagine legali (layout legal.html)
+  legal_agg: "Última actualización"
+  legal_toc: "En esta página"
+  legal_dubbio: "¿Tienes dudas?"
+  legal_scrivi: "Escríbenos a"
+  legal_rispondiamo: "te respondemos nosotros."
+  legal_pub_h: "Próximamente"
+  legal_pub_p: "Estamos completando la versión 2027 de esta página. La publicaremos antes de la apertura de inscripciones, el"
+  legal_domande: "Para cualquier pregunta escríbenos a"

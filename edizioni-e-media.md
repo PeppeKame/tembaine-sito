@@ -82,7 +82,7 @@ hero_pos: center 55%
 
 <section class="section">
   <div class="wrap ed-two">
-    <a class="ed-card ed-card-dark" href="{{ '/contatti/' | relative_url }}#stampa">
+    <a class="ed-card ed-card-dark" href="{{ '/stampa/' | relative_url }}#press-kit">
       <span class="ic ic-newspaper" aria-hidden="true"></span>
       <p class="kicker">Area stampa</p>
       <h3>Devi scrivere del Tembaine?</h3>

@@ -1,4 +1,5 @@
 ---
+ref: regolamento
 title: Regolamento
 kicker: Edizione 2027
 intro: "Le regole del Tembaine Desert Rally, scritte in chiaro. Iscrivendoti le accetti tutte: leggile con calma prima di partire."
