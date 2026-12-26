@@ -32,7 +32,7 @@ bozza: true
 
 3.2 You pay as follows:
 - **at registration**, a deposit of €500, **non-refundable**, which confirms your place;
-- **the rest of the fee** in instalments: 50% by 15 April, balance by 15 September.
+- **the rest of the fee**, after the deposit, in two equal instalments, by 15 April and 15 September.
 
 3.3 Anyone buying at a reduced price (for example early bird or discount codes) pays instalments recalculated on the discounted amount, on the same dates.
 

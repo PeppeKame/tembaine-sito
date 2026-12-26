@@ -31,7 +31,7 @@ bozza: true
 
 3.2 Si paga così:
 - **all'iscrizione**, un acconto di {{ ev.quote.acconto }}, **non rimborsabile**, che conferma il posto;
-- **la quota restante** in rate: {{ ev.quote.rate }}.
+- **la quota restante**, tolto l'acconto, in {{ ev.quote.rate }}.
 
 3.3 Chi acquista a prezzo scontato (per esempio early bird o codici sconto) paga le rate ricalcolate sull'importo scontato, alle stesse scadenze.
 

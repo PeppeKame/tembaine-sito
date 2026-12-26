@@ -32,7 +32,7 @@ bozza: true
 
 3.2 Se paga así:
 - **al inscribirte**, un depósito de 500 €, **no reembolsable**, que confirma la plaza;
-- **el resto de la cuota** a plazos: 50% antes del 15 de abril, saldo antes del 15 de septiembre.
+- **el resto de la cuota**, tras el depósito, en dos plazos iguales, antes del 15 de abril y del 15 de septiembre.
 
 3.3 Quien compra a precio reducido (por ejemplo early bird o códigos de descuento) paga los plazos recalculados sobre el importe con descuento, en las mismas fechas.
 
