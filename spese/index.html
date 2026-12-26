@@ -1,0 +1,79 @@
+---
+layout: null
+sitemap: false
+---
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#17130F">
+<meta name="apple-mobile-web-app-title" content="Spese TDR">
+<meta name="application-name" content="Spese TDR">
+<title>Spese TDR</title>
+<link rel="apple-touch-icon" sizes="180x180" href="icona-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icona-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icona-512.png">
+<!-- Pagina ponte dell'app spese dello staff: dà l'icona con il logo e apre la web app di Google.
+     Il codice personale (?p=...) arriva solo dal link di ogni persona: non scriverlo mai qui, il repository è pubblico.
+     Nessun tracciamento su questa pagina. -->
+<script>
+(function () {
+  var APP = 'https://script.google.com/macros/s/AKfycbz7MyfU7sgBe4YWmA70OHK1uHqbrZVC88gEyfzxuAysmveJXfFXq2ylo1_Wa8uOlVkpig/exec';
+  var q = new URLSearchParams(location.search), p = q.get('p') || '';
+  var ok = /^[\w-]{16,64}$/.test(p);
+  window.TDR = { ok: ok, url: ok ? APP + '?p=' + p : '' };
+  // Aperta dall'icona (indirizzo salvato con app=1): si va subito all'app.
+  if (ok && q.get('app') === '1') { location.replace(TDR.url); return; }
+  // Prima visita: si aggiunge app=1 all'indirizzo, così è quello che finisce nell'icona.
+  if (ok) history.replaceState(null, '', location.pathname + '?p=' + p + '&app=1');
+})();
+</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#17130F;color:#F3EBDD;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:480px;margin:0 auto;padding:36px 22px calc(36px + env(safe-area-inset-bottom))}
+img{display:block;width:112px;height:112px;border-radius:24px;border:1px solid #4a4036}
+h1{font-size:28px;line-height:1.2;margin:22px 0 6px}
+h2{font-size:18px;margin:28px 0 8px;color:#FFCE00}
+p{margin:0 0 12px}
+ol{margin:0;padding-left:22px}li{margin:0 0 8px}
+.btn{display:block;margin-top:30px;padding:16px;border-radius:12px;background:#FFCE00;color:#17130F;font-weight:700;text-align:center;text-decoration:none}
+.nota{margin-top:24px;font-size:15px;color:#D6CAB8}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+  <img src="icona-512.png" alt="Logo Tembaine Desert Rally">
+  <div id="si">
+    <h1>App spese Tembaine</h1>
+    <p>Aggiungila alla schermata Home: la aprirai dall'icona, come le altre app.</p>
+    <h2>iPhone (con Safari)</h2>
+    <ol>
+      <li>Tocca <b>Condividi</b>, il quadrato con la freccia in su. Se non lo vedi, tocca prima i tre puntini.</li>
+      <li>Scegli <b>Aggiungi alla schermata Home</b>.</li>
+      <li>Se compare <b>Apri come app web</b>, disattivala.</li>
+      <li>Tocca <b>Aggiungi</b>.</li>
+    </ol>
+    <h2>Android (con Chrome)</h2>
+    <ol>
+      <li>Tocca il menu con i tre puntini in alto a destra.</li>
+      <li>Scegli <b>Aggiungi a schermata Home</b> e conferma.</li>
+    </ol>
+    <a class="btn" id="apri" href="#">Apri l'app adesso</a>
+    <p class="nota">Il link è personale: non inoltrarlo a nessuno.</p>
+  </div>
+  <div id="no" hidden>
+    <h1>Link incompleto</h1>
+    <p>Apri l'app dal link personale che ti ha mandato il responsabile. Se non lo trovi, chiedine uno nuovo.</p>
+  </div>
+</main>
+<script>
+if (TDR.ok) document.getElementById('apri').href = TDR.url;
+else { document.getElementById('si').hidden = true; document.getElementById('no').hidden = false; }
+</script>
+</body>
+</html>
