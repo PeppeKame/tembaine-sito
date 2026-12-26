@@ -1,0 +1,23 @@
+{% comment %} Chilometri per tappa: due barre, Race ed Experience (IT/EN/ES). Numeri in _data/evento.yml (km e km_exp). Barra piena = 80 km. {% endcomment %}
+{% assign ev = site.data.evento %}{% assign L = page.lang | default: 'it' %}{% capture kb_nome %}nome_{{ L }}{% endcapture %}
+{% if L == 'en' %}{% assign kb_k = "Distances" %}{% assign kb_h = "Race or Experience: the kilometres of each stage" %}{% assign kb_t = "Stage" %}{% assign kb_r = "2026 reference" %}{% assign kb_e = "estimate" %}{% assign kb_n = "Indicative figures: the Race distances are those of the 2026 edition, the Experience ones are an estimate. We will update them after the reconnaissance trips in April 2027." %}
+{% elsif L == 'es' %}{% assign kb_k = "Distancias" %}{% assign kb_h = "Race o Experience: los kilómetros de cada etapa" %}{% assign kb_t = "Etapa" %}{% assign kb_r = "referencia 2026" %}{% assign kb_e = "estimación" %}{% assign kb_n = "Datos indicativos: los kilómetros Race son los de la edición 2026, los de la Experience son una estimación. Los actualizaremos después de los reconocimientos de abril de 2027." %}
+{% else %}{% assign kb_k = "Chilometri" %}{% assign kb_h = "Race o Experience: i chilometri di ogni tappa" %}{% assign kb_t = "Tappa" %}{% assign kb_r = "riferimento 2026" %}{% assign kb_e = "stima" %}{% assign kb_n = "Dati indicativi: i chilometri Race sono quelli dell'edizione 2026, quelli Experience sono una stima. Li aggiorniamo dopo le ricognizioni di aprile 2027." %}{% endif %}
+<section class="section kmb" aria-labelledby="kmb-h">
+  <div class="wrap">
+    <p class="kicker">{{ kb_k }}</p>
+    <h2 id="kmb-h">{{ kb_h }}</h2>
+    <p class="kmb-legend"><span><i class="kmb-r"></i><b>Race</b> {{ kb_r }}</span><span><i class="kmb-e"></i><b>Experience</b> {{ kb_e }}</span></p>
+    <ol class="kmb-list">
+      {% for t in ev.percorso %}{% assign w1 = t.km | times: 100 | divided_by: 80 %}{% assign w2 = t.km_exp | times: 100 | divided_by: 80 %}
+      <li>
+        <p class="kmb-name"><b>{{ kb_t }} {{ forloop.index }}</b><span>{{ t[kb_nome] | default: t.nome }}</span></p>
+        <div class="kmb-bars">
+          <p class="kmb-bar"><span class="kmb-track"><i class="kmb-r" style="width:{{ w1 }}%"></i></span><b><span class="sr">Race </span>{{ t.km }} km</b></p>
+          <p class="kmb-bar"><span class="kmb-track"><i class="kmb-e" style="width:{{ w2 }}%"></i></span><b><span class="sr">Experience </span>{{ t.km_exp }} km</b></p>
+        </div>
+      </li>{% endfor %}
+    </ol>
+    <p class="kmb-note"><span class="ic ic-calendar-clock" aria-hidden="true"></span>{{ kb_n }}</p>
+  </div>
+</section>

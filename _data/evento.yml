@@ -51,10 +51,12 @@ quote:
   acconto: "500 €"
   rate: "50% entro il 15 aprile, saldo entro il 15 settembre"
 
+# km = Race (edizione 2026), km_exp = Experience (stima, circa -35%): dati indicativi, da aggiornare dopo le ricognizioni di aprile 2027.
 # [PERCORSO] Base: edizione 2026 (diario di Peppe e tracce RideWithGPS). Da aggiornare.
 percorso:
   - nome: Prova speciale a Tamerza
     km: "12"
+    km_exp: "8"
     note: Prima presa di confidenza con il roadbook tra i canyon
     breve: "Si comincia con una prova breve tra i canyon dell'oasi di montagna di Tamerza, per prendere le misure: la bici carica, la sabbia sotto le ruote, le prime note del roadbook."
     descrizione: "Si comincia con una prova breve tra i canyon e le gole dell'oasi di montagna di Tamerza, a due passi dal confine algerino, per prendere le misure: la bici carica, la sabbia sotto le ruote, le prime note del roadbook da leggere. La sera si torna al Tamerza Palace."
@@ -68,6 +70,7 @@ percorso:
     descrizione_es: "Se empieza con una especial breve entre los cañones y las gargantas del oasis de montaña de Tamerza, a dos pasos de la frontera argelina, para tomar medidas: la bici cargada, la arena bajo las ruedas, las primeras notas del roadbook. Por la noche se vuelve al Tamerza Palace."
   - nome: Da Redeyef a Mos Espa
     km: "80"
+    km_exp: "52"
     note: La grande discesa e il lago asciutto dello Chott el Gharsa
     breve: "La tappa dei grandi spazi: da Redeyef si scende verso lo Chott el Gharsa, un lago salato asciutto sotto il livello del mare, fino a Mos Espa, il villaggio del set di Star Wars."
     descrizione: "La tappa dei grandi spazi. Da Redeyef si scende verso la depressione dello Chott el Gharsa, un lago salato asciutto sotto il livello del mare, piatto e bianco fino all'orizzonte. Si arriva a Mos Espa, il villaggio costruito nel deserto per il set di Star Wars."
@@ -81,6 +84,7 @@ percorso:
     descrizione_es: "La etapa de los grandes espacios. Desde Redeyef se baja hacia la depresión del Chott el Gharsa, un lago salado seco bajo el nivel del mar, plano y blanco hasta el horizonte. Se llega a Mos Espa, el pueblo construido en el desierto para el rodaje de Star Wars."
   - nome: Dal Camp Ain El Seid a Douz
     km: "69"
+    km_exp: "45"
     note: Piste e villaggi, sosta alla scuola di Djenna
     breve: "Piste e strade di villaggio tra palmeti e case di terra. A metà strada la sosta alla scuola di Djenna, uno dei progetti solidali del Tembaine, poi l'arrivo a Douz, la porta del Sahara."
     descrizione: "Dal campo di Ain El Seid si pedala su piste e strade di villaggio, tra palmeti e case di terra. A metà strada la sosta alla scuola di Djenna, uno dei progetti solidali del Tembaine. Arrivo a Douz, la porta del Sahara."
@@ -94,6 +98,7 @@ percorso:
     descrizione_es: "Desde el campamento de Ain El Seid se pedalea por pistas y caminos de pueblo, entre palmerales y casas de adobe. A mitad de camino, parada en la escuela de Djenna, uno de los proyectos solidarios del Tembaine. Llegada a Douz, la puerta del Sáhara."
   - nome: Da Douz alla porta di Tembaine
     km: "50"
+    km_exp: "33"
     note: L'ingresso nel deserto, verso il parco di Jebil
     breve: "Da Douz si lascia l'asfalto alle spalle. Le dune del Grand Erg Orientale si fanno sempre più alte, fino al parco nazionale di Jebil e al campo di Tembaine, dove si dorme in tenda."
     descrizione: "Da Douz si lascia l'asfalto alle spalle. La sabbia diventa protagonista e le dune del Grand Erg Orientale si fanno sempre più alte, fino al parco nazionale di Jebil e al campo di Tembaine, che dà il nome al rally. Qui si dorme due notti in tenda."
@@ -107,6 +112,7 @@ percorso:
     descrizione_es: "En Douz se deja atrás el asfalto. La arena se vuelve protagonista y las dunas del Gran Erg Oriental son cada vez más altas, hasta el parque nacional de Jebil y el campamento de Tembaine, que da nombre al rally. Aquí se duermen dos noches en tienda."
   - nome: Tappa a ragnatela attorno a Tembaine
     km: "40"
+    km_exp: "26"
     note: Navigazione pura tra le dune attorno al campo
     breve: "La tappa più amata del 2026: un percorso a ragnatela attorno al campo, navigando tra le dune con il roadbook. Niente trasferimenti, solo deserto e un punto fisso a cui tornare."
     descrizione: "La tappa più amata del 2026. Un percorso \"a ragnatela\" attorno al campo di Tembaine: si parte e si torna allo stesso punto, navigando tra le dune con il roadbook. Niente trasferimenti, solo deserto, e un punto fisso a cui tornare per pranzo o a fine giornata."
@@ -120,6 +126,7 @@ percorso:
     descrizione_es: "La etapa más querida de 2026. Un recorrido en telaraña alrededor del campamento de Tembaine: se sale y se vuelve al mismo punto, navegando entre las dunas con el roadbook. Sin enlaces, solo desierto, y un punto fijo al que volver para comer o al final del día."
   - nome: Ritorno alla Porte du Désert
     km: "61"
+    km_exp: "40"
     note: L'arrivo finale della carovana
     breve: "L'ultima tappa riporta la carovana fuori dalle dune, fino alla Porte du Désert. Gli ultimi chilometri si pedalano insieme, poi a Douz premiazione, cena finale e festa."
     descrizione: "L'ultima tappa riporta la carovana fuori dalle dune, fino alla Porte du Désert. Gli ultimi chilometri si pedalano insieme, poi il transfer a Douz per la premiazione, la cena finale e la festa con tutto il gruppo."

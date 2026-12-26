@@ -24,7 +24,7 @@ description: Dal 14 al 21 novembre 2027, una settimana in e-bike nel Sahara tuni
     <div class="wrap">
       <p class="route-note"><span class="ic ic-calendar-clock" aria-hidden="true"></span>Tappe edizione 2026 · aggiorniamo tutto dopo la ricognizione 2027</p>
       <ol class="route-line" style="--n:{{ ev.percorso.size }}" aria-label="Le tappe dell'edizione 2026">
-        {% for t in ev.percorso %}<li><b>{{ t.km }} km</b><span>{{ t.nome }}</span></li>{% endfor %}
+        {% for t in ev.percorso %}<li><b>{{ t.km }} km <i>Race</i></b><span>{{ t.nome }}</span></li>{% endfor %}
       </ol>
       <div class="hero-facts">
         <div><span class="ic ic-flag" aria-hidden="true"></span><div><b>{{ ev.tappe }} tappe</b>nel sud della Tunisia</div></div>
@@ -37,6 +37,10 @@ description: Dal 14 al 21 novembre 2027, una settimana in e-bike nel Sahara tuni
 </section>
 
 {% include settimana.html %}
+
+{% include km-barre.html %}
+
+{% include pilastri.html %}
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SportsEvent","name":"Tembaine Desert Rally 2027",

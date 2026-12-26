@@ -1507,3 +1507,45 @@ html.nav-lock{overflow:hidden}
 .ed-flag{display:inline-flex;align-items:center;gap:10px;background:var(--sun);color:var(--ink);font-weight:700;padding:10px 16px;border-radius:10px;margin:0 0 22px;line-height:1.35}
 .ed-flag .ic,.route-note .ic{flex:none;font-size:20px}
 .route-note{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;background:var(--sun);color:var(--ink);font-weight:700;font-size:13px;letter-spacing:.02em;padding:6px 12px;border-radius:999px}
+
+/* ===== Correzioni 26/12/2026: barre dei chilometri, tre pilastri, batterie, passaggio a Race, navigazione nella pagina app ===== */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.route-line li b i{font-style:normal;font-size:.72em;font-weight:600;color:var(--sun);text-transform:none}
+.kmb h2{max-width:900px}
+.kmb-legend{display:flex;flex-wrap:wrap;gap:10px 32px;margin:18px 0 8px;font-size:15px;color:var(--mute)}
+.kmb-legend span{display:inline-flex;align-items:center;gap:9px}.kmb-legend b{color:var(--ink)}
+.kmb-legend i{width:26px;height:12px;border-radius:3px}
+i.kmb-r{background:var(--ink)}i.kmb-e{background:var(--orange)}
+.kmb-list{list-style:none;margin:18px 0 0;padding:0;border-bottom:1px solid var(--line)}
+.kmb-list li{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:12px 40px;align-items:center;padding:18px 0;border-top:1px solid var(--line)}
+.kmb-name{margin:0;line-height:1.3}.kmb-name b{display:block;font-family:var(--display);font-size:24px;text-transform:uppercase;line-height:1.1}.kmb-name span{font-size:15px;color:var(--mute)}
+.kmb-bars{display:grid;gap:7px}
+.kmb-bar{display:grid;grid-template-columns:minmax(0,1fr) 74px;gap:14px;align-items:center;margin:0}
+.kmb-track{display:block;height:16px;border-radius:4px;background:var(--sand-2)}
+.kmb-track i{display:block;height:100%;border-radius:4px}
+.kmb-bar b{position:relative;font-family:var(--display);font-size:22px;line-height:1;white-space:nowrap}
+.kmb-note{display:flex;gap:10px;align-items:flex-start;margin:20px 0 0;font-size:15px;color:var(--mute);max-width:80ch}.kmb-note .ic{flex:none;font-size:20px;color:var(--rust);margin-top:2px}
+@media(max-width:760px){.kmb-list li{grid-template-columns:1fr}}
+.pil{background:var(--ink);color:var(--sand);padding:88px 0}
+.pil-head{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px;align-items:end;margin-bottom:36px}
+.pil-head .kicker{color:var(--sun)}.pil-head h2{margin:0;color:var(--white)}.pil-head>p{margin:0;font-size:19px;max-width:52ch;color:#E9DFCF}
+.pil-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.pil-grid li{position:relative;aspect-ratio:4/5;border-radius:12px;overflow:hidden;display:flex;align-items:flex-end}
+.pil-grid img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pil-grid li::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(23,19,15,.94) 12%,rgba(23,19,15,.55) 42%,rgba(23,19,15,0) 70%)}
+.pil-grid li>div{position:relative;z-index:1;padding:26px 26px 24px}
+.pil-grid h3{font-size:clamp(34px,3.2vw,46px);margin:0 0 8px;color:var(--sun)}
+.pil-grid p{margin:0;color:var(--white)}
+@media(max-width:900px){.pil{padding:64px 0}.pil-head,.pil-grid{grid-template-columns:1fr}.pil-grid li{aspect-ratio:5/4}}
+@media(max-width:480px){.pil-grid li{aspect-ratio:1/1}}
+.vs-grid{grid-template-rows:repeat(6,auto)}.vs-card{grid-row:span 6}
+.vs-battery{display:flex;gap:16px;align-items:flex-start;margin:24px 0 0;padding:20px 28px;border-radius:16px;background:var(--white);border:1px solid var(--line)}
+.vs-battery .ic{flex:none;font-size:26px;color:var(--rust);margin-top:2px}
+.vs-switch{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px 56px;margin-top:56px;padding:32px 28px;border-radius:16px;background:var(--white);border:1px solid var(--line)}
+.vs-switch h3{font-size:clamp(28px,3vw,38px);margin:0}.vs-switch p{margin:0}.vs-switch .icon-list{margin:16px 0 0}
+@media(max-width:900px){.vs-grid{grid-template-rows:none}.vs-card{grid-row:auto}.vs-switch{grid-template-columns:1fr;padding:24px 20px}.vs-battery{padding:18px 20px}}
+.app-nav{margin:18px 0 20px}.app-nav div{padding:16px 0;border-top:1px solid var(--line)}.app-nav div:last-child{border-bottom:1px solid var(--line)}
+.app-nav dt{font-family:var(--display);font-weight:800;font-size:26px;text-transform:uppercase;line-height:1;margin-bottom:6px}.app-nav dd{margin:0}
+.stage-card .km-due{font-size:14px;margin:0 0 6px;color:var(--rust)}
+.vs-switch li strong{display:inline}
+@media(max-width:900px){.route-line li b i{display:none}}

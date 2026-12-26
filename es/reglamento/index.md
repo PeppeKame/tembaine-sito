@@ -63,7 +63,7 @@ bozza: true
 
 5.2 **Experience.** Fórmula no competitiva, sin clasificación general. Las mismas etapas que la Race, con un kilometraje reducido en torno a un 35% y sin cronómetro. Se pedalea en grupo, acompañados por un guía, con pick-ups y jeeps de la organización como apoyo. Además del roadbook, el track GPX se entrega al guía del grupo antes de cada etapa. Quien se inscribe en la Experience comparte con la Race logística, asistencia, seguridad y vida de campamento.
 
-5.3 Quien está inscrito en la Experience puede correr una o más etapas con cronómetro, comunicándolo como se indique en el briefing. En ese caso entra solo en la clasificación de esa etapa.
+5.3 Quien está inscrito en la Experience puede disputar especiales sueltas en modo Race, con dos condiciones: cumplir íntegramente el reglamento Race, incluidas las características de la bici y la capacidad máxima de la batería de 900 Wh, y comunicar antes su decisión a la Dirección de Carrera. La participación ocasional no da acceso a la clasificación general Race.
 
 5.4 El cambio de categoría es posible hasta el [DATA], si hay plazas.
 
@@ -183,7 +183,7 @@ bozza: true
 | Equipaje entregado con retraso por la mañana | 60 minutos |
 | Dorsales o placa no visibles, o publicidad tapada | No puede tomar la salida |
 | Falta de la reserva de agua | No puede tomar la salida |
-| No llevar el maillot de líder | No puede tomar la salida |
+| No llevar el distintivo de líder | No puede tomar la salida |
 
 
 ## 14. Clasificaciones, recursos y premios
@@ -192,7 +192,7 @@ bozza: true
 
 14.2 **Clasificación por parejas (DUO):** los dos componentes deben cruzar la meta con una diferencia máxima de 30 segundos.
 
-14.3 Las clasificaciones de etapa se publican cada noche, a la hora anunciada en el briefing. En el briefing se premia al ganador de la etapa y al líder de la clasificación general, que viste el maillot de líder en la etapa siguiente.
+14.3 Las clasificaciones de etapa se publican cada noche, a la hora anunciada en el briefing. En el briefing se premia al ganador de la etapa y al líder de la clasificación general, que lleva el distintivo de líder en la etapa siguiente.
 
 14.4 Los recursos contra decisiones de la Dirección de Carrera o contra las clasificaciones se presentan por escrito a la Dirección de Carrera en los 30 minutos siguientes a la notificación o publicación, con una fianza de [100] €, que se devuelve si el recurso se acepta.
 

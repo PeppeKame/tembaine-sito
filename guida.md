@@ -87,10 +87,10 @@ description: "Scarica gratis la guida completa al Tembaine Desert Rally: percors
       <li>Le storie di chi c'è stato</li>
     </ul>
     <div class="lm-pages">
-      <figure><img src="{{ '/assets/img/guida/copertina.jpg' | relative_url }}" alt="Copertina della guida" loading="lazy"><figcaption>La copertina</figcaption></figure>
-      <figure><img src="{{ '/assets/img/guida/benvenuti.jpg' | relative_url }}" alt="Pagina di benvenuto di Alessandro Bettini" loading="lazy"><figcaption>Il benvenuto di Alessandro</figcaption></figure>
-      <figure><img src="{{ '/assets/img/guida/roadbook.jpg' | relative_url }}" alt="Pagina sul roadbook" loading="lazy"><figcaption>Leggere il roadbook</figcaption></figure>
-      <figure><img src="{{ '/assets/img/guida/packing-list.jpg' | relative_url }}" alt="Pagina della packing list" loading="lazy"><figcaption>La packing list</figcaption></figure>
+      <figure><img src="{{ '/assets/img/guida/copertina.jpg' | relative_url }}?v=3" alt="Copertina della guida" loading="lazy"><figcaption>La copertina</figcaption></figure>
+      <figure><img src="{{ '/assets/img/guida/benvenuti.jpg' | relative_url }}?v=3" alt="Pagina di benvenuto di Alessandro Bettini" loading="lazy"><figcaption>Il benvenuto di Alessandro</figcaption></figure>
+      <figure><img src="{{ '/assets/img/guida/roadbook.jpg' | relative_url }}?v=3" alt="Pagina sul roadbook" loading="lazy"><figcaption>Leggere il roadbook</figcaption></figure>
+      <figure><img src="{{ '/assets/img/guida/packing-list.jpg' | relative_url }}?v=3" alt="Pagina della packing list" loading="lazy"><figcaption>La packing list</figcaption></figure>
     </div>
     <p style="margin-top:24px">In italiano, inglese e spagnolo. La scarichi subito e ti arriva anche via email, in PDF da leggere anche offline.</p>
   </div>

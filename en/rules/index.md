@@ -63,7 +63,7 @@ bozza: true
 
 5.2 **Experience.** A non-competitive format, with no overall classification. The same stages as the Race, with about 35% fewer kilometres and no clock. You ride in a group, accompanied by a guide, with the organisation's pick-ups and jeeps in support. In addition to the roadbook, the GPX track is given to the group's guide before each stage. Experience participants share logistics, support, safety and camp life with the Race.
 
-5.3 Experience participants can ride one or more stages against the clock, by giving notice as explained at the briefing. In that case they appear only in the classification of that stage.
+5.3 Experience participants can ride single special stages in Race mode, on two conditions: they must follow the Race rules in full, including bike requirements and the maximum battery capacity of 900 Wh, and they must notify Race Control of their choice beforehand. Occasional participation does not give access to the Race overall classification.
 
 5.4 You can change category until [DATA], if places are available.
 
@@ -183,7 +183,7 @@ bozza: true
 | Luggage handed in late in the morning | 60 minutes |
 | Numbers or plate not displayed, or advertising covered | Not allowed to start |
 | Water reserve missing | Not allowed to start |
-| Leader's jersey not worn | Not allowed to start |
+| Leader's distinctive mark not worn | Not allowed to start |
 
 
 ## 14. Classifications, appeals and prizes
@@ -192,7 +192,7 @@ bozza: true
 
 14.2 **Pairs classification (DUO):** the two members must cross the finish line no more than 30 seconds apart.
 
-14.3 Stage classifications are published every evening, at the time announced at the briefing. At the briefing prizes go to the stage winner and to the leader of the overall classification, who wears the leader's jersey on the next stage.
+14.3 Stage classifications are published every evening, at the time announced at the briefing. At the briefing prizes go to the stage winner and to the leader of the overall classification, who carries the leader's distinctive mark on the next stage.
 
 14.4 Appeals against decisions of Race Direction or against the classifications are submitted in writing to Race Direction within 30 minutes of notification or publication, with a deposit of €[100], returned if the appeal is upheld.
 

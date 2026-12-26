@@ -62,7 +62,7 @@ bozza: true
 
 5.2 **Experience.** Formula non agonistica, senza classifica generale. Stesse tappe della Race, con un chilometraggio ridotto del 35% circa e senza cronometro. Si pedala in gruppo, accompagnati da una guida, con pick-up e jeep dell'organizzazione in appoggio. Oltre al roadbook, la traccia GPX viene data alla guida del gruppo prima di ogni tappa. Chi è iscritto all'Experience condivide con la Race logistica, assistenza, sicurezza e vita di campo.
 
-5.3 Chi è iscritto all'Experience può correre una o più tappe con il cronometro, comunicandolo come indicato al briefing. In quel caso entra solo nella classifica di quella tappa.
+5.3 Chi è iscritto all'Experience può disputare singole prove speciali in modalità Race, a due condizioni: rispettare integralmente il regolamento Race, comprese le caratteristiche della bici e la capacità massima della batteria di 900 Wh, e comunicare prima la propria scelta alla Direzione Gara. La partecipazione occasionale non dà accesso alla classifica generale Race.
 
 5.4 Il cambio di categoria è possibile fino al [DATA], se ci sono posti.
 
@@ -182,7 +182,7 @@ bozza: true
 | Bagaglio consegnato in ritardo la mattina | 60 minuti |
 | Numeri o tabella non esposti, o pubblicità coperta | Non può partire |
 | Riserva d'acqua mancante | Non può partire |
-| Maglia di leader non indossata | Non può partire |
+| Segno distintivo del leader non indossato | Non può partire |
 
 
 ## 14. Classifiche, ricorsi e premi
@@ -191,7 +191,7 @@ bozza: true
 
 14.2 **Classifica a coppie (DUO):** i due componenti devono passare il traguardo a non più di 30 secondi l'uno dall'altro.
 
-14.3 Le classifiche di tappa sono pubblicate ogni sera, all'orario annunciato al briefing. Al briefing si premiano il vincitore di tappa e il leader della classifica generale, che indossa la maglia di leader nella tappa successiva.
+14.3 Le classifiche di tappa sono pubblicate ogni sera, all'orario annunciato al briefing. Al briefing si premiano il vincitore di tappa e il leader della classifica generale, che porta il segno distintivo del leader nella tappa successiva.
 
 14.4 I ricorsi contro decisioni della Direzione Gara o contro le classifiche si presentano per iscritto alla Direzione Gara entro 30 minuti dalla notifica o dalla pubblicazione, con una cauzione di [100] €, restituita se il ricorso viene accolto.
 

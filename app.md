@@ -83,9 +83,13 @@ hero_pos: center 98%
   <div class="wrap media-split rev app-garmin">
     <figure><img src="{{ '/assets/img/app-briefing.jpg' | relative_url }}" alt="Le e-bike a terra sulla sabbia mentre i rider ascoltano il briefing prima della partenza" loading="lazy"></figure>
     <div>
-      <p class="kicker">Navigatore da manubrio</p>
-      <h2>Usi un Garmin o un Wahoo?</h2>
-      <p>Puoi caricare i percorsi anche sul tuo navigatore. Nell'app apri il percorso del giorno, tocca i tre puntini e scegli <strong>Esporta GPX</strong>, poi aprilo con Garmin Connect o con l'app Wahoo e sincronizza il dispositivo. Con un Garmin puoi usare anche l'app <a href="https://apps.garmin.com/apps/773bf1d8-9f65-4e50-8517-e13ffd064d54" target="_blank" rel="noopener">Ride with GPS per Connect IQ</a>, che scarica i percorsi senza cavi.</p>
+      <p class="kicker">Roadbook e navigatore</p>
+      <h2>Race ed Experience navigano in modo diverso</h2>
+      <dl class="app-nav">
+        <div><dt>Race</dt><dd>Nelle prove speciali si naviga <strong>solo con il roadbook ufficiale</strong>. Niente tracce GPX: né sul telefono né su Garmin, Wahoo o altri navigatori.</dd></div>
+        <div><dt>Experience</dt><dd>Oltre al roadbook puoi usare la <strong>traccia GPX</strong>, anche sul tuo Garmin o Wahoo. Nell'app apri il percorso del giorno, tocca i tre puntini e scegli <strong>Esporta GPX</strong>, poi aprilo con Garmin Connect o con l'app Wahoo e sincronizza il dispositivo. Con un Garmin puoi usare anche l'app <a href="https://apps.garmin.com/apps/773bf1d8-9f65-4e50-8517-e13ffd064d54" target="_blank" rel="noopener">Ride with GPS per Connect IQ</a>, che scarica i percorsi senza cavi.</dd></div>
+        <div><dt>Per tutti</dt><dd>Ride with GPS è l'app di riferimento per la logistica, il programma e i percorsi che l'organizzazione mette a disposizione.</dd></div>
+      </dl>
       <p class="app-offline app-offline-light"><span class="ic ic-battery-charging" aria-hidden="true"></span><span><strong>Il telefono resta il riferimento</strong> per avvisi e cambi di programma: tienilo carico, con un power bank nello zaino.</span></p>
     </div>
   </div>

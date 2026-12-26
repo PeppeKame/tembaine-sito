@@ -25,7 +25,7 @@ description: From 14 to 21 November 2027, a week by e-bike in the Tunisian Sahar
     <div class="wrap">
       <p class="route-note"><span class="ic ic-calendar-clock" aria-hidden="true"></span>2026 edition stages · we will update everything after the 2027 reconnaissance</p>
       <ol class="route-line" style="--n:{{ ev.percorso.size }}" aria-label="The stages of the 2026 edition">
-        {% for t in ev.percorso %}<li><b>{{ t.km }} km</b><span>{{ t.nome_en | default: t.nome }}</span></li>{% endfor %}
+        {% for t in ev.percorso %}<li><b>{{ t.km }} km <i>Race</i></b><span>{{ t.nome_en | default: t.nome }}</span></li>{% endfor %}
       </ol>
       <div class="hero-facts">
         <div><span class="ic ic-flag" aria-hidden="true"></span><div><b>{{ ev.tappe }} stages</b>in southern Tunisia</div></div>
@@ -38,6 +38,10 @@ description: From 14 to 21 November 2027, a week by e-bike in the Tunisian Sahar
 </section>
 
 {% include settimana.html %}
+
+{% include km-barre.html %}
+
+{% include pilastri.html %}
 
 <section class="section journey" aria-labelledby="journey-h">
   <div class="wrap journey-grid">

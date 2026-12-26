@@ -39,7 +39,7 @@ description: Cómo funciona el Tembaine Desert Rally - etapas, especiales, roadb
       <article class="feat"><span class="ic ic-map-pin" aria-hidden="true"></span><h3>Waypoints</h3><p>Los puntos obligatorios de cada especial, escritos en el roadbook. Los alcanzas leyendo notas, distancias y referencias del terreno.</p></article>
       <article class="feat"><span class="ic ic-compass" aria-hidden="true"></span><h3>Roadbook</h3><p>Digital, en una app con brújula electrónica y cuentakilómetros GPS. En la Race se usa solo el roadbook; en Experience también tienes el track GPX.</p></article>
       <article class="feat"><span class="ic ic-gauge" aria-hidden="true"></span><h3>Sand Factor</h3><p>Cada noche, en el briefing, un índice del 1 al 5 de la arena de la etapa siguiente. Más arena significa más consumo de batería.</p></article>
-      <article class="feat"><span class="ic ic-tent" aria-hidden="true"></span><h3>Campamento</h3><p>A la llegada, en hotel o en el campamento: mecánicos, zona de carga, masajes, cena y el relato del día.</p></article>
+      <article class="feat"><span class="ic ic-tent" aria-hidden="true"></span><h3>Campamento</h3><p>A la llegada, en hotel o en el campamento: mecánicos, zona de carga, cena y el relato del día.</p></article>
     </div>
   </div>
 </section>
@@ -94,6 +94,7 @@ description: Cómo funciona el Tembaine Desert Rally - etapas, especiales, roadb
         <span class="n">Etapa {{ forloop.index }} </span>
         <h3>{{ t.nome_es | default: t.nome }}</h3>
         <span class="km">{{ t.km }} <small>km</small></span>
+        <p class="km-due"><b>Race</b> {{ t.km }} km · <b>Experience</b> ~{{ t.km_exp }} km</p>
         <p>{{ t.descrizione_es | default: t.note_es }}</p>
       </article>
       {% endfor %}
@@ -117,7 +118,7 @@ description: Cómo funciona el Tembaine Desert Rally - etapas, especiales, roadb
     <li><figure><img src="{{ '/assets/img/gt-partenza.jpg' | relative_url }}" alt="Un grupo de riders sale de un cañón de roca"><span class="day-n">02</span></figure><small>Salida</small><h3>Se sale</h3><p>A la hora comunicada la noche anterior, con agua y comida en la salida.</p></li>
     <li><figure><img src="{{ '/assets/img/gt-trasferimento.jpg' | relative_url }}" alt="Un rider sigue el track al pie de una colina erosionada"><span class="day-n">03</span></figure><small>Enlace</small><h3>Hacia la salida de la especial</h3><p>A ritmo tranquilo, siguiendo el track, todos juntos.</p></li>
     <li><figure><img src="{{ '/assets/img/gt-prova.jpg' | relative_url }}" alt="Un rider con casco integral afronta las dunas"><span class="day-n">04</span></figure><small>Especial</small><h3>Navegación y avituallamientos</h3><p>El corazón del día, con los avituallamientos indicados en la ficha de etapa.</p></li>
-    <li><figure><img src="{{ '/assets/img/gt-arrivo.jpg' | relative_url }}" alt="Un rider traza una curva en la arena delante de las tiendas del campamento"><span class="day-n">05</span></figure><small>Llegada</small><h3>Campamento u hotel</h3><p>Mecánicos, zona de carga, masajes, una ducha.</p></li>
+    <li><figure><img src="{{ '/assets/img/gt-arrivo.jpg' | relative_url }}" alt="Un rider traza una curva en la arena delante de las tiendas del campamento"><span class="day-n">05</span></figure><small>Llegada</small><h3>Campamento u hotel</h3><p>Mecánicos, zona de carga, una ducha.</p></li>
     <li><figure><img src="{{ '/assets/img/intervista.jpg' | relative_url }}" alt="Entrevista con micrófono en el desierto, en el Bar Tembaine"><span class="day-n">06</span></figure><small>18:00 · Tarde</small><h3>Bar Tembaine y briefing</h3><p>A las 18:00 el relato del día con los protagonistas y los invitados; a las 18:30 el briefing sobre la etapa de mañana, con el Sand Factor y la ficha de etapa.</p></li>
     <li><figure><img src="{{ '/assets/img/voce-sera.jpg' | relative_url }}" alt="Un rider sentado en silencio en el campamento, por la noche"><span class="day-n">07</span></figure><small>19:30 · Cena</small><h3>Todos a la mesa</h3><p>La cena con la caravana, luego el campamento o el hotel y la noche en el desierto.</p></li>
   </ol>

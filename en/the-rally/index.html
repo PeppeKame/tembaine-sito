@@ -39,7 +39,7 @@ description: How the Tembaine Desert Rally works - stages, special stages, roadb
       <article class="feat"><span class="ic ic-map-pin" aria-hidden="true"></span><h3>Waypoints</h3><p>The compulsory points of each special stage, written in the roadbook. You reach them by reading notes, distances and features of the terrain.</p></article>
       <article class="feat"><span class="ic ic-compass" aria-hidden="true"></span><h3>Roadbook</h3><p>Digital, in an app with an electronic compass and GPS trip meter. In the Race you use only the roadbook; in Experience you also have the GPX track.</p></article>
       <article class="feat"><span class="ic ic-gauge" aria-hidden="true"></span><h3>Sand Factor</h3><p>Every evening at the briefing, a 1 to 5 rating of the sand on the next stage. More sand means more battery use.</p></article>
-      <article class="feat"><span class="ic ic-tent" aria-hidden="true"></span><h3>Camp</h3><p>At the finish, in a hotel or at the camp: mechanics, charging area, massages, dinner and the story of the day.</p></article>
+      <article class="feat"><span class="ic ic-tent" aria-hidden="true"></span><h3>Camp</h3><p>At the finish, in a hotel or at the camp: mechanics, charging area, dinner and the story of the day.</p></article>
     </div>
   </div>
 </section>
@@ -94,6 +94,7 @@ description: How the Tembaine Desert Rally works - stages, special stages, roadb
         <span class="n">Stage {{ forloop.index }} </span>
         <h3>{{ t.nome_en | default: t.nome }}</h3>
         <span class="km">{{ t.km }} <small>km</small></span>
+        <p class="km-due"><b>Race</b> {{ t.km }} km · <b>Experience</b> ~{{ t.km_exp }} km</p>
         <p>{{ t.descrizione_en | default: t.note_en }}</p>
       </article>
       {% endfor %}
@@ -117,7 +118,7 @@ description: How the Tembaine Desert Rally works - stages, special stages, roadb
     <li><figure><img src="{{ '/assets/img/gt-partenza.jpg' | relative_url }}" alt="A group of riders coming out of a rock canyon"><span class="day-n">02</span></figure><small>Start</small><h3>Off we go</h3><p>At the time announced the evening before, with water and food at the start.</p></li>
     <li><figure><img src="{{ '/assets/img/gt-trasferimento.jpg' | relative_url }}" alt="A rider following the track at the foot of an eroded hill"><span class="day-n">03</span></figure><small>Transfer</small><h3>To the start of the special stage</h3><p>At an easy pace, following the track, all together.</p></li>
     <li><figure><img src="{{ '/assets/img/gt-prova.jpg' | relative_url }}" alt="A rider in a full-face helmet tackling the dunes"><span class="day-n">04</span></figure><small>Special stage</small><h3>Navigation and refreshment points</h3><p>The heart of the day, with refreshment points shown on the stage sheet.</p></li>
-    <li><figure><img src="{{ '/assets/img/gt-arrivo.jpg' | relative_url }}" alt="A rider carving a turn in the sand in front of the camp tents"><span class="day-n">05</span></figure><small>Finish</small><h3>Camp or hotel</h3><p>Mechanics, charging area, massages, a shower.</p></li>
+    <li><figure><img src="{{ '/assets/img/gt-arrivo.jpg' | relative_url }}" alt="A rider carving a turn in the sand in front of the camp tents"><span class="day-n">05</span></figure><small>Finish</small><h3>Camp or hotel</h3><p>Mechanics, charging area, a shower.</p></li>
     <li><figure><img src="{{ '/assets/img/intervista.jpg' | relative_url }}" alt="A microphone interview in the desert, at the Bar Tembaine"><span class="day-n">06</span></figure><small>18:00 · Evening</small><h3>Bar Tembaine and briefing</h3><p>At 18:00 the story of the day with the protagonists and guests; at 18:30 the briefing on tomorrow's stage, with the Sand Factor and the stage sheet.</p></li>
     <li><figure><img src="{{ '/assets/img/voce-sera.jpg' | relative_url }}" alt="A rider sitting quietly at the camp in the evening"><span class="day-n">07</span></figure><small>19:30 · Dinner</small><h3>Everyone at the table</h3><p>Dinner with the caravan, then the camp or the hotel and a night in the desert.</p></li>
   </ol>

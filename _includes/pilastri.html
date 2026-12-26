@@ -1,0 +1,24 @@
+{% comment %} I tre pilastri del Tembaine (IT/EN/ES). Per cambiare foto: sostituire i tre file indicati in "src". {% endcomment %}
+{% assign L = page.lang | default: 'it' %}
+{% if L == 'en' %}{% assign p_k = "The three pillars" %}{% assign p_h = "Legs are not enough here" %}{% assign p_p = "Training, navigation and strategy: this is what sets Tembaine apart from an MTB race and makes it a true rally raid on e-bikes." %}
+{% assign a_h = "Training" %}{% assign a_p = "Fitness, endurance and riding technique. Six days in a row, on sand, tracks and rock." %}{% assign a_alt = "A rider climbing a dune on an e-bike in the full sun" %}
+{% assign b_h = "Navigation" %}{% assign b_p = "Finding your way and reading the roadbook. The fastest rider does not always win: the one who does not get lost does." %}{% assign b_alt = "A rider checking the handlebar of his e-bike before the start" %}
+{% assign c_h = "Strategy" %}{% assign c_p = "Managing your battery range wisely. Knowing when to use the motor, and when to save it, is worth as much as strong legs." %}{% assign c_alt = "A rider on the crest of a dune, his long shadow on the sand" %}
+{% elsif L == 'es' %}{% assign p_k = "Los tres pilares" %}{% assign p_h = "Aquí no bastan las piernas" %}{% assign p_p = "Entrenamiento, navegación y estrategia: es lo que distingue al Tembaine de una carrera de MTB y lo convierte en un auténtico rally raid en e-bike." %}
+{% assign a_h = "Entrenamiento" %}{% assign a_p = "Preparación física, resistencia y técnica de conducción. Seis días seguidos, entre arena, pistas y roca." %}{% assign a_alt = "Un rider sube una duna en e-bike a pleno sol" %}
+{% assign b_h = "Navegación" %}{% assign b_p = "Orientarse e interpretar el roadbook. No siempre gana quien va más rápido: gana quien no se pierde." %}{% assign b_alt = "Un rider revisa el manillar de su e-bike antes de la salida" %}
+{% assign c_h = "Estrategia" %}{% assign c_p = "Gestionar con cabeza la autonomía de la batería. Saber cuándo usar el motor, y cuándo ahorrarlo, vale tanto como las piernas." %}{% assign c_alt = "Un rider en la cresta de una duna, con su larga sombra en la arena" %}
+{% else %}{% assign p_k = "I tre pilastri" %}{% assign p_h = "Qui le gambe non bastano" %}{% assign p_p = "Allenamento, navigazione e strategia: è quello che distingue il Tembaine da una gara di MTB e lo rende un autentico rally raid in e-bike." %}
+{% assign a_h = "Allenamento" %}{% assign a_p = "Preparazione atletica, resistenza e tecnica di guida. Sei giorni di fila, tra sabbia, piste e roccia." %}{% assign a_alt = "Un rider sale una duna in e-bike in pieno sole" %}
+{% assign b_h = "Navigazione" %}{% assign b_p = "Orientarsi e interpretare il roadbook. Non vince sempre chi va più forte: vince chi non si perde." %}{% assign b_alt = "Un rider controlla il manubrio della sua e-bike prima della partenza" %}
+{% assign c_h = "Strategia" %}{% assign c_p = "Gestire con intelligenza l'autonomia della batteria. Sapere quando usare il motore, e quando risparmiarlo, vale quanto le gambe." %}{% assign c_alt = "Un rider sulla cresta di una duna, con la sua ombra lunga sulla sabbia" %}{% endif %}
+<section class="pil" aria-labelledby="pil-h">
+  <div class="wrap">
+    <div class="pil-head"><div><p class="kicker">{{ p_k }}</p><h2 id="pil-h">{{ p_h }}</h2></div><p>{{ p_p }}</p></div>
+    <ol class="pil-grid">
+      <li><img src="{{ '/assets/img/dune-salita.jpg' | relative_url }}" alt="{{ a_alt }}" loading="lazy" style="object-position:60% 50%"><div><h3>{{ a_h }}</h3><p>{{ a_p }}</p></div></li>
+      <li><img src="{{ '/assets/img/pettorale.jpg' | relative_url }}" alt="{{ b_alt }}" loading="lazy" style="object-position:52% 50%"><div><h3>{{ b_h }}</h3><p>{{ b_p }}</p></div></li>
+      <li><img src="{{ '/assets/img/salita-ombra.jpg' | relative_url }}" alt="{{ c_alt }}" loading="lazy" style="object-position:56% 50%"><div><h3>{{ c_h }}</h3><p>{{ c_p }}</p></div></li>
+    </ol>
+  </div>
+</section>

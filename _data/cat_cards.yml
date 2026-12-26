@@ -4,7 +4,7 @@ it:
   race_alt: Rider Race in curva sulla sabbia, con una nuvola di sabbia alzata dalla ruota
   race_sub: La gara cronometrata
   race:
-    - Classifica generale a tempo e maglia del leader
+    - Classifica generale a tempo, con segno distintivo del leader
     - Navigazione solo con il roadbook
     - Waypoint da toccare in ordine nelle prove speciali
     - Motore limitato a 25 km/h, come da omologazione
@@ -15,14 +15,14 @@ it:
     - Chilometraggio ridotto del 35% circa rispetto alla Race
     - "Roadbook più traccia GPX: si pedala in gruppo, con una guida e senza cronometro"
     - Pick-up e jeep in appoggio
-    - Se una tappa ti ispira, la corri in modalità Race
+    - Se una tappa ti ispira, la corri in modalità Race, con le regole della Race
     - Assistenza meccanica a fine tappa
 en:
   da: from
   race_alt: A Race rider cornering on sand, the wheel throwing up a cloud of sand
   race_sub: The timed race
   race:
-    - Overall classification on time and a leader's jersey
+    - Overall classification on time, with a distinctive mark for the leader
     - Navigation by roadbook only
     - Waypoints to hit in order on the special stages
     - Motor limited to 25 km/h, as type-approved
@@ -33,14 +33,14 @@ en:
     - About 35% fewer kilometres than the Race
     - "Roadbook plus GPX track: you ride in a group, with a guide and no clock"
     - Pick-up trucks and jeeps in support
-    - If a stage inspires you, ride it in Race mode
+    - If a stage inspires you, ride it in Race mode, under Race rules
     - Mechanical support at the end of each stage
 es:
   da: desde
   race_alt: Un rider de Race traza una curva en la arena, levantando una nube con la rueda
   race_sub: La carrera cronometrada
   race:
-    - Clasificación general por tiempos y maillot de líder
+    - Clasificación general por tiempos, con distintivo para el líder
     - Navegación solo con roadbook
     - Waypoints que tocar en orden en las especiales
     - Motor limitado a 25 km/h, según homologación
@@ -51,5 +51,5 @@ es:
     - Kilometraje reducido en torno a un 35% respecto a la Race
     - "Roadbook más track GPX: se pedalea en grupo, con un guía y sin cronómetro"
     - Pick-up y jeeps de apoyo
-    - Si una etapa te inspira, la corres en modo Race
+    - Si una etapa te inspira, la corres en modo Race, con las reglas de la Race
     - Asistencia mecánica al final de cada etapa

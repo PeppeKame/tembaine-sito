@@ -62,7 +62,7 @@
     {% for t in ev.percorso %}{% assign f = foto[forloop.index] %}
     <div class="week-panel" id="wp-{{ forloop.index }}" role="tabpanel" aria-labelledby="wt-{{ forloop.index }}" hidden>
       <figure><img src="{{ '/assets/img/' | append: f | append: '.jpg' | relative_url }}" alt="{% if forloop.first %}{{ s_t1_alt }}{% else %}{{ s_t_alt }}{% endif %}" loading="lazy"></figure>
-      <div><small>{{ s_tappa }} {{ forloop.index }} {{ s_di }} {{ ev.percorso.size }}</small><h3>{{ t[k_nome] | default: t.nome }}</h3><p>{{ t[k_breve] | default: t.breve | default: t[k_note] | default: t.note }}</p><p class="km"><span><span class="ic ic-route" aria-hidden="true"></span>{{ t.km }} km</span></p></div>
+      <div><small>{{ s_tappa }} {{ forloop.index }} {{ s_di }} {{ ev.percorso.size }}</small><h3>{{ t[k_nome] | default: t.nome }}</h3><p>{{ t[k_breve] | default: t.breve | default: t[k_note] | default: t.note }}</p><p class="km"><span><span class="ic ic-route" aria-hidden="true"></span>Race {{ t.km }} km · Experience ~{{ t.km_exp }} km</span></p></div>
     </div>{% endfor %}
     <div class="week-panel" id="wp-{{ ev.percorso.size | plus: 1 }}" role="tabpanel" aria-labelledby="wt-{{ ev.percorso.size | plus: 1 }}" hidden>
       <figure><img src="{{ '/assets/img/' | append: foto[7] | append: '.jpg' | relative_url }}" alt="{{ s_r_alt }}" loading="lazy"></figure>

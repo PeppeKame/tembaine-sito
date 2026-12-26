@@ -38,7 +38,7 @@ description: Come funziona il Tembaine Desert Rally - tappe, prove speciali, roa
       <article class="feat"><span class="ic ic-map-pin" aria-hidden="true"></span><h3>Waypoint</h3><p>I punti obbligatori di ogni prova, scritti nel roadbook. Li raggiungi leggendo note, distanze e riferimenti del terreno.</p></article>
       <article class="feat"><span class="ic ic-compass" aria-hidden="true"></span><h3>Roadbook</h3><p>Digitale, su un'app con bussola elettronica e contachilometri GPS. Nella Race si usa solo il roadbook, nell'Experience c'è anche la traccia GPX.</p></article>
       <article class="feat"><span class="ic ic-gauge" aria-hidden="true"></span><h3>Sand Factor</h3><p>Ogni sera, al briefing, un indice da 1 a 5 della sabbia della tappa successiva. Più sabbia vuol dire più consumo di batteria.</p></article>
-      <article class="feat"><span class="ic ic-tent" aria-hidden="true"></span><h3>Bivacco</h3><p>All'arrivo, in hotel o al campo: meccanici, area di ricarica, massaggi, cena e il racconto della giornata.</p></article>
+      <article class="feat"><span class="ic ic-tent" aria-hidden="true"></span><h3>Bivacco</h3><p>All'arrivo, in hotel o al campo: meccanici, area di ricarica, cena e il racconto della giornata.</p></article>
     </div>
   </div>
 </section>
@@ -93,6 +93,7 @@ description: Come funziona il Tembaine Desert Rally - tappe, prove speciali, roa
         <span class="n">Tappa {{ forloop.index }} </span>
         <h3>{{ t.nome }}</h3>
         <span class="km">{{ t.km }} <small>km</small></span>
+        <p class="km-due"><b>Race</b> {{ t.km }} km · <b>Experience</b> ~{{ t.km_exp }} km</p>
         <p>{{ t.descrizione | default: t.note }}</p>
       </article>
       {% endfor %}
@@ -116,7 +117,7 @@ description: Come funziona il Tembaine Desert Rally - tappe, prove speciali, roa
     <li><figure><img src="{{ '/assets/img/gt-partenza.jpg' | relative_url }}" alt="Un gruppo di rider esce da un canyon di roccia"><span class="day-n">02</span></figure><small>Partenza</small><h3>Si parte</h3><p>All'orario comunicato la sera prima, con acqua e cibo al via.</p></li>
     <li><figure><img src="{{ '/assets/img/gt-trasferimento.jpg' | relative_url }}" alt="Un rider segue la traccia ai piedi di una collina erosa"><span class="day-n">03</span></figure><small>Trasferimento</small><h3>Verso il via della prova</h3><p>A ritmo tranquillo, seguendo la traccia, tutti insieme.</p></li>
     <li><figure><img src="{{ '/assets/img/gt-prova.jpg' | relative_url }}" alt="Un rider con il casco integrale affronta le dune"><span class="day-n">04</span></figure><small>Prova speciale</small><h3>Navigazione e ristori</h3><p>Il cuore della giornata, con i ristori indicati nella scheda di tappa.</p></li>
-    <li><figure><img src="{{ '/assets/img/gt-arrivo.jpg' | relative_url }}" alt="Un rider disegna una curva nella sabbia davanti alle tende del campo"><span class="day-n">05</span></figure><small>Arrivo</small><h3>Bivacco o hotel</h3><p>Meccanici, area di ricarica, massaggi, una doccia.</p></li>
+    <li><figure><img src="{{ '/assets/img/gt-arrivo.jpg' | relative_url }}" alt="Un rider disegna una curva nella sabbia davanti alle tende del campo"><span class="day-n">05</span></figure><small>Arrivo</small><h3>Bivacco o hotel</h3><p>Meccanici, area di ricarica, una doccia.</p></li>
     <li><figure><img src="{{ '/assets/img/intervista.jpg' | relative_url }}" alt="Intervista al microfono nel deserto, al Bar Tembaine"><span class="day-n">06</span></figure><small>18:00 · Sera</small><h3>Bar Tembaine e briefing</h3><p>Alle 18 il racconto della giornata con i protagonisti e gli ospiti; alle 18:30 il briefing sulla tappa di domani, con il Sand Factor e la scheda di tappa.</p></li>
     <li><figure><img src="{{ '/assets/img/voce-sera.jpg' | relative_url }}" alt="Un rider seduto in silenzio al campo, la sera"><span class="day-n">07</span></figure><small>19:30 · Cena</small><h3>Tutti a tavola</h3><p>La cena con la carovana, poi il campo o l'hotel e la notte nel deserto.</p></li>
   </ol>
