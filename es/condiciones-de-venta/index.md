@@ -21,7 +21,7 @@ no_cta: true
 - **Requisitos:** el rally está reservado a mayores de edad. Los demás requisitos estarán en el [Reglamento]({{ '/es/reglamento/' | relative_url }}), próximamente.
 - **Derecho de desistimiento:** la inscripción es un servicio de ocio con una fecha concreta, por lo que no se aplica el desistimiento de 14 días (art. 59, letra n, del Código de Consumo italiano).
 
-Las reglas sobre renuncia, reembolso de los plazos y cesión de la plaza estarán en la página [Reembolsos y cancelaciones]({{ '/es/reembolsos/' | relative_url }}). Si quieres inscribirte antes de que se publiquen, escríbenos a [{{ site.email }}](mailto:{{ site.email }}) antes de pagar.
+Las reglas sobre renuncia, reembolso de los plazos y cesión de la plaza están en la página [Reembolsos y cancelaciones]({{ '/es/reembolsos/' | relative_url }}).
 
 Si estas reglas difieren de los Términos y condiciones generales que siguen, prevalecen estas reglas.
 
