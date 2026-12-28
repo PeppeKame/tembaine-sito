@@ -22,5 +22,5 @@ You can read the [cookie policy](https://www.iubenda.com/privacy-policy/{{ site.
 
 The full notice opens below. If you cannot see it, you can [read it on the iubenda website](https://www.iubenda.com/privacy-policy/{{ site.iubenda.policy.en }}/full-legal).
 
-<div class="iub-doc"><a href="https://www.iubenda.com/privacy-policy/{{ site.iubenda.policy.en }}" class="iubenda-nostyle no-brand iubenda-noiframe iubenda-embed iub-body-embed" title="Privacy notice">Privacy notice</a></div>
+<div class="iub-doc"><a href="https://www.iubenda.com/privacy-policy/{{ site.iubenda.policy.en }}" class="iubenda-nostyle no-brand iubenda-noiframe iubenda-embed iub-no-markup iub-body-embed" title="Privacy notice">Privacy notice</a></div>
 <script src="https://cdn.iubenda.com/iubenda.js" async></script>

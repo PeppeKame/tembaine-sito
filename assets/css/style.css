@@ -1542,3 +1542,11 @@ i.kmb-r{background:var(--ink)}i.kmb-e{background:var(--orange)}
 .stage-card .km-due{font-size:14px;margin:0 0 6px;color:var(--rust)}
 .vs-switch li strong{display:inline}
 @media(max-width:900px){.route-line li b i{display:none}}
+
+/* Informativa iubenda incorporata nelle pagine privacy (28/12/2026) */
+.iub-doc{overflow-wrap:anywhere}
+.iub-doc h1{font-size:clamp(26px,3vw,34px);margin:28px 0 12px}
+.iub-doc h2{font-size:clamp(22px,2.4vw,28px)}
+.iub-doc h3{font-size:20px;margin:24px 0 8px}
+.iub-doc h4,.iub-doc h5{font-size:17px;margin:18px 0 6px}
+.iub-doc img,.iub-doc table{max-width:100%}

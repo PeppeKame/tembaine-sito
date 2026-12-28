@@ -22,5 +22,5 @@ Puedes leer la [política de cookies](https://www.iubenda.com/privacy-policy/{{ 
 
 La política completa se abre aquí abajo. Si no la ves, puedes [leerla en el sitio de iubenda](https://www.iubenda.com/privacy-policy/{{ site.iubenda.policy.es }}/full-legal).
 
-<div class="iub-doc"><a href="https://www.iubenda.com/privacy-policy/{{ site.iubenda.policy.es }}" class="iubenda-nostyle no-brand iubenda-noiframe iubenda-embed iub-body-embed" title="Política de privacidad">Política de privacidad</a></div>
+<div class="iub-doc"><a href="https://www.iubenda.com/privacy-policy/{{ site.iubenda.policy.es }}" class="iubenda-nostyle no-brand iubenda-noiframe iubenda-embed iub-no-markup iub-body-embed" title="Política de privacidad">Política de privacidad</a></div>
 <script src="https://cdn.iubenda.com/iubenda.js" async></script>
