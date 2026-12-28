@@ -34,6 +34,7 @@
     </div>
     <div class="legal">
       <span>© {{ site.time | date: '%Y' }} Tembaine Desert Rally · <a href="#" class="iubenda-cs-preferences-link" data-cookie-pref>{{ t.cookie_pref }}</a></span>
+      <span class="legal-societa" style="flex-basis:100%;order:3;font-size:12px;line-height:1.6">{% for s in site.data.societa %}{{ s.nome }} · {{ s.indirizzo }}{% if s.piva != "" %} · {% if L == 'en' %}VAT no.{% elsif L == 'es' %}N.º IVA{% else %}P. IVA e C.F.{% endif %} {{ s.piva }}{% endif %}{% unless forloop.last %}<br>{% endunless %}{% endfor %}</span>
       <span class="legal-lang" aria-label="{{ t.lingua }}">
         <a href="{{ alt_it | relative_url }}" lang="it"{% if L == 'it' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/it.svg' | relative_url }}" alt="">IT</a>
         <a href="{{ alt_en | relative_url }}" lang="en"{% if L == 'en' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/en.svg' | relative_url }}" alt="">EN</a>
