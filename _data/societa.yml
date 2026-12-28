@@ -1,0 +1,10 @@
+# Ragione sociale nel footer del sito (e da copiare nel footer del portale).
+# 28/12/2026: per ora entrambe, decisione di Alessandro. Dopo la risposta della
+# commercialista si toglie quella che non organizza/incassa l'edizione 2027:
+# basta cancellare il blocco qui sotto, il footer si aggiorna da solo.
+- nome: TEMBAINE S.R.L.
+  indirizzo: Via della Pineta Sacchetti 49, 00167 Roma
+  piva: "18074221005"
+- nome: ASD Green Desert
+  indirizzo: Via Francesco Schupfer 77, 00167 Roma
+  piva: ""   # codice fiscale dell'associazione da chiedere ad Alessandro
