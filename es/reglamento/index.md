@@ -6,11 +6,10 @@ kicker: Edición 2027
 intro: "Las reglas del Tembaine Desert Rally, explicadas con claridad. Al inscribirte las aceptas todas: léelas con calma antes de salir."
 description: Reglamento oficial del Tembaine Desert Rally 2027 - participación, certificado médico, categorías, e-bikes admitidas, material obligatorio, navegación, penalizaciones, clasificaciones, seguridad y responsabilidad.
 layout: legal
-aggiornato: "[DATA] · borrador"
+aggiornato: "28 de diciembre de 2026"
 hero_img: /assets/img/regolamento-hero.jpg
 hero_pos: center 62%
 no_cta: true
-bozza: true
 ---
 
 ## 1. El evento
@@ -19,7 +18,7 @@ bozza: true
 
 1.2 La edición 2027 se celebra del 14 al 21 de noviembre de 2027 y comprende 6 jornadas de carrera: un prólogo y 5 etapas. Cada etapa tiene una media de 70-80 km entre enlaces y especiales.
 
-1.3 Organiza la S.S.D. Tembaine Desert Rally, Via della Muratella 1735, 00054 Fiumicino (RM), Italia, en adelante "la organización". La carrera está dirigida por la Dirección de Carrera.
+1.3 Organizan el rally TEMBAINE S.R.L. (Via della Pineta Sacchetti 49, 00167 Roma, Italia, NIF-IVA 18074221005) y A.S.D. Green Desert, en adelante conjuntamente "la organización". La carrera está dirigida por la Dirección de Carrera.
 
 1.4 El sitio web oficial, donde se publica este reglamento, es la única referencia para la información sobre el evento. No son válidos los contenidos distintos aparecidos en newsletters, redes sociales o artículos de prensa.
 
@@ -28,11 +27,11 @@ bozza: true
 
 2.1 El rally está abierto a mujeres y hombres de cualquier nacionalidad que hayan cumplido 18 años en el momento de la inscripción.
 
-2.2 El número de participantes está limitado a [150] plazas. Las inscripciones abren el 22 de febrero de 2027 a las 12:00 y cierran el 31 de marzo de 2027 a las 23:59 (hora italiana), o antes si se agotan las plazas.
+2.2 El número de participantes está limitado a 150 plazas. Las inscripciones abren el 22 de febrero de 2027 a las 12:00 y cierran el 31 de marzo de 2027 a las 23:59 (hora italiana), o antes si se agotan las plazas.
 
 2.3 Pueden participar deportistas federados y no federados:
 - **federados:** con licencia de competición de ciclismo expedida por una Federación o por una entidad de promoción deportiva de su país. La licencia vale como certificado médico solo si lleva el logo DataHealth y la fecha de caducidad de la aptitud para el ciclismo de competición;
-- **no federados:** se les afilia a la entidad a la que está adscrita la organización ([CSAIN]). La afiliación vale hasta el 31 de diciembre y cuesta [45] €, cuota de asociación incluida.
+- **no federados:** se les afilia a la entidad a la que está adscrita la organización. La afiliación vale hasta el 31 de diciembre y cuesta 45 €, cuota de asociación incluida.
 
 2.4 La organización puede rechazar una inscripción, comunicando el motivo, o excluir a un inscrito cuyo comportamiento perjudique la seguridad o la imagen del evento.
 
@@ -40,7 +39,7 @@ bozza: true
 
 3.1 Para participar es obligatorio un **certificado médico de aptitud para el ciclismo de competición** válido hasta el último día del rally. No se aceptan certificados de competición de otros deportes, como triatlón o atletismo.
 
-3.2 El certificado, o la licencia con DataHealth, se sube al área de inscrito indicando su fecha de caducidad, antes del [DATA]. Si no es conforme, se rechaza y hay que sustituirlo en el plazo indicado.
+3.2 El certificado, o la licencia con DataHealth, se sube al área de inscrito indicando su fecha de caducidad, a más tardar el **30 de octubre de 2027**. Si no es conforme, se rechaza y hay que sustituirlo en el plazo indicado.
 
 3.3 Quien no presente un certificado válido dentro del plazo no está inscrito correctamente, no puede tomar la salida y no tiene derecho a reembolso.
 
@@ -63,9 +62,9 @@ bozza: true
 
 5.2 **Experience.** Fórmula no competitiva, sin clasificación general. Las mismas etapas que la Race, con un kilometraje reducido en torno a un 35% y sin cronómetro. Se pedalea en grupo, acompañados por un guía, con pick-ups y jeeps de la organización como apoyo. Además del roadbook, el track GPX se entrega al guía del grupo antes de cada etapa. Quien se inscribe en la Experience comparte con la Race logística, asistencia, seguridad y vida de campamento.
 
-5.3 Quien está inscrito en la Experience puede disputar especiales sueltas en modo Race, con dos condiciones: cumplir íntegramente el reglamento Race, incluidas las características de la bici y la capacidad máxima de la batería de 900 Wh, y comunicar antes su decisión a la Dirección de Carrera. La participación ocasional no da acceso a la clasificación general Race.
+5.3 Quien está inscrito en la Experience puede disputar especiales sueltas en modo Race, con dos condiciones: cumplir íntegramente el reglamento Race, incluidas las características de la bici y la capacidad máxima de la batería de 900 Wh, y comunicar su decisión a la Dirección de Carrera. La participación ocasional no da acceso a la clasificación general Race.
 
-5.4 El cambio de categoría es posible hasta el [DATA], si hay plazas.
+5.4 El cambio de categoría es posible hasta el briefing de la noche, si hay plazas.
 
 
 ## 6. E-bikes admitidas
@@ -130,23 +129,19 @@ bozza: true
 
 9.5 El equipaje se entrega por la mañana a la hora indicada.
 
-## 10. Avituallamientos y asistencia mecánica
+## 10. Avituallamientos
 
-10.1 La organización proporciona agua y sales en la salida ([2] litros), durante la etapa al menos cada [30] km y en la llegada. Los avituallamientos, con agua, sales, geles y barritas, se comunican en el briefing y a menudo coinciden con los waypoints.
+10.1 La organización proporciona agua y sales en la salida, durante la etapa al menos cada 35 km y en la llegada. Los avituallamientos, con agua, sales, geles y barritas, se comunican en el briefing y a menudo coinciden con los waypoints.
 
-10.2 Al final de cada etapa, los mecánicos de la organización revisan y reparan las bicis. La mano de obra está incluida en la cuota; los recambios corren a cargo del rider. El rider sigue siendo responsable de comprobar el trabajo realizado.
+## 11. Asistencia mecánica
 
-10.3 Durante la etapa está prohibida cualquier asistencia externa, técnica o material. Los participantes sí pueden ayudarse e intercambiar material entre ellos.
+11.1 Al final de cada etapa, los mecánicos de la organización revisan y reparan las bicis. La mano de obra está incluida en la cuota; los recambios corren a cargo del rider. El rider sigue siendo responsable de comprobar el trabajo realizado.
 
-10.4 Los mecánicos, masajistas o fisioterapeutas personales solo pueden trabajar entre una etapa y otra, si están acreditados por la organización, en los hoteles, en los campamentos y en las zonas indicadas.
+11.2 Durante la etapa está prohibida cualquier asistencia externa, técnica o material. Los participantes sí pueden ayudarse e intercambiar material entre ellos.
 
-10.5 Solo los vehículos autorizados pueden seguir la carrera. Los vehículos vinculados a los participantes no pueden ir por delante de los coches escoba en el recorrido.
+11.3 Los mecánicos, masajistas o fisioterapeutas personales solo pueden trabajar entre una etapa y otra, si están acreditados por la organización, en los hoteles, en los campamentos y en las zonas indicadas.
 
-## 11. Parque cerrado
-
-11.1 Al final de cada etapa, después de la asistencia mecánica, las bicis se llevan al parque cerrado, una zona vigilada, hacia las [20:00].
-
-11.2 El acceso está reservado al personal autorizado. Cualquier intervención no autorizada en una bici dentro del parque cerrado es una infracción del reglamento.
+11.4 Solo los vehículos autorizados pueden seguir la carrera. Los vehículos vinculados a los participantes no pueden ir por delante de los coches escoba en el recorrido.
 
 ## 12. Seguridad, abandono y rescate
 
@@ -158,7 +153,7 @@ bozza: true
 
 12.4 La bici se recupera con cuidado y se devuelve al rider. No se aceptan reclamaciones sobre su estado.
 
-12.5 Quien abandona una etapa o llega fuera del tiempo máximo puede volver a salir al día siguiente. Se le asigna el tiempo del último en llegar más una penalización de [30] minutos si abandonó antes de la mitad de la especial, o de [15] minutos si fue después.
+12.5 Quien abandona una etapa o llega fuera del tiempo máximo puede igualmente volver a salir al día siguiente. Se le asigna el tiempo del último en llegar más una penalización de 30 minutos si abandonó antes de la mitad de la especial, o de 15 minutos si fue después.
 
 12.6 Quien queda excluido de la clasificación puede seguir el rally en bici o en los vehículos de la organización, con el dorsal tachado y todos los servicios logísticos, pero sin cronometraje. Fuera del recorrido y de los tiempos de carrera no está cubierto por el servicio de rescate.
 
@@ -167,7 +162,7 @@ bozza: true
 
 | Infracción | Sanción |
 |---|---|
-| Asistencia externa, técnica o material, durante la etapa | [Descalificación] |
+| Asistencia externa, técnica o material, durante la etapa | Descalificación |
 | Bici no conforme en los controles técnicos, en la salida o en la llegada | Descalificación |
 | Dopaje mecánico o negativa a los controles | Descalificación |
 | Falta de material obligatorio en los controles | 60 minutos |
@@ -194,7 +189,7 @@ bozza: true
 
 14.3 Las clasificaciones de etapa se publican cada noche, a la hora anunciada en el briefing. En el briefing se premia al ganador de la etapa y al líder de la clasificación general, que lleva el distintivo de líder en la etapa siguiente.
 
-14.4 Los recursos contra decisiones de la Dirección de Carrera o contra las clasificaciones se presentan por escrito a la Dirección de Carrera en los 30 minutos siguientes a la notificación o publicación, con una fianza de [100] €, que se devuelve si el recurso se acepta.
+14.4 Los recursos contra decisiones de la Dirección de Carrera o contra las clasificaciones se presentan por escrito a la Dirección de Carrera en los 30 minutos siguientes a la notificación o publicación, con una fianza de 100 €, que se devuelve si el recurso se acepta.
 
 14.5 Es finisher quien completa todas las etapas dentro del tiempo máximo, y recibe el maillot de finisher.
 
@@ -259,7 +254,7 @@ bozza: true
 
 ## 22. Datos personales
 
-22.1 Los datos de los participantes son tratados por [RAGIONE SOCIALE] conforme al Reglamento (UE) 2016/679 (RGPD), como se indica en la [política de privacidad]({{ '/es/privacidad/' | relative_url }}). Sin el consentimiento para el tratamiento necesario no es posible inscribirse.
+22.1 Los datos de los participantes son tratados por A.S.D. Green Desert conforme al Reglamento (UE) 2016/679 (RGPD), como se indica en la [política de privacidad]({{ '/es/privacidad/' | relative_url }}). Sin el consentimiento para el tratamiento necesario no es posible inscribirse.
 
 22.2 Los datos se pueden transmitir a quienes trabajan para el evento: cronometraje, clasificaciones, seguimiento, fotógrafos y videógrafos, proveedores de los servicios de viaje.
 

@@ -6,11 +6,10 @@ kicker: 2027 edition
 intro: "The rules of the Tembaine Desert Rally, in plain words. By registering you accept them all: read them carefully before you set off."
 description: Official rules of the Tembaine Desert Rally 2027 - eligibility, medical certificate, categories, permitted e-bikes, mandatory kit, navigation, penalties, classifications, safety and liability.
 layout: legal
-aggiornato: "[DATA] · draft"
+aggiornato: "28 December 2026"
 hero_img: /assets/img/regolamento-hero.jpg
 hero_pos: center 62%
 no_cta: true
-bozza: true
 ---
 
 ## 1. The event
@@ -19,7 +18,7 @@ bozza: true
 
 1.2 The 2027 edition takes place from 14 to 21 November 2027 and includes 6 days of racing: a prologue and 5 stages. Each stage averages 70-80 km between liaisons and special stages.
 
-1.3 It is organised by S.S.D. Tembaine Desert Rally, Via della Muratella 1735, 00054 Fiumicino (RM), Italy, hereinafter "the organisation". The race is run by Race Direction.
+1.3 It is organised by TEMBAINE S.R.L. (Via della Pineta Sacchetti 49, 00167 Rome, Italy, VAT no. 18074221005) and A.S.D. Green Desert, hereinafter jointly "the organisation". The race is run by Race Direction.
 
 1.4 The official website, where these rules are published, is the only reference for information about the event. Differing content published in newsletters, on social media or in press articles is not valid.
 
@@ -28,11 +27,11 @@ bozza: true
 
 2.1 The rally is open to women and men of any nationality who are at least 18 years old at the time of registration.
 
-2.2 The number of participants is limited to [150] places. Registration opens on 22 February 2027 at 12:00 and closes on 31 March 2027 at 23:59 (Italian time), or earlier if all places are taken.
+2.2 The number of participants is limited to 150 places. Registration opens on 22 February 2027 at 12:00 and closes on 31 March 2027 at 23:59 (Italian time), or earlier if all places are taken.
 
 2.3 Both licensed and unlicensed athletes can take part:
 - **licensed:** with a competitive cycling licence issued by a Federation or a sports promotion body in their own country. The licence counts as a medical certificate only if it carries the DataHealth logo and the expiry date of fitness for competitive cycling;
-- **unlicensed:** they are given membership of the body the organisation is affiliated with ([CSAIN]). The membership is valid until 31 December and costs €[45], association fee included.
+- **unlicensed:** they are given membership of the body the organisation is affiliated with. The membership is valid until 31 December and costs €45, association fee included.
 
 2.4 The organisation may refuse a registration, stating the reason, or exclude a registered participant whose behaviour harms the safety or image of the event.
 
@@ -40,7 +39,7 @@ bozza: true
 
 3.1 To take part you must have a **medical certificate for competitive cycling** valid until the last day of the rally. Certificates for other competitive sports, such as triathlon or athletics, are not accepted.
 
-3.2 The certificate, or the licence with DataHealth, is uploaded to your participant area with its expiry date, by [DATA]. If it does not comply it is rejected and must be replaced within the time given.
+3.2 The certificate, or the licence with DataHealth, is uploaded to your participant area with its expiry date, by **30 October 2027**. If it does not comply it is rejected and must be replaced within the time given.
 
 3.3 Anyone who does not provide a valid certificate in time is not properly registered, cannot start and is not entitled to a refund.
 
@@ -63,9 +62,9 @@ bozza: true
 
 5.2 **Experience.** A non-competitive format, with no overall classification. The same stages as the Race, with about 35% fewer kilometres and no clock. You ride in a group, accompanied by a guide, with the organisation's pick-ups and jeeps in support. In addition to the roadbook, the GPX track is given to the group's guide before each stage. Experience participants share logistics, support, safety and camp life with the Race.
 
-5.3 Experience participants can ride single special stages in Race mode, on two conditions: they must follow the Race rules in full, including bike requirements and the maximum battery capacity of 900 Wh, and they must notify Race Control of their choice beforehand. Occasional participation does not give access to the Race overall classification.
+5.3 Experience participants can ride single special stages in Race mode, on two conditions: they must follow the Race rules in full, including bike requirements and the maximum battery capacity of 900 Wh, and they must notify Race Control of their choice. Occasional participation does not give access to the Race overall classification.
 
-5.4 You can change category until [DATA], if places are available.
+5.4 You can change category until the evening briefing, if places are available.
 
 
 ## 6. Permitted e-bikes
@@ -130,23 +129,19 @@ bozza: true
 
 9.5 Luggage must be handed in each morning at the time given.
 
-## 10. Aid stations and mechanical support
+## 10. Aid stations
 
-10.1 The organisation supplies water and electrolytes at the start ([2] litres), at least every [30] km during the stage, and at the finish. The aid stations, with water, electrolytes, gels and bars, are announced at the briefing and often coincide with waypoints.
+10.1 The organisation supplies water and electrolytes at the start, at least every 35 km during the stage, and at the finish. The aid stations, with water, electrolytes, gels and bars, are announced at the briefing and often coincide with waypoints.
 
-10.2 At the end of each stage the organisation's mechanics check and repair the bikes. Labour is included in the fee; spare parts are paid for by the rider. The rider remains responsible for checking the work done.
+## 11. Mechanical support
 
-10.3 Any outside assistance, technical or material, is forbidden during the stage. Participants may, however, help each other and share equipment.
+11.1 At the end of each stage the organisation's mechanics check and repair the bikes. Labour is included in the fee; spare parts are paid for by the rider. The rider remains responsible for checking the work done.
 
-10.4 Personal mechanics, massage therapists or physiotherapists may work only between one stage and the next, if accredited by the organisation, in the hotels, camps and designated areas.
+11.2 Any outside assistance, technical or material, is forbidden during the stage. Participants may, however, help each other and share equipment.
 
-10.5 Only authorised vehicles may follow the race. Vehicles connected with participants may not go ahead of the sweep cars on the route.
+11.3 Personal mechanics, massage therapists or physiotherapists may work only between one stage and the next, if accredited by the organisation, in the hotels, camps and designated areas.
 
-## 11. Parc fermé
-
-11.1 At the end of each stage, after mechanical support, the bikes are taken to the parc fermé, a guarded area, at around [20:00].
-
-11.2 Access is reserved for authorised staff. Any unauthorised work on a bike in the parc fermé is a breach of the rules.
+11.4 Only authorised vehicles may follow the race. Vehicles connected with participants may not go ahead of the sweep cars on the route.
 
 ## 12. Safety, retirement and recovery
 
@@ -158,7 +153,7 @@ bozza: true
 
 12.4 The bike is recovered with care and returned to the rider. No claims about its condition are accepted.
 
-12.5 Anyone who retires from a stage or finishes outside the time limit can start again the next day. They are given the time of the last finisher plus a penalty of [30] minutes if they retired before the halfway point of the special stage, or [15] minutes if after.
+12.5 Anyone who retires from a stage or finishes outside the time limit can still start again the next day. They are given the time of the last finisher plus a penalty of 30 minutes if they retired before the halfway point of the special stage, or 15 minutes if after.
 
 12.6 Anyone excluded from the classification can follow the rally by bike or on the organisation's vehicles, with their number crossed out and all the logistics services, but without timing. Outside the route and the race times they are not covered by the recovery service.
 
@@ -167,7 +162,7 @@ bozza: true
 
 | Infringement | Sanction |
 |---|---|
-| Outside assistance, technical or material, during the stage | [Disqualification] |
+| Outside assistance, technical or material, during the stage | Disqualification |
 | Bike failing technical checks, at the start or finish | Disqualification |
 | Mechanical doping or refusing checks | Disqualification |
 | Mandatory kit missing at a check | 60 minutes |
@@ -194,7 +189,7 @@ bozza: true
 
 14.3 Stage classifications are published every evening, at the time announced at the briefing. At the briefing prizes go to the stage winner and to the leader of the overall classification, who carries the leader's distinctive mark on the next stage.
 
-14.4 Appeals against decisions of Race Direction or against the classifications are submitted in writing to Race Direction within 30 minutes of notification or publication, with a deposit of €[100], returned if the appeal is upheld.
+14.4 Appeals against decisions of Race Direction or against the classifications are submitted in writing to Race Direction within 30 minutes of notification or publication, with a deposit of €100, returned if the appeal is upheld.
 
 14.5 A finisher is anyone who completes all the stages within the time limit, and receives the finisher's jersey.
 
@@ -259,7 +254,7 @@ bozza: true
 
 ## 22. Personal data
 
-22.1 Participants' data are processed by [RAGIONE SOCIALE] under Regulation (EU) 2016/679 (GDPR), as described in the [privacy notice]({{ '/en/privacy/' | relative_url }}). It is not possible to register without consenting to the necessary processing.
+22.1 Participants' data are processed by A.S.D. Green Desert under Regulation (EU) 2016/679 (GDPR), as described in the [privacy notice]({{ '/en/privacy/' | relative_url }}). It is not possible to register without consenting to the necessary processing.
 
 22.2 The data may be passed on to those working for the event: timing, classifications, tracking, photographers and videographers, travel service providers.
 

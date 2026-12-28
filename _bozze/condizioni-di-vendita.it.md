@@ -13,7 +13,7 @@ bozza: true
 
 ## 1. Chi vende
 
-1.1 Queste condizioni regolano gli acquisti fatti sul portale [iscrizioni.tembainedesertrally.com]({{ site.portale_url }}). Il venditore è [S.S.D. Tembaine Desert Rally], Via della Muratella 1735, 00054 Fiumicino (RM), [P. IVA / C.F.], email [{{ site.email }}](mailto:{{ site.email }}), di seguito "l'organizzazione".
+1.1 Queste condizioni regolano gli acquisti fatti sul portale [iscrizioni.tembainedesertrally.com]({{ site.portale_url }}). Il venditore è [TEMBAINE S.R.L. e/o A.S.D. Green Desert, DA DECIDERE], [SEDE], [P. IVA / C.F.], email [{{ site.email }}](mailto:{{ site.email }}), di seguito "l'organizzazione".
 
 1.2 Al momento dell'acquisto spunti la casella con cui dichiari di aver letto e accettato queste condizioni, il [Regolamento]({{ '/regolamento/' | relative_url }}), la pagina [Rimborsi e cancellazioni]({{ '/rimborsi/' | relative_url }}) e l'[informativa privacy]({{ '/privacy/' | relative_url }}). La spunta vale come prova della lettura e dell'accettazione.
 

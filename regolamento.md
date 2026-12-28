@@ -5,11 +5,10 @@ kicker: Edizione 2027
 intro: "Le regole del Tembaine Desert Rally, scritte in chiaro. Iscrivendoti le accetti tutte: leggile con calma prima di partire."
 description: Regolamento ufficiale del Tembaine Desert Rally 2027 - partecipazione, certificato medico, categorie, e-bike ammesse, materiale obbligatorio, navigazione, penalità, classifiche, sicurezza e responsabilità.
 layout: legal
-aggiornato: "[DATA] · bozza"
+aggiornato: "28 dicembre 2026"
 hero_img: /assets/img/regolamento-hero.jpg
 hero_pos: center 62%
 no_cta: true
-bozza: true
 ---
 
 ## 1. L'evento
@@ -18,7 +17,7 @@ bozza: true
 
 1.2 L'edizione 2027 si svolge dal 14 al 21 novembre 2027 e comprende 6 giornate di gara: un prologo e 5 tappe. Ogni tappa misura in media 70-80 km tra trasferimenti e prove speciali.
 
-1.3 Organizza la S.S.D. Tembaine Desert Rally, Via della Muratella 1735, 00054 Fiumicino (RM), di seguito "l'organizzazione". La gara è diretta dalla Direzione Gara.
+1.3 Organizzano il rally TEMBAINE S.R.L. (Via della Pineta Sacchetti 49, 00167 Roma, P. IVA 18074221005) e A.S.D. Green Desert, di seguito insieme "l'organizzazione". La gara è diretta dalla Direzione Gara.
 
 1.4 Il sito ufficiale, dove è pubblicato questo regolamento, è l'unico riferimento per le informazioni sull'evento. Non valgono contenuti diversi apparsi in newsletter, social o articoli di stampa.
 
@@ -27,11 +26,11 @@ bozza: true
 
 2.1 Il rally è aperto a donne e uomini di ogni nazionalità che abbiano compiuto 18 anni al momento dell'iscrizione.
 
-2.2 Il numero di partecipanti è chiuso a [150] posti. Le iscrizioni aprono il 22 febbraio 2027 alle 12 e chiudono il 31 marzo 2027 alle 23:59, o prima al raggiungimento dei posti.
+2.2 Il numero di partecipanti è chiuso a 150 posti. Le iscrizioni aprono il 22 febbraio 2027 alle 12 e chiudono il 31 marzo 2027 alle 23:59, o prima al raggiungimento dei posti.
 
 2.3 Possono partecipare atleti tesserati e non tesserati:
 - **tesserati:** con licenza agonistica per il ciclismo rilasciata da una Federazione o da un Ente di promozione sportiva del proprio Paese. La tessera vale come certificato medico solo se riporta il logo DataHealth e la scadenza dell'idoneità al ciclismo agonistico;
-- **non tesserati:** vengono tesserati con l'ente a cui è affiliata l'organizzazione ([CSAIN]). La tessera vale fino al 31 dicembre e costa [45] €, compresa la quota associativa.
+- **non tesserati:** vengono tesserati con l'ente a cui è affiliata l'organizzazione. La tessera vale fino al 31 dicembre e costa 45 €, compresa la quota associativa.
 
 2.4 L'organizzazione può rifiutare un'iscrizione, comunicandone il motivo, o escludere un iscritto il cui comportamento danneggi la sicurezza o l'immagine dell'evento.
 
@@ -39,7 +38,7 @@ bozza: true
 
 3.1 Per partecipare è obbligatorio un **certificato medico agonistico per il ciclismo** valido fino all'ultimo giorno del rally. Non si accettano certificati agonistici di altri sport, come triathlon o atletica.
 
-3.2 Il certificato, o la tessera con DataHealth, si carica nella propria area iscritti indicandone la scadenza, entro il [DATA]. Se non è conforme viene rifiutato e va sostituito entro i termini indicati.
+3.2 Il certificato, o la tessera con DataHealth, si carica nella propria area iscritti indicandone la scadenza, entro il **30 ottobre 2027**. Se non è conforme viene rifiutato e va sostituito entro i termini indicati.
 
 3.3 Chi non presenta un certificato valido nei termini non è regolarmente iscritto, non può partire e non ha diritto al rimborso.
 
@@ -62,9 +61,9 @@ bozza: true
 
 5.2 **Experience.** Formula non agonistica, senza classifica generale. Stesse tappe della Race, con un chilometraggio ridotto del 35% circa e senza cronometro. Si pedala in gruppo, accompagnati da una guida, con pick-up e jeep dell'organizzazione in appoggio. Oltre al roadbook, la traccia GPX viene data alla guida del gruppo prima di ogni tappa. Chi è iscritto all'Experience condivide con la Race logistica, assistenza, sicurezza e vita di campo.
 
-5.3 Chi è iscritto all'Experience può disputare singole prove speciali in modalità Race, a due condizioni: rispettare integralmente il regolamento Race, comprese le caratteristiche della bici e la capacità massima della batteria di 900 Wh, e comunicare prima la propria scelta alla Direzione Gara. La partecipazione occasionale non dà accesso alla classifica generale Race.
+5.3 Chi è iscritto all'Experience può disputare singole prove speciali in modalità Race, a due condizioni: rispettare integralmente il regolamento Race, comprese le caratteristiche della bici e la capacità massima della batteria di 900 Wh, e comunicare la propria scelta alla Direzione Gara. La partecipazione occasionale non dà accesso alla classifica generale Race.
 
-5.4 Il cambio di categoria è possibile fino al [DATA], se ci sono posti.
+5.4 Il cambio di categoria è possibile fino al briefing serale, se ci sono posti.
 
 
 ## 6. E-bike ammesse
@@ -75,7 +74,7 @@ bozza: true
 
 6.3 Sono vietate le modifiche al motore, alla batteria o al software che aumentano potenza o velocità, anche solo temporaneamente. Il sensore di velocità deve essere fissato saldamente alla ruota.
 
-6.4 Telaio e ruote restano gli stessi per tutta la gara. Si possono sostituire solo con ruote di scorta controllate alla verifica tecnica. Misura di ruote e pneumatici è libera, purché conforme al certificato del costruttore.
+6.4 Telaio e ruote restano gli stessi per tutta la gara. Le ruote si possono sostituire solo con ruote di scorta controllate alla verifica tecnica. Misura di ruote e pneumatici è libera, purché conforme al certificato del costruttore.
 
 6.5 Sono ammessi i tandem: i due partecipanti hanno lo stesso numero di gara.
 
@@ -129,23 +128,19 @@ bozza: true
 
 9.5 I bagagli vanno consegnati la mattina all'orario indicato.
 
-## 10. Ristori e assistenza meccanica
+## 10. Ristori
 
-10.1 L'organizzazione fornisce acqua e sali alla partenza ([2] litri), durante la tappa almeno ogni [30] km e all'arrivo. I ristori, con acqua, sali, gel e barrette, sono comunicati al briefing e spesso coincidono con i waypoint.
+10.1 L'organizzazione fornisce acqua e sali alla partenza, durante la tappa almeno ogni 35 km e all'arrivo. I ristori, con acqua, sali, gel e barrette, sono comunicati al briefing e spesso coincidono con i waypoint.
 
-10.2 All'arrivo di ogni tappa i meccanici dell'organizzazione controllano e riparano le bici. La manodopera è inclusa nella quota; i ricambi sono a carico del rider. Il rider resta responsabile di verificare il lavoro eseguito.
+## 11. Assistenza meccanica
 
-10.3 Durante la tappa è vietata qualsiasi assistenza esterna, tecnica o materiale. I partecipanti possono invece aiutarsi e scambiarsi materiale tra loro.
+11.1 All'arrivo di ogni tappa i meccanici dell'organizzazione controllano e riparano le bici. La manodopera è inclusa nella quota; i ricambi sono a carico del rider. Il rider resta responsabile di verificare il lavoro eseguito.
 
-10.4 Meccanici, massaggiatori o fisioterapisti personali possono lavorare solo tra una tappa e l'altra, se accreditati dall'organizzazione, negli hotel, nei campi e nelle aree indicate.
+11.2 Durante la tappa è vietata qualsiasi assistenza esterna, tecnica o materiale. I partecipanti possono invece aiutarsi e scambiarsi materiale tra loro.
 
-10.5 Solo i veicoli autorizzati possono seguire la gara. I veicoli legati ai partecipanti non possono precedere le auto scopa sul percorso.
+11.3 Meccanici, massaggiatori o fisioterapisti personali possono lavorare solo tra una tappa e l'altra, se accreditati dall'organizzazione, negli hotel, nei campi e nelle aree indicate.
 
-## 11. Parco chiuso
-
-11.1 Alla fine di ogni tappa, dopo l'assistenza meccanica, le bici vengono portate nel parco chiuso, un'area sorvegliata, verso le ore [20:00].
-
-11.2 L'accesso è riservato al personale autorizzato. Qualsiasi intervento non autorizzato su una bici nel parco chiuso è un'infrazione al regolamento.
+11.4 Solo i veicoli autorizzati possono seguire la gara. I veicoli legati ai partecipanti non possono precedere le auto scopa sul percorso.
 
 ## 12. Sicurezza, ritiro e recupero
 
@@ -157,7 +152,7 @@ bozza: true
 
 12.4 La bici viene recuperata con cura e riconsegnata al rider. Non si accettano reclami sul suo stato.
 
-12.5 Chi si ritira da una tappa o arriva fuori tempo massimo può ripartire il giorno dopo. Gli viene assegnato il tempo dell'ultimo arrivato più una penalità di [30] minuti se si è ritirato prima del punto di metà prova speciale, o di [15] minuti se dopo.
+12.5 Chi si ritira da una tappa o arriva fuori tempo massimo può comunque ripartire il giorno dopo. Gli viene assegnato il tempo dell'ultimo arrivato più una penalità di 30 minuti se si è ritirato prima della metà della prova speciale, o di 15 minuti se dopo.
 
 12.6 Chi è escluso dalla classifica può seguire il rally in bici o sui mezzi dell'organizzazione, con il numero barrato e tutti i servizi logistici, ma senza cronometraggio. Fuori dal percorso e dai tempi di gara non è coperto dal servizio di recupero.
 
@@ -166,7 +161,7 @@ bozza: true
 
 | Infrazione | Sanzione |
 |---|---|
-| Assistenza esterna, tecnica o materiale, durante la tappa | [Squalifica] |
+| Assistenza esterna, tecnica o materiale, durante la tappa | Squalifica |
 | Bici non conforme ai controlli tecnici, alla partenza o all'arrivo | Squalifica |
 | Doping meccanico o rifiuto dei controlli | Squalifica |
 | Materiale obbligatorio mancante ai controlli | 60 minuti |
@@ -193,7 +188,7 @@ bozza: true
 
 14.3 Le classifiche di tappa sono pubblicate ogni sera, all'orario annunciato al briefing. Al briefing si premiano il vincitore di tappa e il leader della classifica generale, che porta il segno distintivo del leader nella tappa successiva.
 
-14.4 I ricorsi contro decisioni della Direzione Gara o contro le classifiche si presentano per iscritto alla Direzione Gara entro 30 minuti dalla notifica o dalla pubblicazione, con una cauzione di [100] €, restituita se il ricorso viene accolto.
+14.4 I ricorsi contro decisioni della Direzione Gara o contro le classifiche si presentano per iscritto alla Direzione Gara entro 30 minuti dalla notifica o dalla pubblicazione, con una cauzione di 100 €, restituita se il ricorso viene accolto.
 
 14.5 È finisher chi completa tutte le tappe entro il tempo massimo e riceve la maglia finisher.
 
@@ -258,7 +253,7 @@ bozza: true
 
 ## 22. Dati personali
 
-22.1 I dati dei partecipanti sono trattati da [RAGIONE SOCIALE] secondo il Regolamento UE 2016/679 (GDPR), come indicato nell'[informativa privacy]({{ '/privacy/' | relative_url }}). Senza il consenso al trattamento necessario non è possibile iscriversi.
+22.1 I dati dei partecipanti sono trattati da A.S.D. Green Desert secondo il Regolamento UE 2016/679 (GDPR), come indicato nell'[informativa privacy]({{ '/privacy/' | relative_url }}). Senza il consenso al trattamento necessario non è possibile iscriversi.
 
 22.2 I dati possono essere trasmessi ai soggetti che lavorano per l'evento: cronometraggio, classifiche, tracciamento, fotografi e videomaker, fornitori dei servizi di viaggio.
 
