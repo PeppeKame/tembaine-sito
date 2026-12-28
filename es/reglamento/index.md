@@ -16,9 +16,9 @@ no_cta: true
 
 1.1 El Tembaine Desert Rally es una carrera por etapas de resistencia y orientación en e-MTB que se celebra en el sur de Túnez.
 
-1.2 La edición 2027 se celebra del 14 al 21 de noviembre de 2027 y comprende 6 jornadas de carrera: un prólogo y 5 etapas. Cada etapa tiene una media de 70-80 km entre enlaces y especiales.
+1.2 La edición 2027 se celebra del 14 al 21 de noviembre de 2027 y comprende 6 jornadas de carrera: un prólogo y 5 etapas. El recorrido, las etapas y las distancias se publican en el sitio web después del reconocimiento.
 
-1.3 Organizan el rally TEMBAINE S.R.L. (Via della Pineta Sacchetti 49, 00167 Roma, Italia, NIF-IVA 18074221005) y A.S.D. Green Desert, en adelante conjuntamente "la organización". La carrera está dirigida por la Dirección de Carrera.
+1.3 Organizan el rally TEMBAINE S.R.L. (Via della Pineta Sacchetti 49, 00167 Roma, Italia, NIF-IVA 18074221005) y A.S.D. Green Desert (Via Francesco Schupfer 77, 00167 Roma, Italia), en adelante conjuntamente "la organización". La carrera está dirigida por la Dirección de Carrera.
 
 1.4 El sitio web oficial, donde se publica este reglamento, es la única referencia para la información sobre el evento. No son válidos los contenidos distintos aparecidos en newsletters, redes sociales o artículos de prensa.
 
@@ -30,6 +30,7 @@ no_cta: true
 2.2 El número de participantes está limitado a 150 plazas. Las inscripciones abren el 22 de febrero de 2027 a las 12:00 y cierran el 31 de marzo de 2027 a las 23:59 (hora italiana), o antes si se agotan las plazas.
 
 2.3 Pueden participar deportistas federados y no federados:
+
 - **federados:** con licencia de competición de ciclismo expedida por una Federación o por una entidad de promoción deportiva de su país. La licencia vale como certificado médico solo si lleva el logo DataHealth y la fecha de caducidad de la aptitud para el ciclismo de competición;
 - **no federados:** se les afilia a la entidad a la que está adscrita la organización. La afiliación vale hasta el 31 de diciembre y cuesta 45 €, cuota de asociación incluida.
 
@@ -60,11 +61,11 @@ no_cta: true
 
 5.1 **Race.** Carrera cronometrada con clasificación general. Se navega solo con el roadbook, sin track GPX.
 
-5.2 **Experience.** Fórmula no competitiva, sin clasificación general. Las mismas etapas que la Race, con un kilometraje reducido en torno a un 35% y sin cronómetro. Se pedalea en grupo, acompañados por un guía, con pick-ups y jeeps de la organización como apoyo. Además del roadbook, el track GPX se entrega al guía del grupo antes de cada etapa. Quien se inscribe en la Experience comparte con la Race logística, asistencia, seguridad y vida de campamento.
+5.2 **Experience.** Fórmula no competitiva, sin clasificación general. Las mismas etapas que la Race, con un kilometraje reducido en torno a un 35% y sin cronómetro. Se pedalea en grupo, acompañados por un guía, con pick-ups y jeeps de la organización como apoyo. Además del roadbook, todos los inscritos en la Experience reciben el track GPX antes de cada etapa. Quien se inscribe en la Experience comparte con la Race logística, asistencia, seguridad y vida de campamento.
 
-5.3 Quien está inscrito en la Experience puede disputar especiales sueltas en modo Race, con dos condiciones: cumplir íntegramente el reglamento Race, incluidas las características de la bici y la capacidad máxima de la batería de 900 Wh, y comunicar su decisión a la Dirección de Carrera. La participación ocasional no da acceso a la clasificación general Race.
+5.3 Quien está inscrito en la Experience puede disputar especiales sueltas en modo Race, con dos condiciones: cumplir íntegramente el reglamento Race, incluidas las características de la bici y la capacidad máxima de la batería de 900 Wh, y comunicar su decisión a la Dirección de Carrera antes de que termine el briefing de la noche anterior. La participación ocasional no da acceso a la clasificación general Race.
 
-5.4 El cambio de categoría es posible hasta el briefing de la noche, si hay plazas.
+5.4 El cambio de categoría para la etapa del día siguiente es posible hasta el briefing de la noche, si hay plazas.
 
 
 ## 6. E-bikes admitidas
@@ -87,13 +88,14 @@ no_cta: true
 7.1 La organización entrega a cada rider: la placa portanúmero para el manillar, dos dorsales (uno para el maillot o la mochila y otro de reserva), una pulsera identificativa, el dispositivo de seguimiento por satélite y el roadbook de cada etapa.
 
 7.2 En la salida de cada etapa, cada rider debe llevar consigo:
+
 - casco rígido homologado EN 1078, siempre abrochado;
 - gafas con lentes oscuras;
 - manta térmica;
 - silbato;
 - navegador GPS;
 - teléfono cargado, con los números de la organización en la agenda;
-- al menos 1 litro de agua;
+- al menos 2 litros de agua;
 - un kit de reparación personal: al menos dos cámaras, kit para tubeless, bomba o bombonas de CO2, multiherramienta y eslabón rápido.
 
 7.3 La placa y los dorsales deben estar siempre visibles y no se pueden cortar, doblar ni tapar. El dispositivo de seguimiento se lleva siempre encima, junto con los dorsales.
@@ -119,7 +121,7 @@ no_cta: true
 
 ## 9. Salidas y tiempos
 
-9.1 Los enlaces salen en grupo a la hora comunicada la noche anterior. El cronómetro arranca para todos a esa hora.
+9.1 Los posibles enlaces salen en grupo a la hora comunicada la noche anterior. La forma de cronometrar cada etapa se comunica en el briefing.
 
 9.2 Las especiales salen en el orden publicado la noche anterior. En el prólogo se sale por orden de dorsal. Desde el día siguiente se sale en orden inverso de clasificación: en grupos de 5, luego de 3, y los 20 primeros de uno en uno, con un minuto de diferencia.
 
@@ -131,7 +133,7 @@ no_cta: true
 
 ## 10. Avituallamientos
 
-10.1 La organización proporciona agua y sales en la salida, durante la etapa al menos cada 35 km y en la llegada. Los avituallamientos, con agua, sales, geles y barritas, se comunican en el briefing y a menudo coinciden con los waypoints.
+10.1 La organización proporciona agua y sales en la salida (al menos 2 litros por rider), a lo largo de la etapa y en la llegada. Los puntos de agua se fijan según el recorrido, aproximadamente cada 25-30 km. La ubicación de los avituallamientos, con agua, sales, geles y barritas, se comunica en el briefing y a menudo coincide con los waypoints.
 
 ## 11. Asistencia mecánica
 
@@ -153,7 +155,7 @@ no_cta: true
 
 12.4 La bici se recupera con cuidado y se devuelve al rider. No se aceptan reclamaciones sobre su estado.
 
-12.5 Quien abandona una etapa o llega fuera del tiempo máximo puede igualmente volver a salir al día siguiente. Se le asigna el tiempo del último en llegar más una penalización de 30 minutos si abandonó antes de la mitad de la especial, o de 15 minutos si fue después.
+12.5 Quien abandona una etapa o llega fuera del tiempo máximo puede igualmente volver a salir al día siguiente. Se le asigna el tiempo del último en llegar más una penalización de 30 minutos si abandonó antes de la mitad de la especial, o de 15 minutos si fue después. Para quien llega fuera del tiempo máximo la penalización es de 15 minutos.
 
 12.6 Quien queda excluido de la clasificación puede seguir el rally en bici o en los vehículos de la organización, con el dorsal tachado y todos los servicios logísticos, pero sin cronometraje. Fuera del recorrido y de los tiempos de carrera no está cubierto por el servicio de rescate.
 
@@ -183,7 +185,7 @@ no_cta: true
 
 ## 14. Clasificaciones, recursos y premios
 
-14.1 **Clasificación general individual:** gana quien tiene el mejor tiempo total, sumando todas las especiales de todas las etapas.
+14.1 **Clasificación general individual:** gana quien tiene el mejor tiempo total, sumando todas las especiales de todas las etapas. Con el mismo criterio se elabora la **clasificación femenina**.
 
 14.2 **Clasificación por parejas (DUO):** los dos componentes deben cruzar la meta con una diferencia máxima de 30 segundos.
 
@@ -254,7 +256,7 @@ no_cta: true
 
 ## 22. Datos personales
 
-22.1 Los datos de los participantes son tratados por A.S.D. Green Desert conforme al Reglamento (UE) 2016/679 (RGPD), como se indica en la [política de privacidad]({{ '/es/privacidad/' | relative_url }}). Sin el consentimiento para el tratamiento necesario no es posible inscribirse.
+22.1 Los datos de los participantes son tratados por TEMBAINE S.R.L. y A.S.D. Green Desert conforme al Reglamento (UE) 2016/679 (RGPD), como se indica en la [política de privacidad]({{ '/es/privacidad/' | relative_url }}). Sin el consentimiento para el tratamiento necesario no es posible inscribirse.
 
 22.2 Los datos se pueden transmitir a quienes trabajan para el evento: cronometraje, clasificaciones, seguimiento, fotógrafos y videógrafos, proveedores de los servicios de viaje.
 

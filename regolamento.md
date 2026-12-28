@@ -15,9 +15,9 @@ no_cta: true
 
 1.1 Il Tembaine Desert Rally è una gara a tappe di resistenza e orientamento in e-MTB che si svolge nel sud della Tunisia.
 
-1.2 L'edizione 2027 si svolge dal 14 al 21 novembre 2027 e comprende 6 giornate di gara: un prologo e 5 tappe. Ogni tappa misura in media 70-80 km tra trasferimenti e prove speciali.
+1.2 L'edizione 2027 si svolge dal 14 al 21 novembre 2027 e comprende 6 giornate di gara: un prologo e 5 tappe. Percorso, tappe e distanze sono pubblicati sul sito dopo la ricognizione.
 
-1.3 Organizzano il rally TEMBAINE S.R.L. (Via della Pineta Sacchetti 49, 00167 Roma, P. IVA 18074221005) e A.S.D. Green Desert, di seguito insieme "l'organizzazione". La gara è diretta dalla Direzione Gara.
+1.3 Organizzano il rally TEMBAINE S.R.L. (Via della Pineta Sacchetti 49, 00167 Roma, P. IVA 18074221005) e A.S.D. Green Desert (Via Francesco Schupfer 77, 00167 Roma), di seguito insieme "l'organizzazione". La gara è diretta dalla Direzione Gara.
 
 1.4 Il sito ufficiale, dove è pubblicato questo regolamento, è l'unico riferimento per le informazioni sull'evento. Non valgono contenuti diversi apparsi in newsletter, social o articoli di stampa.
 
@@ -29,6 +29,7 @@ no_cta: true
 2.2 Il numero di partecipanti è chiuso a 150 posti. Le iscrizioni aprono il 22 febbraio 2027 alle 12 e chiudono il 31 marzo 2027 alle 23:59, o prima al raggiungimento dei posti.
 
 2.3 Possono partecipare atleti tesserati e non tesserati:
+
 - **tesserati:** con licenza agonistica per il ciclismo rilasciata da una Federazione o da un Ente di promozione sportiva del proprio Paese. La tessera vale come certificato medico solo se riporta il logo DataHealth e la scadenza dell'idoneità al ciclismo agonistico;
 - **non tesserati:** vengono tesserati con l'ente a cui è affiliata l'organizzazione. La tessera vale fino al 31 dicembre e costa 45 €, compresa la quota associativa.
 
@@ -59,11 +60,11 @@ no_cta: true
 
 5.1 **Race.** Gara cronometrata con classifica generale. Si naviga solo con il roadbook, senza traccia GPX.
 
-5.2 **Experience.** Formula non agonistica, senza classifica generale. Stesse tappe della Race, con un chilometraggio ridotto del 35% circa e senza cronometro. Si pedala in gruppo, accompagnati da una guida, con pick-up e jeep dell'organizzazione in appoggio. Oltre al roadbook, la traccia GPX viene data alla guida del gruppo prima di ogni tappa. Chi è iscritto all'Experience condivide con la Race logistica, assistenza, sicurezza e vita di campo.
+5.2 **Experience.** Formula non agonistica, senza classifica generale. Stesse tappe della Race, con un chilometraggio ridotto del 35% circa e senza cronometro. Si pedala in gruppo, accompagnati da una guida, con pick-up e jeep dell'organizzazione in appoggio. Oltre al roadbook, tutti gli iscritti all'Experience ricevono la traccia GPX prima di ogni tappa. Chi è iscritto all'Experience condivide con la Race logistica, assistenza, sicurezza e vita di campo.
 
-5.3 Chi è iscritto all'Experience può disputare singole prove speciali in modalità Race, a due condizioni: rispettare integralmente il regolamento Race, comprese le caratteristiche della bici e la capacità massima della batteria di 900 Wh, e comunicare la propria scelta alla Direzione Gara. La partecipazione occasionale non dà accesso alla classifica generale Race.
+5.3 Chi è iscritto all'Experience può disputare singole prove speciali in modalità Race, a due condizioni: rispettare integralmente il regolamento Race, comprese le caratteristiche della bici e la capacità massima della batteria di 900 Wh, e comunicare la propria scelta alla Direzione Gara entro il briefing della sera precedente. La partecipazione occasionale non dà accesso alla classifica generale Race.
 
-5.4 Il cambio di categoria è possibile fino al briefing serale, se ci sono posti.
+5.4 Il cambio di categoria per la tappa del giorno dopo è possibile fino al briefing serale, se ci sono posti.
 
 
 ## 6. E-bike ammesse
@@ -86,13 +87,14 @@ no_cta: true
 7.1 L'organizzazione fornisce a ogni rider: la tabella portanumero per il manubrio, due numeri di gara (uno per la maglia o lo zaino, uno di riserva), un braccialetto identificativo, il dispositivo di tracciamento satellitare e il roadbook di ogni tappa.
 
 7.2 Ogni rider deve avere con sé, alla partenza di ogni tappa:
+
 - casco rigido omologato EN 1078, sempre allacciato;
 - occhiali con lente scura;
 - coperta termica;
 - fischietto;
 - navigatore GPS;
 - telefono carico, con i numeri dell'organizzazione in rubrica;
-- almeno 1 litro d'acqua;
+- almeno 2 litri d'acqua;
 - un kit di riparazione personale: almeno due camere d'aria, kit per tubeless, pompa o bombolette, attrezzo multiuso e falsa maglia.
 
 7.3 Tabella e numeri devono essere sempre visibili e non si possono tagliare, piegare o coprire. Il dispositivo di tracciamento si porta sempre con sé, insieme ai numeri.
@@ -118,7 +120,7 @@ no_cta: true
 
 ## 9. Partenze e tempi
 
-9.1 I trasferimenti partono in gruppo all'orario comunicato la sera prima. Il cronometro parte per tutti a quell'orario.
+9.1 Gli eventuali trasferimenti partono in gruppo all'orario comunicato la sera prima. Le modalità di cronometraggio di ogni tappa sono comunicate al briefing.
 
 9.2 Le prove speciali partono nell'ordine pubblicato la sera prima. Nel prologo si parte in ordine di numero. Dal giorno dopo si parte in ordine inverso di classifica: a gruppi di 5, poi di 3, e i primi 20 uno alla volta, a un minuto di distanza.
 
@@ -130,7 +132,7 @@ no_cta: true
 
 ## 10. Ristori
 
-10.1 L'organizzazione fornisce acqua e sali alla partenza, durante la tappa almeno ogni 35 km e all'arrivo. I ristori, con acqua, sali, gel e barrette, sono comunicati al briefing e spesso coincidono con i waypoint.
+10.1 L'organizzazione fornisce acqua e sali alla partenza (almeno 2 litri a rider), lungo la tappa e all'arrivo. I punti acqua si fissano in base al percorso, indicativamente ogni 25-30 km. La posizione dei ristori, con acqua, sali, gel e barrette, viene comunicata al briefing e spesso coincide con i waypoint.
 
 ## 11. Assistenza meccanica
 
@@ -152,7 +154,7 @@ no_cta: true
 
 12.4 La bici viene recuperata con cura e riconsegnata al rider. Non si accettano reclami sul suo stato.
 
-12.5 Chi si ritira da una tappa o arriva fuori tempo massimo può comunque ripartire il giorno dopo. Gli viene assegnato il tempo dell'ultimo arrivato più una penalità di 30 minuti se si è ritirato prima della metà della prova speciale, o di 15 minuti se dopo.
+12.5 Chi si ritira da una tappa o arriva fuori tempo massimo può comunque ripartire il giorno dopo. Gli viene assegnato il tempo dell'ultimo arrivato più una penalità di 30 minuti se si è ritirato prima della metà della prova speciale, o di 15 minuti se dopo. Per chi arriva fuori tempo massimo la penalità è di 15 minuti.
 
 12.6 Chi è escluso dalla classifica può seguire il rally in bici o sui mezzi dell'organizzazione, con il numero barrato e tutti i servizi logistici, ma senza cronometraggio. Fuori dal percorso e dai tempi di gara non è coperto dal servizio di recupero.
 
@@ -182,7 +184,7 @@ no_cta: true
 
 ## 14. Classifiche, ricorsi e premi
 
-14.1 **Classifica generale individuale:** vince chi ha il miglior tempo complessivo, sommando tutte le prove speciali di tutte le tappe.
+14.1 **Classifica generale individuale:** vince chi ha il miglior tempo complessivo, sommando tutte le prove speciali di tutte le tappe. Con lo stesso criterio si stila la **classifica femminile**.
 
 14.2 **Classifica a coppie (DUO):** i due componenti devono passare il traguardo a non più di 30 secondi l'uno dall'altro.
 
@@ -253,7 +255,7 @@ no_cta: true
 
 ## 22. Dati personali
 
-22.1 I dati dei partecipanti sono trattati da A.S.D. Green Desert secondo il Regolamento UE 2016/679 (GDPR), come indicato nell'[informativa privacy]({{ '/privacy/' | relative_url }}). Senza il consenso al trattamento necessario non è possibile iscriversi.
+22.1 I dati dei partecipanti sono trattati da TEMBAINE S.R.L. e A.S.D. Green Desert secondo il Regolamento UE 2016/679 (GDPR), come indicato nell'[informativa privacy]({{ '/privacy/' | relative_url }}). Senza il consenso al trattamento necessario non è possibile iscriversi.
 
 22.2 I dati possono essere trasmessi ai soggetti che lavorano per l'evento: cronometraggio, classifiche, tracciamento, fotografi e videomaker, fornitori dei servizi di viaggio.
 

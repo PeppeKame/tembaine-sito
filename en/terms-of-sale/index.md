@@ -18,7 +18,7 @@ no_cta: true
 - **Payment:** by card only, directly on the portal. We do not accept bank transfers.
 - **Places:** there are {{ ev.posti }}, assigned in order of payment.
 - **Prices:** those shown on the [Categories and fees]({{ '/en/categories/' | relative_url }}) page when you buy.
-- **Requirements:** the rally is for adults only. The other requirements will be in the [Rules]({{ '/en/rules/' | relative_url }}), coming soon.
+- **Requirements:** the rally is for adults only. The other requirements are in the [Rules]({{ '/en/rules/' | relative_url }}).
 - **Right of withdrawal:** registration is a leisure service with a specific date, so the 14-day right of withdrawal does not apply (art. 59, letter n, of the Italian Consumer Code).
 
 The rules on withdrawing, refunds of the instalments and transferring your place are on the [Refunds and cancellations]({{ '/en/refunds/' | relative_url }}) page.

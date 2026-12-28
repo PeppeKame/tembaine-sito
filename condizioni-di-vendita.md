@@ -17,7 +17,7 @@ no_cta: true
 - **Pagamento:** solo con carta, direttamente nel portale. Non accettiamo bonifici.
 - **Posti:** sono {{ ev.posti }} e si assegnano in ordine di pagamento.
 - **Prezzi:** valgono quelli della pagina [Categorie e quote]({{ '/categorie/' | relative_url }}) al momento dell'acquisto.
-- **Requisiti:** il rally è riservato ai maggiorenni. Gli altri requisiti saranno nel [Regolamento]({{ '/regolamento/' | relative_url }}), in pubblicazione.
+- **Requisiti:** il rally è riservato ai maggiorenni. Gli altri requisiti sono nel [Regolamento]({{ '/regolamento/' | relative_url }}).
 - **Diritto di recesso:** l'iscrizione è un servizio del tempo libero con una data precisa, quindi non si applica il recesso di 14 giorni (art. 59, lettera n, del Codice del Consumo).
 
 Le regole su rinuncia, rimborso delle rate e cessione del posto sono nella pagina [Rimborsi e cancellazioni]({{ '/rimborsi/' | relative_url }}).

@@ -18,7 +18,7 @@ no_cta: true
 - **Pago:** solo con tarjeta, directamente en el portal. No aceptamos transferencias.
 - **Plazas:** son {{ ev.posti }} y se asignan por orden de pago.
 - **Precios:** los de la página [Categorías y cuotas]({{ '/es/categorias/' | relative_url }}) en el momento de la compra.
-- **Requisitos:** el rally está reservado a mayores de edad. Los demás requisitos estarán en el [Reglamento]({{ '/es/reglamento/' | relative_url }}), próximamente.
+- **Requisitos:** el rally está reservado a mayores de edad. Los demás requisitos están en el [Reglamento]({{ '/es/reglamento/' | relative_url }}).
 - **Derecho de desistimiento:** la inscripción es un servicio de ocio con una fecha concreta, por lo que no se aplica el desistimiento de 14 días (art. 59, letra n, del Código de Consumo italiano).
 
 Las reglas sobre renuncia, reembolso de los plazos y cesión de la plaza están en la página [Reembolsos y cancelaciones]({{ '/es/reembolsos/' | relative_url }}).

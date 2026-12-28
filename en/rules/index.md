@@ -16,9 +16,9 @@ no_cta: true
 
 1.1 The Tembaine Desert Rally is an e-MTB stage race of endurance and navigation held in the south of Tunisia.
 
-1.2 The 2027 edition takes place from 14 to 21 November 2027 and includes 6 days of racing: a prologue and 5 stages. Each stage averages 70-80 km between liaisons and special stages.
+1.2 The 2027 edition takes place from 14 to 21 November 2027 and includes 6 days of racing: a prologue and 5 stages. The route, stages and distances are published on the website after the reconnaissance.
 
-1.3 It is organised by TEMBAINE S.R.L. (Via della Pineta Sacchetti 49, 00167 Rome, Italy, VAT no. 18074221005) and A.S.D. Green Desert, hereinafter jointly "the organisation". The race is run by Race Direction.
+1.3 It is organised by TEMBAINE S.R.L. (Via della Pineta Sacchetti 49, 00167 Rome, Italy, VAT no. 18074221005) and A.S.D. Green Desert (Via Francesco Schupfer 77, 00167 Rome, Italy), hereinafter jointly "the organisation". The race is run by Race Direction.
 
 1.4 The official website, where these rules are published, is the only reference for information about the event. Differing content published in newsletters, on social media or in press articles is not valid.
 
@@ -30,6 +30,7 @@ no_cta: true
 2.2 The number of participants is limited to 150 places. Registration opens on 22 February 2027 at 12:00 and closes on 31 March 2027 at 23:59 (Italian time), or earlier if all places are taken.
 
 2.3 Both licensed and unlicensed athletes can take part:
+
 - **licensed:** with a competitive cycling licence issued by a Federation or a sports promotion body in their own country. The licence counts as a medical certificate only if it carries the DataHealth logo and the expiry date of fitness for competitive cycling;
 - **unlicensed:** they are given membership of the body the organisation is affiliated with. The membership is valid until 31 December and costs €45, association fee included.
 
@@ -60,11 +61,11 @@ no_cta: true
 
 5.1 **Race.** A timed race with an overall classification. Navigation is by roadbook only, without a GPX track.
 
-5.2 **Experience.** A non-competitive format, with no overall classification. The same stages as the Race, with about 35% fewer kilometres and no clock. You ride in a group, accompanied by a guide, with the organisation's pick-ups and jeeps in support. In addition to the roadbook, the GPX track is given to the group's guide before each stage. Experience participants share logistics, support, safety and camp life with the Race.
+5.2 **Experience.** A non-competitive format, with no overall classification. The same stages as the Race, with about 35% fewer kilometres and no clock. You ride in a group, accompanied by a guide, with the organisation's pick-ups and jeeps in support. In addition to the roadbook, all Experience participants receive the GPX track before each stage. Experience participants share logistics, support, safety and camp life with the Race.
 
-5.3 Experience participants can ride single special stages in Race mode, on two conditions: they must follow the Race rules in full, including bike requirements and the maximum battery capacity of 900 Wh, and they must notify Race Control of their choice. Occasional participation does not give access to the Race overall classification.
+5.3 Experience participants can ride single special stages in Race mode, on two conditions: they must follow the Race rules in full, including bike requirements and the maximum battery capacity of 900 Wh, and they must notify Race Direction of their choice by the briefing of the evening before. Occasional participation does not give access to the Race overall classification.
 
-5.4 You can change category until the evening briefing, if places are available.
+5.4 You can change category for the next day's stage until the evening briefing, if places are available.
 
 
 ## 6. Permitted e-bikes
@@ -87,13 +88,14 @@ no_cta: true
 7.1 The organisation supplies each rider with: the number plate for the handlebar, two race numbers (one for the jersey or backpack, one spare), an identification wristband, the satellite tracking device and the roadbook for each stage.
 
 7.2 At the start of every stage each rider must have with them:
+
 - a hard helmet approved to EN 1078, always fastened;
 - glasses with dark lenses;
 - a thermal blanket;
 - a whistle;
 - a GPS device;
 - a charged phone, with the organisation's numbers saved in the contacts;
-- at least 1 litre of water;
+- at least 2 litres of water;
 - a personal repair kit: at least two inner tubes, tubeless kit, pump or CO2 cartridges, multitool and quick link.
 
 7.3 The plate and numbers must always be visible and may not be cut, folded or covered. The tracking device is always carried with you, together with the numbers.
@@ -119,7 +121,7 @@ no_cta: true
 
 ## 9. Starts and times
 
-9.1 Liaisons start as a group at the time announced the evening before. The clock starts for everyone at that time.
+9.1 Any liaisons start as a group at the time announced the evening before. How each stage is timed is announced at the briefing.
 
 9.2 Special stages start in the order published the evening before. In the prologue riders start in number order. From the next day they start in reverse order of classification: in groups of 5, then of 3, and the top 20 one at a time, one minute apart.
 
@@ -131,7 +133,7 @@ no_cta: true
 
 ## 10. Aid stations
 
-10.1 The organisation supplies water and electrolytes at the start, at least every 35 km during the stage, and at the finish. The aid stations, with water, electrolytes, gels and bars, are announced at the briefing and often coincide with waypoints.
+10.1 The organisation supplies water and electrolytes at the start (at least 2 litres per rider), along the stage and at the finish. Water points are set according to the route, roughly every 25-30 km. The location of the aid stations, with water, electrolytes, gels and bars, is announced at the briefing and often coincides with waypoints.
 
 ## 11. Mechanical support
 
@@ -153,7 +155,7 @@ no_cta: true
 
 12.4 The bike is recovered with care and returned to the rider. No claims about its condition are accepted.
 
-12.5 Anyone who retires from a stage or finishes outside the time limit can still start again the next day. They are given the time of the last finisher plus a penalty of 30 minutes if they retired before the halfway point of the special stage, or 15 minutes if after.
+12.5 Anyone who retires from a stage or finishes outside the time limit can still start again the next day. They are given the time of the last finisher plus a penalty of 30 minutes if they retired before the halfway point of the special stage, or 15 minutes if after. For riders finishing outside the time limit the penalty is 15 minutes.
 
 12.6 Anyone excluded from the classification can follow the rally by bike or on the organisation's vehicles, with their number crossed out and all the logistics services, but without timing. Outside the route and the race times they are not covered by the recovery service.
 
@@ -183,7 +185,7 @@ no_cta: true
 
 ## 14. Classifications, appeals and prizes
 
-14.1 **Individual overall classification:** won by the rider with the best total time, adding up all the special stages of all the stages.
+14.1 **Individual overall classification:** won by the rider with the best total time, adding up all the special stages of all the stages. The **women's classification** is drawn up in the same way.
 
 14.2 **Pairs classification (DUO):** the two members must cross the finish line no more than 30 seconds apart.
 
@@ -254,7 +256,7 @@ no_cta: true
 
 ## 22. Personal data
 
-22.1 Participants' data are processed by A.S.D. Green Desert under Regulation (EU) 2016/679 (GDPR), as described in the [privacy notice]({{ '/en/privacy/' | relative_url }}). It is not possible to register without consenting to the necessary processing.
+22.1 Participants' data are processed by TEMBAINE S.R.L. and A.S.D. Green Desert under Regulation (EU) 2016/679 (GDPR), as described in the [privacy notice]({{ '/en/privacy/' | relative_url }}). It is not possible to register without consenting to the necessary processing.
 
 22.2 The data may be passed on to those working for the event: timing, classifications, tracking, photographers and videographers, travel service providers.
 
