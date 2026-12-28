@@ -20,7 +20,7 @@ no_cta: true
 - **Requisiti:** il rally è riservato ai maggiorenni. Gli altri requisiti saranno nel [Regolamento]({{ '/regolamento/' | relative_url }}), in pubblicazione.
 - **Diritto di recesso:** l'iscrizione è un servizio del tempo libero con una data precisa, quindi non si applica il recesso di 14 giorni (art. 59, lettera n, del Codice del Consumo).
 
-Le regole su rinuncia, rimborso delle rate e cessione del posto sono nella pagina [Rimborsi e cancellazioni]({{ '/rimborsi/' | relative_url }}). Se vuoi iscriverti prima che siano pubblicate, scrivici a [{{ site.email }}](mailto:{{ site.email }}) prima di pagare.
+Le regole su rinuncia, rimborso delle rate e cessione del posto saranno nella pagina [Rimborsi e cancellazioni]({{ '/rimborsi/' | relative_url }}). Se vuoi iscriverti prima che siano pubblicate, scrivici a [{{ site.email }}](mailto:{{ site.email }}) prima di pagare.
 
 Queste regole prevalgono sui Termini e condizioni generali che seguono, se dicono cose diverse.
 

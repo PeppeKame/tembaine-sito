@@ -1545,6 +1545,7 @@ i.kmb-r{background:var(--ink)}i.kmb-e{background:var(--orange)}
 
 /* Informativa iubenda incorporata nelle pagine privacy (28/12/2026) */
 .iub-doc{overflow-wrap:anywhere}
+.iub-doc .close-dialog{display:none}
 .iub-doc h1{font-size:clamp(26px,3vw,34px);margin:28px 0 12px}
 .iub-doc h2{font-size:clamp(22px,2.4vw,28px)}
 .iub-doc h3{font-size:20px;margin:24px 0 8px}
