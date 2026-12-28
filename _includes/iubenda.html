@@ -1,0 +1,38 @@
+{% comment %}
+  Banner cookie iubenda (dal 28/12/2026, al posto del banner provvisorio). Dati in _config.yml > iubenda.
+  Volutamente SENZA il «blocco automatico» di iubenda: pixel, Google e Clarity li tiene fermi _includes/tracciamento.html,
+  che si accende solo dalla callback qui sotto. «Rifiuta» e «Accetta» hanno lo stesso peso (Garante privacy).
+  La scelta vale per tutto il dominio, portale iscrizioni compreso (storage per siteId), e si cambia dal link
+  «Preferenze cookie» nel piè di pagina (classe iubenda-cs-preferences-link).
+{% endcomment %}
+{% if site.tracciamento.consenso_richiesto %}{% assign L = page.lang | default: 'it' %}
+<script>
+var _iub = window._iub || [];
+_iub.csConfiguration = {
+  "siteId": {{ site.iubenda.site_id }},
+  "cookiePolicyId": {{ site.iubenda.policy[L] }},
+  "lang": "{% if L == 'en' %}en-GB{% else %}{{ L }}{% endif %}",
+  "storage": {"useSiteId": true},
+  "perPurposeConsent": true,
+  "askConsentAtCookiePolicyUpdate": true,
+  "whitelabel": true,
+  "floatingPreferencesButtonDisplay": false,
+  "banner": {
+    "position": "float-bottom-center",
+    "acceptButtonDisplay": true, "rejectButtonDisplay": true, "customizeButtonDisplay": true,
+    "closeButtonDisplay": false, "explicitWithdrawal": true, "listPurposes": true, "showTitle": false, "brandTextColor": "#FFFFFF",
+    "backgroundColor": "#17130F", "textColor": "#FFFFFF", "linksColor": "#FFCE00", "fontSizeBody": "14px",
+    "acceptButtonColor": "#FFCE00", "acceptButtonCaptionColor": "#17130F",
+    "rejectButtonColor": "#FFCE00", "rejectButtonCaptionColor": "#17130F",
+    "customizeButtonColor": "#3A332B", "customizeButtonCaptionColor": "#FFFFFF"
+  },
+  "callback": {
+    "onPreferenceExpressedOrNotNeeded": function (p) {
+      var f = (p && p.purposes) || {}, tutto = !!(p && p.consent === true && !p.purposes);
+      if (window.tdrConsenso) window.tdrConsenso({statistica: tutto || !!f[4], marketing: tutto || !!f[5]});
+    }
+  }
+};
+</script>
+<script src="https://cdn.iubenda.com/cs/iubenda_cs.js" charset="UTF-8" async></script>
+{% endif %}

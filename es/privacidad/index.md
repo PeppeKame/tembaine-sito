@@ -3,24 +3,24 @@ lang: es
 ref: privacy
 title: Privacidad
 kicker: Avisos legales
-intro: "Información sobre el tratamiento de los datos personales."
+intro: "Cómo tratamos los datos personales y las cookies."
 description: Política de privacidad del Tembaine Desert Rally.
 layout: legal
-aggiornato: "[DATA] · borrador"
 no_cta: true
-bozza: true
-bozza_msg: "Estamos completando la política de privacidad y cookies. Mientras tanto: los datos que nos dejas en los formularios del sitio (nombre y email) sirven solo para enviarte lo que has pedido y las noticias sobre el Tembaine Desert Rally. Puedes darte de baja de cualquier email y pedir la eliminación de tus datos en cualquier momento, escribiendo a info@tembainedesertrally.com. Cookies: el sitio usa cookies técnicas y, solo si las aceptas en el banner, cookies de estadística y de marketing (Meta Pixel, Google Analytics y Google Ads, Microsoft Clarity) para medir las visitas y las campañas. Puedes cambiar tu elección cuando quieras desde el enlace «Preferencias de cookies» al final de cada página."
 ---
+{% comment %} Testo generato e aggiornato su iubenda: si modifica lì, non in questa pagina. {% endcomment %}
 
-La política completa debe indicar:
+## Responsable y contacto
 
-1. **Responsable del tratamiento:** [RAGIONE SOCIALE], sede, contactos, DPO si lo hay.
-2. **Datos recogidos:** datos personales y de contacto, datos para la inscripción y la licencia deportiva, datos de pago (gestionados por el proveedor de pago), datos de navegación y cookies.
-3. **Categorías especiales de datos:** certificado médico (dato de salud) y pasaporte (documento de identidad) subidos al portal: base jurídica, quién los ve, dónde se guardan, durante cuánto tiempo. El portal los elimina 60 días después de la caducidad del documento.
-4. **Finalidades:** gestión de la inscripción, organización del viaje y del evento, seguridad, obligaciones legales, emails sobre próximos eventos a los inscritos (servicios similares, con baja en cada email), newsletter para quien descarga la guía (con consentimiento), publicidad dirigida (solo con consentimiento a las cookies).
-5. **Destinatarios:** agencias y proveedores de viaje, establecimientos en Túnez, compañía aérea, entidad de afiliación deportiva, servicio de cronometraje y seguimiento, seguro, proveedores técnicos (hosting, email, Brevo).
-6. **Transferencia fuera de la UE:** los datos necesarios para el viaje se comunican a establecimientos en Túnez.
-7. **Fotos y vídeos:** grabaciones durante el evento y su uso (vinculado a la exención de responsabilidad).
-8. **Conservación:** durante cuánto tiempo se guardan los datos de cada tipo.
-9. **Derechos del interesado** y cómo ejercerlos, reclamación ante la autoridad italiana de protección de datos (Garante).
-10. **Cookies:** lista de las herramientas de seguimiento (Meta Pixel, Google) y gestión del consentimiento.
+TEMBAINE S.R.L., Via della Pineta Sacchetti 49, 00167 Roma, Italia. NIF-IVA y código fiscal 18074221005. Para cualquier solicitud sobre tus datos escribe a [{{ site.email }}](mailto:{{ site.email }}).
+
+## Cookies
+
+Puedes leer la [política de cookies](https://www.iubenda.com/privacy-policy/{{ site.iubenda.policy.es }}/cookie-policy) o <a href="#" class="iubenda-cs-preferences-link">cambiar tu elección sobre las cookies</a>.
+
+## Política de privacidad
+
+La política completa se abre aquí abajo. Si no la ves, puedes [leerla en el sitio de iubenda](https://www.iubenda.com/privacy-policy/{{ site.iubenda.policy.es }}/full-legal).
+
+<div class="iub-doc"><a href="https://www.iubenda.com/privacy-policy/{{ site.iubenda.policy.es }}" class="iubenda-nostyle no-brand iubenda-noiframe iubenda-embed iub-body-embed" title="Política de privacidad">Política de privacidad</a></div>
+<script src="https://cdn.iubenda.com/iubenda.js" async></script>

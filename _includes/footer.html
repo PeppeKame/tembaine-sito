@@ -33,7 +33,7 @@
       </div>
     </div>
     <div class="legal">
-      <span>© {{ site.time | date: '%Y' }} Tembaine Desert Rally · <a href="#" data-cookie-pref>{{ t.cookie_pref }}</a></span>
+      <span>© {{ site.time | date: '%Y' }} Tembaine Desert Rally · <a href="#" class="iubenda-cs-preferences-link" data-cookie-pref>{{ t.cookie_pref }}</a></span>
       <span class="legal-lang" aria-label="{{ t.lingua }}">
         <a href="{{ alt_it | relative_url }}" lang="it"{% if L == 'it' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/it.svg' | relative_url }}" alt="">IT</a>
         <a href="{{ alt_en | relative_url }}" lang="en"{% if L == 'en' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/en.svg' | relative_url }}" alt="">EN</a>

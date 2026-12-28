@@ -1,49 +1,60 @@
 {% comment %}
   Tracciamento: Meta Pixel, Google (Ads e GA4), Microsoft Clarity. Gli ID sono in _config.yml > tracciamento.
-  Consenso: con consenso_richiesto: true tutto parte negato (Google Consent Mode v2, Meta consent revoke, Clarity non caricato)
-  finché il banner cookie non chiama window.tdrConsenso(true). La scelta resta salvata nel browser.
+  Consenso: con consenso_richiesto: true non si carica NULLA finché il banner iubenda (_includes/iubenda.html) non chiama
+  window.tdrConsenso({statistica: true/false, marketing: true/false}). iubenda ricorda la scelta e la ripete a ogni pagina.
+    statistica (finalità 4 di iubenda) → GA4 e Clarity
+    marketing  (finalità 5 di iubenda) → Meta Pixel e Google Ads
   Eventi: window.tdrTrack('Lead', {...}) dai moduli (guida, sponsor, contatti).
 {% endcomment %}
 {% assign tr = site.tracciamento %}
 {% if tr.google_site_verification != "" %}<meta name="google-site-verification" content="{{ tr.google_site_verification }}">{% endif %}
 <script>
 (function(){
-  var C = {pixel:"{{ tr.meta_pixel }}", ads:"{{ tr.google_ads }}", ga4:"{{ tr.ga4 }}", clarity:"{{ tr.clarity }}", chiedi:{{ tr.consenso_richiesto | default: false }}};
-  var salvato = null; try { salvato = localStorage.getItem('tdr_consenso'); } catch(e) {}
-  var ok = !C.chiedi || salvato === 'si';
+  var C = {pixel:"{{ tr.meta_pixel }}", pixelAdv:"{{ tr.meta_pixel_adv }}", ads:"{{ tr.google_ads }}", ga4:"{{ tr.ga4 }}", clarity:"{{ tr.clarity }}", chiedi:{{ tr.consenso_richiesto | default: false }}};
+  var fatto = {};
+  function gs(si){ return si ? 'granted' : 'denied'; }
+  function stato(s, m){ return {analytics_storage: gs(s), ad_storage: gs(m), ad_user_data: gs(m), ad_personalization: gs(m)}; }
   window.dataLayer = window.dataLayer || [];
   window.gtag = function(){ dataLayer.push(arguments); };
-  var stato = ok ? 'granted' : 'denied';
-  gtag('consent', 'default', {ad_storage: stato, analytics_storage: stato, ad_user_data: stato, ad_personalization: stato, wait_for_update: 500});
-  var gid = C.ga4 || C.ads;
-  if (gid) {
-    var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + gid; document.head.appendChild(g);
-    gtag('js', new Date());
-    if (C.ga4) gtag('config', C.ga4);
-    if (C.ads) gtag('config', C.ads);
+  gtag('consent', 'default', stato(false, false));
+  try { localStorage.removeItem('tdr_consenso'); } catch(e) {} // scelta del vecchio banner provvisorio: ora decide iubenda
+
+  function google(s, m){
+    if (!fatto.gtag) {
+      var id = (s && C.ga4) || (m && C.ads); if (!id) return;
+      fatto.gtag = true;
+      var g = document.createElement('script'); g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=' + id; document.head.appendChild(g);
+      gtag('js', new Date());
+    }
+    if (s && C.ga4 && !fatto.ga4) { fatto.ga4 = true; gtag('config', C.ga4); }
+    if (m && C.ads && !fatto.ads) { fatto.ads = true; gtag('config', C.ads); }
   }
-  if (C.pixel) {
+  function meta(){
+    if (fatto.meta || !(C.pixel || C.pixelAdv)) return;
+    fatto.meta = true;
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-    if (!ok) fbq('consent', 'revoke');
-    fbq('init', C.pixel);
+    if (C.pixel) fbq('init', C.pixel);
+    if (C.pixelAdv) fbq('init', C.pixelAdv);
     fbq('track', 'PageView');
   }
   function clarity(){
     if (!C.clarity || window.clarity) return;
     (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script",C.clarity);
   }
-  if (ok) clarity();
-  window.tdrConsenso = function(si){
-    try { localStorage.setItem('tdr_consenso', si ? 'si' : 'no'); } catch(e) {}
-    var v = si ? 'granted' : 'denied';
-    gtag('consent', 'update', {ad_storage: v, analytics_storage: v, ad_user_data: v, ad_personalization: v});
-    if (window.fbq) fbq('consent', si ? 'grant' : 'revoke');
-    if (si) clarity();
+  window.tdrConsenso = function(scelta){
+    var s = !!(scelta && scelta.statistica), m = !!(scelta && scelta.marketing);
+    gtag('consent', 'update', stato(s, m));
+    google(s, m);
+    if (s) clarity();
+    if (window.clarity) window.clarity('consent', s);
+    if (window.fbq) fbq('consent', m ? 'grant' : 'revoke');
+    if (m) meta();
   };
   window.tdrTrack = function(evento, dati){
     dati = dati || {};
     if (window.fbq) fbq('track', evento, dati);
     gtag('event', ({Lead:'generate_lead', InitiateCheckout:'begin_checkout'})[evento] || evento, dati);
   };
+  if (!C.chiedi) window.tdrConsenso({statistica: true, marketing: true});
 })();
 </script>
