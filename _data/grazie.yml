@@ -62,8 +62,8 @@ it:
         h: Mandaci una tua foto
         p: "Rispondi all'email di benvenuto con una foto in bici, in verticale e ben illuminata: prepariamo noi la locandina con il tuo volto."
       - icona: ticket
-        h: Il 22 febbraio, il tuo codice
-        p: "All'apertura delle iscrizioni ricevi il codice personale: 100 € di sconto per i tuoi amici e uno sconto che cresce sulla tua quota."
+        h: "All'approvazione, il tuo codice"
+        p: "Appena approviamo la candidatura ricevi il codice personale: tu e i tuoi amici potete iscrivervi da subito, fino al 31 marzo 2027. 100 € di sconto per loro e uno sconto che cresce sulla tua quota."
 
 en:
   guida:
@@ -127,8 +127,8 @@ en:
         h: Send us a photo
         p: "Reply to the welcome email with a photo of you on your bike, upright and well lit: we'll make the poster with your face on it."
       - icona: ticket
-        h: On 22 February, your code
-        p: "When registration opens you get your personal code: €100 off for your friends, and a growing discount on your own fee."
+        h: "Once approved, your code"
+        p: "As soon as we approve your application you get your personal code: you and your friends can register right away, until 31 March 2027. €100 off for them, and a growing discount on your own fee."
 es:
   guida:
     title: La guía ya es tuya
@@ -191,5 +191,5 @@ es:
         h: Mándanos una foto tuya
         p: "Responde al email de bienvenida con una foto en bici, en vertical y bien iluminada: preparamos nosotros el cartel con tu cara."
       - icona: ticket
-        h: El 22 de febrero, tu código
-        p: "Con la apertura de las inscripciones recibes tu código personal: 100 € de descuento para tus amigos y un descuento que crece en tu cuota."
+        h: "Con la aprobación, tu código"
+        p: "En cuanto aprobamos tu candidatura recibes tu código personal: tú y tus amigos podéis inscribiros desde ya, hasta el 31 de marzo de 2027. 100 € de descuento para ellos y un descuento que crece en tu cuota."
