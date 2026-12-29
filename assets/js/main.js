@@ -50,6 +50,8 @@ document.addEventListener('DOMContentLoaded', function () {
       el.querySelectorAll('.cd-live').forEach(function (n) { n.hidden = full; });
       el.querySelectorAll('.cd-fallback').forEach(function (n) { n.hidden = true; });
       el.querySelectorAll('.cd-full').forEach(function (n) { n.hidden = !full; });
+      el.querySelectorAll('.seat-tot').forEach(function (n) { n.hidden = !full; });
+      el.querySelectorAll('.seat-liberi').forEach(function (n) { n.hidden = full; });
       el.querySelectorAll('.cd-bar i').forEach(function (i) { i.style.width = Math.round(100 * presi / tt) + '%'; });
       el.classList.toggle('is-full', full);
       el.querySelectorAll('.cd-presi').forEach(function (b) { b.textContent = presi; });
