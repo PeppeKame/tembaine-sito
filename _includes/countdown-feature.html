@@ -2,7 +2,8 @@
   Fascia del countdown in evidenza, con la mappa dei 150 posti.
   Parametri: foto (percorso immagine di sfondo).
   Prima dell'apertura: conto alla rovescia grande e posti tutti liberi.
-  Dopo: posti presi colorati, letti dal portale; se il portale non risponde resta "150 posti in tutto".
+  Posti presi colorati in tempo reale, letti dal portale (/wp-json/tdr/v1/posti) già prima dell'apertura
+  (prevendita): ogni pallino pieno è un posto preso. Se il portale non risponde restano 150 pallini vuoti.
 {% endcomment %}
 {% assign ev = site.data.evento %}
 {% assign L = page.lang | default: 'it' %}{% assign t = site.data.t[L] %}{% assign apertura_key = 'apertura_' | append: L %}
@@ -25,6 +26,7 @@
           <p class="cd-seats cd-fallback"><b>{{ ev.posti }}</b> {{ t.posti_in_tutto }}</p>
           <p class="cd-note">{{ t.lista_attesa2 }}</p>
         </div>
+        <p class="cd-seats cd-full" hidden><a href="{{ t.iscriviti_url | default: site.portale_iscrizione | relative_url }}?stato=esaurite">{{ t.esauriti_attesa }}</a></p>
       </div>
       <div class="actions">
         <a class="btn btn-sun cd-before" href="{{ t.guida_url | relative_url }}">{{ t.cd_feature_btn }}</a>
@@ -32,11 +34,11 @@
         <a class="btn btn-ghost" href="{{ t.categorie_url | relative_url }}">{{ t.categorie_quote }}</a>
       </div>
     </div>
-    <div aria-label="{{ ev.posti }} {{ t.posti_chiuso_aria }}">
+    <div class="seat-box" role="img" aria-label="{{ ev.posti }} {{ t.posti_chiuso_aria }}" data-aria="{{ t.posti_liberi_aria }}">
       <div class="seatmap" aria-hidden="true">{% for i in (1..150) %}<i></i>{% endfor %}</div>
       <div class="seat-legend">
         <span><b>{{ ev.posti }}</b>{{ t.posti_chiuso_aria }}</span>
-        <span class="cd-after" hidden><b class="cd-presi">–</b>{{ t.gia_presi }}</span>
+        <span class="seat-presi" data-vuoto><b class="cd-presi">–</b>{{ t.gia_presi }}</span>
       </div>
     </div>
   </div>
