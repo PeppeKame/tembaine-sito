@@ -45,9 +45,12 @@ quote:
   standard_dal_es: "15 de marzo"
   standard: "3.250 €"
   standard_en: "€3,250"
-  # Vuoti finché non sono decisi: le pagine mostrano "Quota 2027 in arrivo"
-  accompagnatori: ""
-  noleggio: ""
+  # Decisi il 29/12/2026 (portale: accompagnatore prodotto 6891, noleggio 6898/6899, 50 bici).
+  # Se si svuotano, le pagine mostrano "Quota 2027 in arrivo".
+  accompagnatori: "2.350 €"
+  accompagnatori_en: "€2,350"
+  noleggio: "490 €"
+  noleggio_en: "€490"
   acconto: "500 €"
   rate: "due rate uguali, entro il 15 aprile e il 15 settembre"
 
