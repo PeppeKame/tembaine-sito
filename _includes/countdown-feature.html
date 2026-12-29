@@ -37,7 +37,8 @@
     <div class="seat-box" role="img" aria-label="{{ ev.posti }} {{ t.posti_chiuso_aria }}" data-aria="{{ t.posti_liberi_aria }}">
       <div class="seatmap" aria-hidden="true">{% for i in (1..150) %}<i></i>{% endfor %}</div>
       <div class="seat-legend">
-        <span><b>{{ ev.posti }}</b>{{ t.posti_chiuso_aria }}</span>
+        <span class="seat-tot"><b>{{ ev.posti }}</b>{{ t.posti_chiuso_aria }}</span>
+        <span class="seat-liberi" hidden><b class="cd-rimasti">{{ ev.posti }}</b>{{ t.posti_liberi_legenda | replace: "%t", ev.posti }}</span>
         <span class="seat-presi" data-vuoto><b class="cd-presi">–</b>{{ t.gia_presi }}</span>
       </div>
     </div>
