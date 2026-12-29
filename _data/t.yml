@@ -53,6 +53,8 @@ it:
   categorie_quote: Categorie e quote
   posti_chiuso_aria: posti a numero chiuso
   gia_presi: già presi
+  posti_liberi_aria: "%r posti liberi su %t"
+  esauriti_attesa: "Posti esauriti · entra in lista d'attesa"
   # Fascia iscrizione
   edizione: Edizione
   cta_aperte: "le iscrizioni sono aperte"
@@ -164,6 +166,8 @@ en:
   categorie_quote: Categories and fees
   posti_chiuso_aria: places, strictly limited
   gia_presi: already taken
+  posti_liberi_aria: "%r of %t places left"
+  esauriti_attesa: "Sold out · join the waiting list"
   edizione: Edition
   cta_aperte: "registration is open"
   cta_before: "Create your account to be notified when registration opens."
@@ -269,6 +273,8 @@ es:
   categorie_quote: Categorías y cuotas
   posti_chiuso_aria: plazas, número cerrado
   gia_presi: ya ocupadas
+  posti_liberi_aria: "Quedan %r de %t plazas"
+  esauriti_attesa: "Plazas agotadas · entra en la lista de espera"
   edizione: Edición
   cta_aperte: "las inscripciones están abiertas"
   cta_before: "Crea tu cuenta y serás de los primeros en recibir el aviso de apertura de las inscripciones."
