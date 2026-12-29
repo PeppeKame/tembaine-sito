@@ -64,29 +64,29 @@ hero_pos: 62% 30%
           <li>Pedali, sella e manopole tue, se preferisci le tue abitudini</li>
           <li>Casco, zaino idrico e il kit di riparazione personale</li>
           <li><strong>Gli eventuali danni alla bici</strong>: sono a carico di chi la noleggia</li>
-          <li>Il deposito cauzionale, restituito alla riconsegna della bici</li>
+          <li>Il rispetto delle condizioni di noleggio, che ricevi entro il 30 giugno 2027</li>
         </ul>
       </div>
     </div>
 
     <h3 class="nol-sub">Come si prenota</h3>
     <ol class="nol-steps">
-      <li><b>01</b><strong>All'iscrizione</strong>Nel portale scegli "e-bike a noleggio" quando ti iscrivi al rally.</li>
+      <li><b>01</b><strong>All'iscrizione</strong>Nel portale scegli "e-bike a noleggio" quando ti iscrivi al rally. L'acconto resta di 500 €: i 490 € del noleggio si aggiungono alle due rate.</li>
       <li><b>02</b><strong>Taglia e set-up</strong>Indichi altezza e peso: ci servono per assegnarti la taglia giusta.</li>
       <li><b>03</b><strong>Il ritiro</strong>La trovi pronta in Tunisia prima del prologo, con il team tecnico per le ultime regolazioni.</li>
       <li><b>04</b><strong>La riconsegna</strong>La lasci all'arrivo dell'ultima tappa. Riparti leggero.</li>
     </ol>
     <div class="nol-notes">
-      <p class="nol-note"><span class="ic ic-triangle-alert" aria-hidden="true"></span> <span><strong>Le biciclette disponibili sono in numero limitato</strong> e si assegnano in ordine di iscrizione: se ti serve, prenotala subito insieme al tuo posto.</span></p>
-      <p class="nol-note nol-note-strong"><span class="ic ic-shield-alert" aria-hidden="true"></span> <span><strong>Gli eventuali danni alla bici sono a carico di chi la noleggia.</strong> Alla consegna controlliamo la bici insieme a te; alla riconsegna i danni, esclusa la normale usura, si scalano dal deposito o si pagano a parte.</span></p>
+      <p class="nol-note"><span class="ic ic-triangle-alert" aria-hidden="true"></span> <span><strong>Le biciclette a noleggio sono 50</strong> e si assegnano in ordine di iscrizione: se ti serve, prenotala subito insieme al tuo posto.</span></p>
+      <p class="nol-note nol-note-strong"><span class="ic ic-shield-alert" aria-hidden="true"></span> <span><strong>Gli eventuali danni alla bici sono a carico di chi la noleggia.</strong> La normale usura non la paghi. Entro il 30 giugno 2027 ti mandiamo le condizioni di noleggio con il listino dei ricambi: se non le accetti, passi alla bici tua e ti rimborsiamo per intero i 490 €. Alla consegna e alla riconsegna controlliamo la bici insieme a te.</span></p>
     </div>
 
     <div class="faq-group nol-faq">
       <details><summary>Posso scegliere marca e modello?</summary><div><p>No: le bici sono quelle della flotta del rally, scelte per affidabilità e autonomia nel deserto. Ti assegniamo il modello e la taglia giusti per te.</p></div></details>
       <details><summary>La bici a noleggio basta per la Race?</summary><div><p>Sì. Ha le stesse caratteristiche richieste dal <a href="{{ '/regolamento/' | relative_url }}">regolamento</a> e l'assistenza tecnica è la stessa delle bici dei concorrenti.</p></div></details>
       <details><summary>Posso provarla prima del rally?</summary><div><p>Stiamo lavorando per portare la flotta anche alle giornate di <a href="{{ '/road-to-tembaine/' | relative_url }}">Road to Tembaine</a> in primavera, così da provarla in Italia.</p></div></details>
-      <details><summary>E se la bici si danneggia?</summary><div><p>I danni sono a carico di chi noleggia. La normale usura (pastiglie, copertoni consumati dalla sabbia) è coperta; rotture dovute a cadute o a un uso scorretto si pagano secondo il listino danni che ricevi alla consegna. Il nostro team tecnico ti aiuta comunque a ripartire subito.</p></div></details>
-      <details><summary>E se cambio idea?</summary><div><p>Le condizioni per rinunciare o modificare il noleggio sono indicate nelle <a href="{{ '/rimborsi/' | relative_url }}">regole di rimborso</a>.</p></div></details>
+      <details><summary>E se la bici si danneggia?</summary><div><p>I danni sono a carico di chi noleggia. La normale usura (pastiglie, copertoni consumati dalla sabbia) è coperta; rotture dovute a cadute o a un uso scorretto si pagano secondo il listino dei ricambi delle condizioni di noleggio, che ricevi entro il 30 giugno 2027. Il nostro team tecnico ti aiuta comunque a ripartire subito.</p></div></details>
+      <details><summary>E se cambio idea?</summary><div><p>Per il noleggio valgono le stesse regole della quota del rally, indicate nelle <a href="{{ '/rimborsi/' | relative_url }}">regole di rimborso</a>.</p></div></details>
     </div>
   </div>
 </section>
@@ -139,9 +139,9 @@ hero_pos: 62% 30%
 
     <h3 class="nol-sub">Come si aggiunge un accompagnatore</h3>
     <ol class="nol-steps">
-      <li><b>01</b><strong>Dalla tua iscrizione</strong>Nella pagina di iscrizione del portale aggiungi "accompagnatore" insieme al tuo posto.</li>
+      <li><b>01</b><strong>Dalla tua iscrizione</strong>Nella pagina di iscrizione del portale aggiungi "accompagnatore" insieme al tuo posto. Fino a 5 per iscrizione.</li>
       <li><b>02</b><strong>I suoi dati</strong>Nome, contatti e documento di viaggio: ci servono per voli, alloggi e jeep.</li>
-      <li><b>03</b><strong>Il pagamento</strong>La quota si aggiunge alla tua e segue le stesse scadenze.</li>
+      <li><b>03</b><strong>Il pagamento</strong>Per l'accompagnatore non c'è acconto: la sua quota si divide in parti uguali sulle tue due rate, entro il 15 aprile e il 15 settembre.</li>
       <li><b>04</b><strong>Si parte insieme</strong>Stesso volo, stessi campi, stessa carovana.</li>
     </ol>
   </div>
