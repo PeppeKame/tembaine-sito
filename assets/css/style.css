@@ -291,6 +291,11 @@ h1{font-size:clamp(44px,7vw,96px)}h2{font-size:clamp(32px,4vw,52px)}h3{font-size
 .seatmap{display:grid;grid-template-columns:repeat(15,1fr);gap:7px;max-width:460px;margin-left:auto}
 .seatmap i{aspect-ratio:1;border-radius:50%;border:2px solid var(--sun);display:block}
 .seatmap i.on{background:var(--orange);border-color:var(--orange)}
+/* 29/12: pallini in tempo reale dal portale (riempimento breve, niente salti di pagina) */
+.seatmap i{transition:background-color .35s ease,border-color .35s ease}
+.seat-presi[data-vuoto]{visibility:hidden}
+.cd-full a{color:var(--sun);font-weight:700}
+@media (prefers-reduced-motion:reduce){.seatmap i{transition:none}}
 .seat-legend{display:flex;gap:24px;justify-content:flex-end;max-width:460px;margin:16px 0 0 auto;font-size:15px;text-align:right}
 .seat-legend b{font-family:var(--display);font-size:44px;color:var(--sun);line-height:1;display:block}
 @media(max-width:860px){.cd-feature .wrap{grid-template-columns:1fr;padding-top:56px;padding-bottom:56px}.seatmap,.seat-legend{margin-left:0}.seat-legend{justify-content:flex-start;text-align:left}.cd--feature .cd-clock span{min-width:66px}.cd--feature .cd-clock b{font-size:38px}}
