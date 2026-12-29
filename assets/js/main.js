@@ -33,22 +33,37 @@ document.addEventListener('DOMContentLoaded', function () {
 // Countdown all'apertura delle iscrizioni e posti rimasti (numero chiuso)
 (function () {
   function pad(n) { return (n < 10 ? '0' : '') + n; }
+  // Posti presi in tempo reale dal portale: si leggono anche prima dell'apertura (prevendita).
+  // Se il portale non risponde entro 5 secondi resta tutto com'è (150 pallini vuoti).
   function seats(el) {
     var api = el.getAttribute('data-api'), tot = +el.getAttribute('data-posti') || 0;
-    if (!api || el._seatsAsked) return;
-    el._seatsAsked = true;
-    fetch(api, { mode: 'cors' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+    if (!api || el._seatsBusy) return;
+    if (el._seatsAt && Date.now() - el._seatsAt < 60000) return;
+    if (el._seatsAt && document.visibilityState !== 'visible') return;
+    el._seatsBusy = true; el._seatsAt = Date.now();
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var to = setTimeout(function () { if (ctrl) ctrl.abort(); }, 5000);
+    fetch(api, { mode: 'cors', signal: ctrl ? ctrl.signal : undefined }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
       if (!d || typeof d.rimasti !== 'number') return;
-      var tt = d.posti || tot;
-      el.querySelectorAll('.cd-rimasti').forEach(function (b) { b.textContent = d.rimasti; });
-      el.querySelectorAll('.cd-live').forEach(function (n) { n.hidden = false; });
+      var tt = d.posti || tot, rim = Math.max(0, d.rimasti), presi = Math.max(0, tt - rim), full = rim <= 0;
+      el.querySelectorAll('.cd-rimasti').forEach(function (b) { b.textContent = rim; });
+      el.querySelectorAll('.cd-live').forEach(function (n) { n.hidden = full; });
       el.querySelectorAll('.cd-fallback').forEach(function (n) { n.hidden = true; });
-      el.querySelectorAll('.cd-bar i').forEach(function (i) { i.style.width = Math.round(100 * (tt - d.rimasti) / tt) + '%'; });
-      if (d.rimasti <= 0) el.classList.add('is-full');
-      var presi = Math.max(0, tt - d.rimasti);
+      el.querySelectorAll('.cd-full').forEach(function (n) { n.hidden = !full; });
+      el.querySelectorAll('.cd-bar i').forEach(function (i) { i.style.width = Math.round(100 * presi / tt) + '%'; });
+      el.classList.toggle('is-full', full);
       el.querySelectorAll('.cd-presi').forEach(function (b) { b.textContent = presi; });
-      el.querySelectorAll('.seatmap i').forEach(function (i, n) { i.classList.toggle('on', n < presi); });
-    }).catch(function () {});
+      el.querySelectorAll('.seat-presi').forEach(function (n) { if (presi > 0) n.removeAttribute('data-vuoto'); else n.setAttribute('data-vuoto', ''); });
+      var first = !el._seatsDone;
+      el.querySelectorAll('.seatmap i').forEach(function (i, n) {
+        i.style.transitionDelay = first ? Math.min(n, 60) * 15 + 'ms' : '0ms';
+        i.classList.toggle('on', n < presi);
+      });
+      el._seatsDone = true;
+      el.querySelectorAll('.seat-box[data-aria]').forEach(function (b) {
+        b.setAttribute('aria-label', b.getAttribute('data-aria').replace('%r', rim).replace('%t', tt));
+      });
+    }).catch(function () {}).then(function () { clearTimeout(to); el._seatsBusy = false; });
   }
   function tick() {
     document.querySelectorAll('[data-countdown]').forEach(function (el) {
@@ -58,7 +73,8 @@ document.addEventListener('DOMContentLoaded', function () {
       el.classList.toggle('is-open', open);
       el.querySelectorAll('.cd-before').forEach(function (n) { n.hidden = open; });
       el.querySelectorAll('.cd-after').forEach(function (n) { n.hidden = !open; });
-      if (open) { seats(el); return; }
+      seats(el);
+      if (open) return;
       var s = Math.floor((t - now) / 1000);
       var v = { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 };
       ['d', 'h', 'm', 's'].forEach(function (k) {
