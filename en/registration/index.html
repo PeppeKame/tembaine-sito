@@ -81,7 +81,7 @@ sitemap: false
             <p class="iscr-help">Bring your own e-bike or find one ready in Tunisia. <a href="{{ '/en/rental-and-companions/' | relative_url }}">How rental works</a></p>
             <div class="iscr-opts">
               <label class="iscr-opt"><input type="radio" name="bici" value="propria" required><b>My own bike</b><span>It travels to Tunisia together with your crate.</span><em>Included</em></label>
-              <label class="iscr-opt"><input type="radio" name="bici" value="noleggio"><b>Rental e-bike</b><span>e-MTB prepared for sand. Any damage is paid by the renter.</span><em>{% if q.noleggio != "" %}+ {{ q.noleggio }}{% else %}Fee coming soon{% endif %}</em></label>
+              <label class="iscr-opt"><input type="radio" name="bici" value="noleggio"><b>Rental e-bike</b><span>e-MTB prepared for sand. Any damage is paid by the renter.</span><em>{% if q.noleggio_en != "" %}+ {{ q.noleggio_en }}{% else %}Fee coming soon{% endif %}</em></label>
             </div>
           </fieldset>
           <fieldset>
@@ -94,7 +94,7 @@ sitemap: false
           </fieldset>
           <fieldset>
             <legend><span>4</span> Companions</legend>
-            <p class="iscr-help">Anyone coming with you without riding follows the caravan by jeep. Up to 5 people. {% if q.accompagnatori != "" %}{{ q.accompagnatori }} per person.{% else %}2027 fee coming soon.{% endif %}</p>
+            <p class="iscr-help">Anyone coming with you without riding follows the caravan by jeep. Up to 5 people. {% if q.accompagnatori_en != "" %}{{ q.accompagnatori_en }} per person.{% else %}2027 fee coming soon.{% endif %}</p>
             <div class="iscr-num"><button type="button" data-d="-1" aria-label="One fewer">−</button><output name="acc" id="iscr-acc">0</output><button type="button" data-d="1" aria-label="One more">+</button></div>
           </fieldset>
           <p class="form-msg" role="alert" hidden>Choose your category, bike and crate to continue.</p>
