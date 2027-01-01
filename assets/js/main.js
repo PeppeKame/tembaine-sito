@@ -26,6 +26,37 @@ document.addEventListener('DOMContentLoaded', function () {
     lang.classList.toggle('open', open); this.setAttribute('aria-expanded', open ? 'true' : 'false');
   });
   document.addEventListener('click', function (e) { if (!e.target.closest('.nav-group, .lang-switch')) closeDrops(); });
+  // 1/1/2027: suggerimento lingua. Nessun cambio automatico: se il browser preferisce un'altra
+  // lingua del sito e la pagina esiste in quella lingua, compare una barra che si chiude per sempre.
+  (function () {
+    var KEY = 'tdr_lingua_ok', cur = h.getAttribute('data-lang') || 'it';
+    function seen() { try { return localStorage.getItem(KEY); } catch (e) { return '1'; } }
+    function done() { try { localStorage.setItem(KEY, '1'); } catch (e) {} }
+    h.querySelectorAll('[lang]').forEach(function (a) { if (a.tagName === 'A') a.addEventListener('click', done); });
+    if (seen()) return;
+    var prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
+    var want = null;
+    for (var i = 0; i < prefs.length && !want; i++) { var c = String(prefs[i]).slice(0, 2).toLowerCase(); if (c === 'it' || c === 'en' || c === 'es') want = c; }
+    if (!want) want = 'en';
+    if (want === cur) return;
+    var url = h.getAttribute('data-alt-' + want); if (!url) return;
+    var T = {
+      it: ['Questa pagina è disponibile anche in italiano.', "Passa all'italiano", 'Chiudi'],
+      en: ['This page is also available in English.', 'Switch to English', 'Close'],
+      es: ['Esta página también está disponible en español.', 'Ver en español', 'Cerrar']
+    }[want];
+    var flag = (document.querySelector('.lang-switch img') || {}).src || '';
+    flag = flag.replace(/flags\/[a-z]{2}\.svg/, 'flags/' + want + '.svg');
+    var bar = document.createElement('div');
+    bar.className = 'lang-hint'; bar.setAttribute('role', 'region'); bar.setAttribute('lang', want); bar.setAttribute('aria-label', T[1]);
+    bar.innerHTML = '<div class="wrap">' + (flag ? '<img src="' + flag + '" alt="">' : '') + '<p></p><a></a><button type="button">&times;</button></div>';
+    bar.querySelector('p').textContent = T[0];
+    var link = bar.querySelector('a'); link.textContent = T[1]; link.href = url + location.search + location.hash; link.addEventListener('click', done);
+    var close = bar.querySelector('button'); close.setAttribute('aria-label', T[2]);
+    close.addEventListener('click', function () { done(); bar.classList.remove('on'); setTimeout(function () { bar.remove(); }, 300); });
+    h.appendChild(bar);
+    setTimeout(function () { bar.classList.add('on'); }, 600);
+  })();
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { closeDrops(); setNav(false); } });
   root.classList.remove('hdr-b');
 });
