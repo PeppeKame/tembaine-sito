@@ -1,7 +1,7 @@
 {% assign ev = site.data.evento %}
 {% include lang-vars.html %}
 <a class="skip" href="#contenuto">{{ t.skip }}</a>
-<header class="site-header" data-countdown="{{ ev.apertura_iso }}">
+<header class="site-header" data-countdown="{{ ev.apertura_iso }}" data-lang="{{ L }}"{% if has_it %} data-alt-it="{{ alt_it | relative_url }}"{% endif %}{% if has_en %} data-alt-en="{{ alt_en | relative_url }}"{% endif %}{% if has_es %} data-alt-es="{{ alt_es | relative_url }}"{% endif %}>
   <div class="wrap header-row">
     <a class="logo" href="{{ t.home | relative_url }}" aria-label="{{ t.home_aria }}">
       <img src="{{ '/assets/img/logo-tembaine-white.png' | relative_url }}" alt="Tembaine Desert Rally" width="170" height="70">
@@ -42,7 +42,7 @@
       <a class="btn hdr-iscriviti" href="{{ t.iscriviti_url | default: site.portale_iscrizione | relative_url }}">{{ t.iscriviti }}</a>
     </div>
     <div class="lang-switch">
-      <button type="button" class="lang-btn" aria-expanded="false" aria-label="{{ t.lingua_btn }}"><img src="{{ '/assets/img/flags/' | append: L | append: '.svg' | relative_url }}" alt="">{{ L | upcase }}<span class="ic ic-chevron-down" aria-hidden="true"></span></button>
+      <button type="button" class="lang-btn" aria-expanded="false" aria-label="{{ t.lingua_btn }}"><img src="{{ '/assets/img/flags/' | append: L | append: '.svg' | relative_url }}" alt=""><span class="lang-code">{{ L | upcase }}</span><span class="ic ic-chevron-down" aria-hidden="true"></span></button>
       <div class="lang-drop">
         <a href="{{ alt_it | relative_url }}" lang="it"{% if L == 'it' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/it.svg' | relative_url }}" alt="">Italiano</a>
         <a href="{{ alt_en | relative_url }}" lang="en"{% if L == 'en' %} aria-current="true"{% endif %}><img src="{{ '/assets/img/flags/en.svg' | relative_url }}" alt="">English</a>

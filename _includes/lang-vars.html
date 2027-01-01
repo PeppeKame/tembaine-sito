@@ -6,9 +6,10 @@
 {% assign t = site.data.t[L] %}
 {% if L == 'it' %}{% assign nav = site.data.nav %}{% else %}{% assign navkey = 'nav_' | append: L %}{% assign nav = site.data[navkey] %}{% endif %}
 {% assign alt_it = '/' %}{% assign alt_en = '/en/' %}{% assign alt_es = '/es/' %}
+{% assign has_it = false %}{% assign has_en = false %}{% assign has_es = false %}
 {% if page.ref %}
   {% assign alts = site.pages | where: 'ref', page.ref %}
   {% for p in alts %}{% assign pl = p.lang | default: 'it' %}
-    {% if pl == 'it' %}{% assign alt_it = p.url %}{% elsif pl == 'en' %}{% assign alt_en = p.url %}{% elsif pl == 'es' %}{% assign alt_es = p.url %}{% endif %}
+    {% if pl == 'it' %}{% assign alt_it = p.url %}{% assign has_it = true %}{% elsif pl == 'en' %}{% assign alt_en = p.url %}{% assign has_en = true %}{% elsif pl == 'es' %}{% assign alt_es = p.url %}{% assign has_es = true %}{% endif %}
   {% endfor %}
 {% endif %}
