@@ -16,7 +16,7 @@
   function stato(s, m){ return {analytics_storage: gs(s), ad_storage: gs(m), ad_user_data: gs(m), ad_personalization: gs(m)}; }
   window.dataLayer = window.dataLayer || [];
   window.gtag = function(){ dataLayer.push(arguments); };
-  gtag('consent', 'default', stato(false, false));
+  if (!C.chiedi) gtag('consent', 'default', stato(false, false)); // con il banner acceso lo dichiara iubenda (sync.js)
   try { localStorage.removeItem('tdr_consenso'); } catch(e) {} // scelta del vecchio banner provvisorio: ora decide iubenda
 
   function google(s, m){

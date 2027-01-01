@@ -2,6 +2,8 @@
   Banner cookie iubenda (dal 28/12/2026, al posto del banner provvisorio). Dati in _config.yml > iubenda.
   Volutamente SENZA il «blocco automatico» di iubenda: pixel, Google e Clarity li tiene fermi _includes/tracciamento.html,
   che si accende solo dalla callback qui sotto. «Rifiuta» e «Accetta» hanno lo stesso peso (Garante privacy).
+  Google Consent Mode v2: lo gestisce iubenda con sync.js (versione senza blocco automatico), che dichiara «denied» prima di
+  ogni scelta. Deve stare DOPO csConfiguration, PRIMA di iubenda_cs.js e senza async. Nessun altro «consent default» nel sito.
   La scelta vale per tutto il dominio, portale iscrizioni compreso (storage per siteId), e si cambia dal link
   «Preferenze cookie» nel piè di pagina (classe iubenda-cs-preferences-link).
 {% endcomment %}
@@ -13,6 +15,7 @@ _iub.csConfiguration = {
   "cookiePolicyId": {{ site.iubenda.policy[L] }},
   "lang": "{% if L == 'en' %}en-GB{% else %}{{ L }}{% endif %}",
   "storage": {"useSiteId": true},
+  "googleConsentMode": true, "googleUrlPassthrough": false,
   "perPurposeConsent": true,
   "askConsentAtCookiePolicyUpdate": true,
   "whitelabel": true,
@@ -34,5 +37,6 @@ _iub.csConfiguration = {
   }
 };
 </script>
+<script src="https://cs.iubenda.com/sync/{{ site.iubenda.site_id }}.js"></script>
 <script src="https://cdn.iubenda.com/cs/iubenda_cs.js" charset="UTF-8" async></script>
 {% endif %}
