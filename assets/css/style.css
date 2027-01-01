@@ -1,5 +1,7 @@
 /* Tembaine Desert Rally · sito vetrina
    Colori dal brand attuale: giallo #FFCE00, arancio #F77F03, ruggine. Font: Barlow Condensed + Barlow. */
+/* 1/1/2027: niente scurimento automatico dei browser (Android con modalità scura forzata) */
+html{color-scheme:only light}
 :root{
   --ink:#17130F; --sand:#F3EBDD; --sand-2:#E8DCC6; --line:#D9CBB3; --mute:#5A4E42;
   --sun:#FFCE00; --orange:#F77F03; --rust:#B4501C; --white:#fff;
