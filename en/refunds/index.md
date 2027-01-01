@@ -6,7 +6,7 @@ kicker: Legal
 intro: "What happens if you can no longer go, if you transfer your place or if the rally changes. Clear rules, before you pay."
 description: Refund and cancellation policy of the Tembaine Desert Rally 2027 - withdrawal, transfer of your place, retirement, cancellation and postponement of the event.
 layout: legal
-aggiornato: "28 December 2026"
+aggiornato: "1 January 2027"
 no_cta: true
 ---
 
@@ -15,7 +15,7 @@ no_cta: true
   <ul>
     <li><span class="ic ic-lock" aria-hidden="true"></span><div><b>The deposit is non-refundable.</b>With the €500 you pay at registration we immediately start booking hotels, camps, vehicles and services in Tunisia.</div></li>
     <li><span class="ic ic-calendar-x" aria-hidden="true"></span><div><b>The earlier you withdraw, the more you get back.</b>Of the rest of the fee, until 30 September 2027 we return 80%, until 31 October 2027 50%. After that, no refund.</div></li>
-    <li><span class="ic ic-repeat" aria-hidden="true"></span><div><b>You can transfer your place.</b>Until 30 April 2027 you can pass your registration to someone else, free of charge.</div></li>
+    <li><span class="ic ic-repeat" aria-hidden="true"></span><div><b>You can transfer your place.</b>Until 31 July 2027 you can pass your registration to someone else, free of charge.</div></li>
     <li><span class="ic ic-shield-check" aria-hidden="true"></span><div><b>Get insured.</b>A travel cancellation policy covers the unexpected events these rules do not cover.</div></li>
   </ul>
 </div>
@@ -34,11 +34,11 @@ To withdraw, write to [{{ site.email }}](mailto:{{ site.email }}) from the same 
 
 The percentages are calculated on what you have paid **on top of the deposit**. They also apply to the fee for **companions**, who have the same non-refundable deposit.
 
-The refund rules for **e-bike rental** will be shown before you buy it.
+**E-bike rental** follows the same rules as the fee: the registration deposit is non-refundable, while of what you have paid for the rental we return 80% until 30 September 2027 and 50% until 31 October 2027. After that, no refund. There is one exception: if you do not accept the rental conditions we send you by 30 June 2027, you switch to your own bike and we refund the rental in full.
 
 ## If you transfer your place
 
-Until 30 April 2027 you can pass your registration to someone else. You write to tell us who is taking over; the new person must meet all the requirements of the [rules]({{ '/en/rules/' | relative_url }}), create their own account and upload their own documents to the participant area. Payments already made, deposit included, remain valid for them. The transfer is free. After 30 April it is no longer possible and the refund rules apply.
+Until 31 July 2027 you can pass your registration to someone else. You write to tell us who is taking over; the new person must meet all the requirements of the [rules]({{ '/en/rules/' | relative_url }}), create their own account and upload their own documents to the participant area. Payments already made, deposit included, remain valid for them. The transfer is free. After 31 July it is no longer possible and the refund rules apply.
 
 ## If you cannot start or you retire during the rally
 

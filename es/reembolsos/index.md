@@ -6,7 +6,7 @@ kicker: Avisos legales
 intro: "Qué pasa si ya no puedes ir, si cedes la plaza o si el rally cambia. Reglas claras, antes de pagar."
 description: Política de reembolso y cancelación del Tembaine Desert Rally 2027 - renuncia, cesión de la plaza, abandono, cancelación y aplazamiento del evento.
 layout: legal
-aggiornato: "28 de diciembre de 2026"
+aggiornato: "1 de enero de 2027"
 no_cta: true
 ---
 
@@ -15,7 +15,7 @@ no_cta: true
   <ul>
     <li><span class="ic ic-lock" aria-hidden="true"></span><div><b>El depósito no es reembolsable.</b>Con los 500 € que pagas al inscribirte empezamos enseguida a reservar hoteles, campamentos, vehículos y servicios en Túnez.</div></li>
     <li><span class="ic ic-calendar-x" aria-hidden="true"></span><div><b>Cuanto antes renuncies, más recuperas.</b>Del resto de la cuota, hasta el 30 de septiembre de 2027 te devolvemos el 80%, hasta el 31 de octubre de 2027 el 50%. Después, ningún reembolso.</div></li>
-    <li><span class="ic ic-repeat" aria-hidden="true"></span><div><b>Puedes ceder la plaza.</b>Hasta el 30 de abril de 2027 puedes pasar la inscripción a otra persona, sin coste.</div></li>
+    <li><span class="ic ic-repeat" aria-hidden="true"></span><div><b>Puedes ceder la plaza.</b>Hasta el 31 de julio de 2027 puedes pasar la inscripción a otra persona, sin coste.</div></li>
     <li><span class="ic ic-shield-check" aria-hidden="true"></span><div><b>Asegúrate.</b>Un seguro de cancelación de viaje cubre los imprevistos que estas reglas no cubren.</div></li>
   </ul>
 </div>
@@ -34,11 +34,11 @@ Para renunciar escribe a [{{ site.email }}](mailto:{{ site.email }}) desde el mi
 
 Los porcentajes se calculan sobre lo que has pagado **además del depósito**. Valen también para la cuota de los **acompañantes**, que tienen el mismo depósito no reembolsable.
 
-Las reglas de reembolso del **alquiler de la e-bike** se indicarán antes de la compra.
+El **alquiler de la e-bike** sigue las mismas reglas que la cuota: el depósito de la inscripción no es reembolsable, mientras que de lo que has pagado por el alquiler te devolvemos el 80% hasta el 30 de septiembre de 2027 y el 50% hasta el 31 de octubre de 2027. Después, ningún reembolso. Hay una excepción: si no aceptas las condiciones de alquiler que te enviamos antes del 30 de junio de 2027, pasas a tu propia bici y te devolvemos el alquiler íntegramente.
 
 ## Si cedes la plaza
 
-Hasta el 30 de abril de 2027 puedes pasar tu inscripción a otra persona. Nos escribes quién te sustituye; la nueva persona debe cumplir todos los requisitos del [reglamento]({{ '/es/reglamento/' | relative_url }}), crea su cuenta y sube sus propios documentos al área de inscrito. Los pagos ya realizados, depósito incluido, siguen siendo válidos para ella. La cesión es gratuita. Después del 30 de abril ya no es posible y se aplican las reglas de reembolso.
+Hasta el 31 de julio de 2027 puedes pasar tu inscripción a otra persona. Nos escribes quién te sustituye; la nueva persona debe cumplir todos los requisitos del [reglamento]({{ '/es/reglamento/' | relative_url }}), crea su cuenta y sube sus propios documentos al área de inscrito. Los pagos ya realizados, depósito incluido, siguen siendo válidos para ella. La cesión es gratuita. Después del 31 de julio ya no es posible y se aplican las reglas de reembolso.
 
 ## Si no puedes tomar la salida o abandonas durante el rally
 

@@ -86,7 +86,7 @@ hero_pos: 62% 30%
       <details><summary>La bici a noleggio basta per la Race?</summary><div><p>Sì. Ha le stesse caratteristiche richieste dal <a href="{{ '/regolamento/' | relative_url }}">regolamento</a> e l'assistenza tecnica è la stessa delle bici dei concorrenti.</p></div></details>
       <details><summary>Posso provarla prima del rally?</summary><div><p>Stiamo lavorando per portare la flotta anche alle giornate di <a href="{{ '/road-to-tembaine/' | relative_url }}">Road to Tembaine</a> in primavera, così da provarla in Italia.</p></div></details>
       <details><summary>E se la bici si danneggia?</summary><div><p>I danni sono a carico di chi noleggia. La normale usura (pastiglie, copertoni consumati dalla sabbia) è coperta; rotture dovute a cadute o a un uso scorretto si pagano secondo il listino dei ricambi delle condizioni di noleggio, che ricevi entro il 30 giugno 2027. Il nostro team tecnico ti aiuta comunque a ripartire subito.</p></div></details>
-      <details><summary>E se cambio idea?</summary><div><p>Per il noleggio valgono le stesse regole della quota del rally, indicate nelle <a href="{{ '/rimborsi/' | relative_url }}">regole di rimborso</a>.</p></div></details>
+      <details><summary>E se cambio idea?</summary><div><p>Per il noleggio valgono le stesse regole della quota del rally: l'acconto dell'iscrizione non è rimborsabile, di quanto hai versato per il noleggio ti restituiamo l'80% fino al 30 settembre 2027 e il 50% fino al 31 ottobre 2027. Dopo, nessun rimborso. Trovi tutto nelle <a href="{{ '/rimborsi/' | relative_url }}">regole di rimborso</a>.</p></div></details>
     </div>
   </div>
 </section>
