@@ -5,7 +5,7 @@ kicker: Note legali
 intro: "Cosa succede se non puoi più partire, se cedi il posto o se il rally cambia. Regole chiare, prima di pagare."
 description: Politica di rimborso e cancellazione del Tembaine Desert Rally 2027 - rinuncia, cessione del posto, ritiro, annullamento e spostamento dell'evento.
 layout: legal
-aggiornato: "28 dicembre 2026"
+aggiornato: "1 gennaio 2027"
 no_cta: true
 ---
 {% assign ev = site.data.evento %}
@@ -15,7 +15,7 @@ no_cta: true
   <ul>
     <li><span class="ic ic-lock" aria-hidden="true"></span><div><b>L'acconto non è rimborsabile.</b>Con i {{ ev.quote.acconto }} versati all'iscrizione iniziamo subito a prenotare hotel, campi, mezzi e servizi in Tunisia.</div></li>
     <li><span class="ic ic-calendar-x" aria-hidden="true"></span><div><b>Prima rinunci, più recuperi.</b>Del resto della quota, fino al 30 settembre 2027 ti restituiamo l'80%, fino al 31 ottobre 2027 il 50%. Dopo, nessun rimborso.</div></li>
-    <li><span class="ic ic-repeat" aria-hidden="true"></span><div><b>Puoi cedere il posto.</b>Fino al 30 aprile 2027 passi l'iscrizione a un'altra persona, senza costi.</div></li>
+    <li><span class="ic ic-repeat" aria-hidden="true"></span><div><b>Puoi cedere il posto.</b>Fino al 31 luglio 2027 passi l'iscrizione a un'altra persona, senza costi.</div></li>
     <li><span class="ic ic-shield-check" aria-hidden="true"></span><div><b>Assicurati.</b>Una polizza annullamento viaggio copre gli imprevisti che queste regole non coprono.</div></li>
   </ul>
 </div>
@@ -34,11 +34,11 @@ Per rinunciare scrivi a [{{ site.email }}](mailto:{{ site.email }}) dalla stessa
 
 Le percentuali si calcolano su quanto hai versato **oltre l'acconto**. Valgono anche per la quota degli **accompagnatori**, che hanno lo stesso acconto non rimborsabile.
 
-Per il **noleggio dell'e-bike** le regole di rimborso saranno indicate prima dell'acquisto.
+Il **noleggio dell'e-bike** segue le stesse regole della quota: l'acconto dell'iscrizione non è rimborsabile, mentre di quanto hai versato per il noleggio ti restituiamo l'80% fino al 30 settembre 2027 e il 50% fino al 31 ottobre 2027. Dopo, nessun rimborso. C'è un'eccezione: se non accetti le condizioni di noleggio che ti mandiamo entro il 30 giugno 2027, passi alla bici tua e ti rimborsiamo il noleggio per intero.
 
 ## Se cedi il posto
 
-Fino al 30 aprile 2027 puoi passare la tua iscrizione a un'altra persona. Ci scrivi chi subentra; la nuova persona deve avere tutti i requisiti del [regolamento]({{ '/regolamento/' | relative_url }}), crea il suo account e carica i propri documenti nell'area iscritti. I pagamenti già fatti, acconto compreso, restano validi per lei. La cessione è gratuita. Dopo il 30 aprile non è più possibile e valgono le regole di rimborso.
+Fino al 31 luglio 2027 puoi passare la tua iscrizione a un'altra persona. Ci scrivi chi subentra; la nuova persona deve avere tutti i requisiti del [regolamento]({{ '/regolamento/' | relative_url }}), crea il suo account e carica i propri documenti nell'area iscritti. I pagamenti già fatti, acconto compreso, restano validi per lei. La cessione è gratuita. Dopo il 31 luglio non è più possibile e valgono le regole di rimborso.
 
 ## Se non puoi partire o ti ritiri durante il rally
 
