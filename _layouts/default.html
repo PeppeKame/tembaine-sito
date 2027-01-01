@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{% comment %} 1/1/2027: il sito ha già i suoi colori; «only light» impedisce ai browser Android (Chrome, Samsung Internet) con la modalità scura forzata di invertire colori e icone. {% endcomment %}
+<meta name="color-scheme" content="only light">
 <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
 <meta name="description" content="{{ page.description | default: site.description }}">
 {% if page.noindex or site.sito_di_prova %}<meta name="robots" content="noindex">
