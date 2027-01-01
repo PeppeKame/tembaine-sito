@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {% comment %} 1/1/2027: il sito ha già i suoi colori; «only light» impedisce ai browser Android (Chrome, Samsung Internet) con la modalità scura forzata di invertire colori e icone. {% endcomment %}
 <meta name="color-scheme" content="only light">
+{% comment %} 1/1/2027: favicon tondo (logo su cerchio scuro) per schede, risultati Google, telefono {% endcomment %}
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="96x96" href="{{ '/assets/img/favicon-96.png' | relative_url }}">
+<link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/img/favicon-192.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+<link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
+<meta name="theme-color" content="#17130F">
 <title>{% if page.title %}{{ page.title }} · {% endif %}{{ site.title }}</title>
 <meta name="description" content="{{ page.description | default: site.description }}">
 {% if page.noindex or site.sito_di_prova %}<meta name="robots" content="noindex">
