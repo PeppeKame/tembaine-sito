@@ -6,7 +6,7 @@ kicker: Legal
 intro: "What happens if you can no longer go, if you transfer your place or if the rally changes. Clear rules, before you pay."
 description: Refund and cancellation policy of the Tembaine Desert Rally 2027 - withdrawal, transfer of your place, retirement, cancellation and postponement of the event.
 layout: legal
-aggiornato: "1 January 2027"
+aggiornato: "2 January 2027"
 no_cta: true
 ---
 
@@ -32,7 +32,9 @@ To withdraw, write to [{{ site.email }}](mailto:{{ site.email }}) from the same 
   <li class="rf-none"><span class="rf-when">After 31 October</span><b>0%</b><span>no refund</span></li>
 </ol>
 
-The percentages are calculated on what you have paid **on top of the deposit**. They also apply to the fee for **companions**, who have the same non-refundable deposit.
+The percentages are calculated on what you have paid **on top of the deposit**.
+
+**Companions.** There is only one deposit per registration, paid by the rider: companions do not pay a further deposit. If a companion withdraws, of what has been paid for their fee we return 80% until 30 September 2027 and 50% until 31 October 2027. After that, no refund. Your own registration remains valid.
 
 **E-bike rental** follows the same rules as the fee: the registration deposit is non-refundable, while of what you have paid for the rental we return 80% until 30 September 2027 and 50% until 31 October 2027. After that, no refund. There is one exception: if you do not accept the rental conditions we send you by 30 June 2027, you switch to your own bike and we refund the rental in full.
 
