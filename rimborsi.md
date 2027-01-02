@@ -5,7 +5,7 @@ kicker: Note legali
 intro: "Cosa succede se non puoi più partire, se cedi il posto o se il rally cambia. Regole chiare, prima di pagare."
 description: Politica di rimborso e cancellazione del Tembaine Desert Rally 2027 - rinuncia, cessione del posto, ritiro, annullamento e spostamento dell'evento.
 layout: legal
-aggiornato: "1 gennaio 2027"
+aggiornato: "2 gennaio 2027"
 no_cta: true
 ---
 {% assign ev = site.data.evento %}
@@ -32,7 +32,9 @@ Per rinunciare scrivi a [{{ site.email }}](mailto:{{ site.email }}) dalla stessa
   <li class="rf-none"><span class="rf-when">Dopo il 31 ottobre</span><b>0%</b><span>nessun rimborso</span></li>
 </ol>
 
-Le percentuali si calcolano su quanto hai versato **oltre l'acconto**. Valgono anche per la quota degli **accompagnatori**, che hanno lo stesso acconto non rimborsabile.
+Le percentuali si calcolano su quanto hai versato **oltre l'acconto**.
+
+**Accompagnatori.** L'acconto è uno solo per iscrizione e lo versa chi pedala: per gli accompagnatori non c'è un acconto in più. Se un accompagnatore rinuncia, di quanto è stato versato per la sua quota ti restituiamo l'80% fino al 30 settembre 2027 e il 50% fino al 31 ottobre 2027. Dopo, nessun rimborso. La tua iscrizione resta valida.
 
 Il **noleggio dell'e-bike** segue le stesse regole della quota: l'acconto dell'iscrizione non è rimborsabile, mentre di quanto hai versato per il noleggio ti restituiamo l'80% fino al 30 settembre 2027 e il 50% fino al 31 ottobre 2027. Dopo, nessun rimborso. C'è un'eccezione: se non accetti le condizioni di noleggio che ti mandiamo entro il 30 giugno 2027, passi alla bici tua e ti rimborsiamo il noleggio per intero.
 
