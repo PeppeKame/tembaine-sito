@@ -30,7 +30,7 @@ no_cta: true
 
 2.3 Possono partecipare atleti tesserati e non tesserati:
 
-- **tesserati:** con licenza agonistica per il ciclismo rilasciata da una Federazione o da un Ente di promozione sportiva del proprio Paese. La tessera vale come certificato medico solo se riporta il logo DataHealth e la scadenza dell'idoneità al ciclismo agonistico;
+- **tesserati:** con licenza agonistica per il ciclismo rilasciata da una Federazione o da un Ente di promozione sportiva del proprio Paese.;
 - **non tesserati:** vengono tesserati con l'ente a cui è affiliata l'organizzazione. La tessera vale fino al 31 dicembre e costa 45 €, compresa la quota associativa.
 
 2.4 L'organizzazione può rifiutare un'iscrizione, comunicandone il motivo, o escludere un iscritto il cui comportamento danneggi la sicurezza o l'immagine dell'evento.
@@ -39,7 +39,7 @@ no_cta: true
 
 3.1 Per partecipare è obbligatorio un **certificato medico agonistico per il ciclismo** valido fino all'ultimo giorno del rally. Non si accettano certificati agonistici di altri sport, come triathlon o atletica.
 
-3.2 Il certificato, o la tessera con DataHealth, si carica nella propria area iscritti indicandone la scadenza, entro il **30 ottobre 2027**. Se non è conforme viene rifiutato e va sostituito entro i termini indicati.
+3.2 Il certificato si carica nella propria area iscritti indicandone la scadenza, entro il **30 ottobre 2027**. Se non è conforme viene rifiutato e va sostituito entro i termini indicati.
 
 3.3 Chi non presenta un certificato valido nei termini non è regolarmente iscritto, non può partire e non ha diritto al rimborso.
 

@@ -31,7 +31,7 @@ no_cta: true
 
 2.3 Both licensed and unlicensed athletes can take part:
 
-- **licensed:** with a competitive cycling licence issued by a Federation or a sports promotion body in their own country. The licence counts as a medical certificate only if it carries the DataHealth logo and the expiry date of fitness for competitive cycling;
+- **licensed:** with a competitive cycling licence issued by a Federation or a sports promotion body in their own country.;
 - **unlicensed:** they are given membership of the body the organisation is affiliated with. The membership is valid until 31 December and costs €45, association fee included.
 
 2.4 The organisation may refuse a registration, stating the reason, or exclude a registered participant whose behaviour harms the safety or image of the event.
@@ -40,7 +40,7 @@ no_cta: true
 
 3.1 To take part you must have a **medical certificate for competitive cycling** valid until the last day of the rally. Certificates for other competitive sports, such as triathlon or athletics, are not accepted.
 
-3.2 The certificate, or the licence with DataHealth, is uploaded to your participant area with its expiry date, by **30 October 2027**. If it does not comply it is rejected and must be replaced within the time given.
+3.2 The certificate is uploaded to your participant area with its expiry date, by **30 October 2027**. If it does not comply it is rejected and must be replaced within the time given.
 
 3.3 Anyone who does not provide a valid certificate in time is not properly registered, cannot start and is not entitled to a refund.
 

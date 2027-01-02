@@ -31,7 +31,7 @@ no_cta: true
 
 2.3 Pueden participar deportistas federados y no federados:
 
-- **federados:** con licencia de competición de ciclismo expedida por una Federación o por una entidad de promoción deportiva de su país. La licencia vale como certificado médico solo si lleva el logo DataHealth y la fecha de caducidad de la aptitud para el ciclismo de competición;
+- **federados:** con licencia de competición de ciclismo expedida por una Federación o por una entidad de promoción deportiva de su país.;
 - **no federados:** se les afilia a la entidad a la que está adscrita la organización. La afiliación vale hasta el 31 de diciembre y cuesta 45 €, cuota de asociación incluida.
 
 2.4 La organización puede rechazar una inscripción, comunicando el motivo, o excluir a un inscrito cuyo comportamiento perjudique la seguridad o la imagen del evento.
@@ -40,7 +40,7 @@ no_cta: true
 
 3.1 Para participar es obligatorio un **certificado médico de aptitud para el ciclismo de competición** válido hasta el último día del rally. No se aceptan certificados de competición de otros deportes, como triatlón o atletismo.
 
-3.2 El certificado, o la licencia con DataHealth, se sube al área de inscrito indicando su fecha de caducidad, a más tardar el **30 de octubre de 2027**. Si no es conforme, se rechaza y hay que sustituirlo en el plazo indicado.
+3.2 El certificado se sube al área de inscrito indicando su fecha de caducidad, a más tardar el **30 de octubre de 2027**. Si no es conforme, se rechaza y hay que sustituirlo en el plazo indicado.
 
 3.3 Quien no presente un certificado válido dentro del plazo no está inscrito correctamente, no puede tomar la salida y no tiene derecho a reembolso.
 
